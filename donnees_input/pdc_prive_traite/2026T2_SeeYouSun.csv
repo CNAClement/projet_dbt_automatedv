@@ -1,0 +1,1444 @@
+NOM_PLATEFORME,Latitude et Longitude,Adresse_Postale_Numero,Adresse_Postale_Rue,Adresse_Postale_Code_Postal,Adresse_Postale_Ville,DATE_DE_MISE_EN_SERVICE,ANCIENNETE,PUISSANCE,TAUX_DE_SUCCESS_DE_CHARGE,TAUX_DE_DISPONIBILITE,KWH_DISTRIBUE_PAR_JOUR,NBRE_DE_SESSIONS_PAR_JOUR,PRIX_MOYEN_DE_VENTE
+Mobilite Electrique,"[43.270522,5.395444]",163,Rue du Moulin,13008,Marseille,01/01/2018,8,99.99,86.52,96.64,8.34,21,0.87
+Toulibeo,"[47.220356,-1.569883]",12,Rue des Erables,44000,Nantes,28/09/2015,10,75.00,90.27,93.15,176.94,48,0.24
+ChargeMap,"[48.585049,7.757718]",124,Rue du Moulin,67000,Strasbourg,06/05/2022,4,22.00,98.45,96.94,83.05,14,0.40
+Mobilite Electrique,"[50.620542,3.058346]",50,Boulevard des Acacias,59000,Lille,25/06/2023,3,75.00,85.09,85.76,187.47,65,0.35
+ChargeMap,"[43.277234,5.393043]",94,Avenue de la Gare,13008,Marseille,17/05/2019,7,99.99,92.53,93.80,118.78,42,0.51
+Electra,"[43.622731,1.445663]",48,Rue de la Republique,31000,Toulouse,25/03/2021,5,3.70,92.64,96.06,10.22,49,0.42
+TotalEnergies Chargings Service,"[43.604448,1.45049]",39,Rue de la Republique,31000,Toulouse,15/07/2020,5,11.00,91.17,97.89,107.91,18,0.38
+ChargeMap,"[48.823476,2.403464]",9,Avenue du Parc,75012,Paris,13/12/2017,8,7.40,92.10,97.57,212.52,54,0.42
+Toulibeo,"[48.836316,2.396075]",72,Rue du Moulin,75012,Paris,24/01/2024,2,22.00,98.91,87.67,160.40,29,0.33
+ChargeMap,"[44.826008,-0.595471]",11,Boulevard des Acacias,33000,Bordeaux,06/01/2019,7,7.40,85.16,95.38,199.43,48,0.39
+Electra,"[43.264458,5.391275]",102,Rue des Lilas,13008,Marseille,14/11/2019,6,22.00,95.97,97.14,153.45,53,0.29
+Electra,"[48.82827,2.407025]",121,Rue du Moulin,75012,Paris,07/07/2022,3,22.00,85.43,92.84,15.63,31,0.72
+TotalEnergies Chargings Service,"[50.638806,3.055824]",22,Avenue du Parc,59000,Lille,12/01/2024,2,7.40,98.03,91.23,192.18,46,0.64
+ChargeMap,"[50.61925,3.043539]",141,Avenue du Parc,59000,Lille,08/04/2015,11,75.00,85.02,86.47,132.96,17,0.76
+TotalEnergies Chargings Service,"[43.263849,5.384203]",22,Rue du Moulin,13008,Marseille,04/11/2020,5,75.00,92.01,95.68,92.11,47,0.29
+ChargeMap,"[48.597633,7.736255]",196,Rue des Peupliers,67000,Strasbourg,16/04/2015,11,7.40,96.31,97.96,33.31,45,0.26
+Toulibeo,"[43.602726,1.450896]",128,Avenue de la Gare,31000,Toulouse,04/01/2015,11,99.99,89.37,94.96,118.42,24,0.44
+TotalEnergies Chargings Service,"[44.838373,-0.586015]",137,Avenue de la Gare,33000,Bordeaux,15/07/2017,8,50.00,91.41,87.85,96.69,3,0.41
+Toulibeo,"[45.7425,4.864838]",92,Avenue du Parc,69003,Lyon,21/04/2018,8,11.00,93.27,93.84,11.40,64,0.65
+ChargeMap,"[50.645559,3.040148]",49,Rue des Erables,59000,Lille,29/04/2019,7,3.70,91.12,90.35,98.45,32,0.86
+TotalEnergies Chargings Service,"[50.616,3.074767]",134,Rue du Moulin,59000,Lille,15/11/2023,2,7.40,95.99,85.55,18.64,40,0.52
+Toulibeo,"[48.568978,7.748293]",61,Boulevard des Acacias,67000,Strasbourg,03/12/2015,10,22.00,95.23,90.55,121.81,1,0.64
+Electra,"[50.613295,3.058417]",95,Rue des Erables,59000,Lille,30/08/2023,2,11.00,87.11,87.47,171.90,28,0.59
+TotalEnergies Chargings Service,"[48.839532,2.39207]",169,Avenue du Parc,75012,Paris,02/05/2022,4,50.00,93.68,88.98,209.14,9,0.64
+Electra,"[44.838944,-0.593934]",11,Rue des Peupliers,33000,Bordeaux,09/06/2019,7,3.70,86.16,97.71,89.82,64,0.54
+TotalEnergies Chargings Service,"[45.748171,4.849518]",187,Avenue du Parc,69003,Lyon,06/04/2018,8,22.00,91.54,89.64,93.35,21,0.58
+Mobilite Electrique,"[50.614638,3.04023]",152,Avenue de la Gare,59000,Lille,30/03/2019,7,99.99,88.39,85.14,15.85,49,0.56
+Mobilite Electrique,"[43.61028,1.435387]",139,Avenue de la Gare,31000,Toulouse,09/09/2016,9,99.99,90.52,85.08,82.85,35,0.74
+TotalEnergies Chargings Service,"[43.613167,1.433671]",194,Rue des Peupliers,31000,Toulouse,08/09/2015,10,99.99,85.53,95.42,108.74,46,0.86
+Toulibeo,"[43.28375,5.396506]",38,Rue du Moulin,13008,Marseille,21/09/2015,10,7.40,98.70,96.26,154.08,17,0.38
+Toulibeo,"[43.27584,5.404754]",30,Rue des Erables,13008,Marseille,01/01/2017,9,7.40,91.48,96.70,142.28,47,0.39
+Electra,"[47.231226,-1.548598]",88,Rue des Peupliers,44000,Nantes,03/03/2017,9,99.99,88.53,91.63,87.95,7,0.36
+TotalEnergies Chargings Service,"[48.572567,7.761943]",58,Boulevard des Acacias,67000,Strasbourg,11/10/2023,2,22.00,99.09,96.66,153.41,67,0.67
+Toulibeo,"[44.841972,-0.565916]",196,Boulevard des Acacias,33000,Bordeaux,03/01/2019,7,3.70,87.31,85.23,93.21,37,0.73
+Mobilite Electrique,"[45.740147,4.864263]",177,Rue des Lilas,69003,Lyon,08/06/2023,3,11.00,98.74,91.58,187.85,35,0.76
+TotalEnergies Chargings Service,"[48.840361,2.386756]",182,Rue des Lilas,75012,Paris,30/06/2016,10,50.00,96.08,92.47,125.46,16,0.70
+ChargeMap,"[48.838245,2.37518]",12,Boulevard des Acacias,75012,Paris,07/08/2017,8,99.99,96.36,89.69,15.06,4,0.19
+Electra,"[45.753956,4.868863]",194,Avenue du Parc,69003,Lyon,23/01/2018,8,11.00,97.22,93.95,203.04,19,0.24
+ChargeMap,"[50.614323,3.054452]",170,Rue des Erables,59000,Lille,26/06/2017,9,75.00,85.61,87.53,163.31,38,0.36
+ChargeMap,"[48.822265,2.381497]",30,Boulevard des Acacias,75012,Paris,11/08/2021,4,22.00,90.65,99.98,32.60,51,0.59
+Mobilite Electrique,"[48.595833,7.74332]",119,Boulevard des Acacias,67000,Strasbourg,28/11/2023,2,7.40,86.28,89.17,172.99,17,0.25
+TotalEnergies Chargings Service,"[48.852375,2.39837]",50,Rue des Erables,75012,Paris,04/11/2015,10,22.00,96.59,98.06,176.61,48,0.53
+ChargeMap,"[44.820789,-0.597647]",106,Avenue de la Gare,33000,Bordeaux,18/12/2018,7,3.70,89.67,85.09,27.58,11,0.30
+Electra,"[45.748308,4.861666]",189,Rue des Erables,69003,Lyon,21/07/2020,5,75.00,92.82,91.68,11.59,48,0.40
+TotalEnergies Chargings Service,"[45.753953,4.86218]",41,Rue de la Republique,69003,Lyon,14/04/2019,7,75.00,85.07,88.70,33.34,63,0.61
+TotalEnergies Chargings Service,"[48.602998,7.739684]",143,Rue des Peupliers,67000,Strasbourg,05/09/2015,10,7.40,97.57,94.10,113.39,23,0.25
+TotalEnergies Chargings Service,"[43.622999,1.456266]",17,Rue de la Republique,31000,Toulouse,06/04/2019,7,11.00,85.86,96.97,127.96,40,0.87
+ChargeMap,"[48.856902,2.379428]",12,Boulevard des Acacias,75012,Paris,03/12/2020,5,11.00,99.60,86.65,65.55,71,0.47
+ChargeMap,"[45.740283,4.856484]",48,Boulevard des Acacias,69003,Lyon,12/09/2022,3,11.00,91.30,99.70,95.24,49,0.56
+Toulibeo,"[47.214501,-1.554621]",186,Avenue du Parc,44000,Nantes,25/01/2015,11,99.99,93.66,96.62,200.94,13,0.53
+TotalEnergies Chargings Service,"[43.599674,1.451824]",9,Rue du Moulin,31000,Toulouse,14/01/2024,2,75.00,95.88,91.94,157.36,22,0.54
+TotalEnergies Chargings Service,"[50.625793,3.067062]",124,Rue du Moulin,59000,Lille,27/12/2017,8,22.00,94.39,89.23,32.09,41,0.40
+TotalEnergies Chargings Service,"[43.589351,1.448919]",33,Avenue du Parc,31000,Toulouse,22/10/2015,10,75.00,85.52,93.09,175.92,35,0.59
+TotalEnergies Chargings Service,"[43.271703,5.371136]",15,Avenue de la Gare,13008,Marseille,15/12/2021,4,50.00,96.37,87.14,21.18,13,0.65
+Electra,"[48.575972,7.76136]",87,Rue de la Republique,67000,Strasbourg,14/02/2021,5,7.40,87.41,93.29,156.50,31,0.22
+Toulibeo,"[50.620209,3.072487]",175,Avenue du Parc,59000,Lille,13/02/2021,5,3.70,90.92,89.03,37.43,22,0.56
+ChargeMap,"[48.573292,7.742184]",143,Rue des Lilas,67000,Strasbourg,11/06/2017,9,75.00,97.62,89.20,78.06,42,0.72
+Mobilite Electrique,"[47.211822,-1.568915]",90,Rue du Moulin,44000,Nantes,11/01/2019,7,99.99,88.89,95.70,162.16,24,0.82
+Electra,"[48.846823,2.385178]",60,Rue de la Republique,75012,Paris,24/06/2018,8,11.00,90.88,96.26,41.25,44,0.87
+Mobilite Electrique,"[45.766749,4.87929]",64,Rue des Lilas,69003,Lyon,08/11/2017,8,11.00,98.15,87.84,62.61,13,0.70
+Toulibeo,"[50.610547,3.065944]",101,Rue des Erables,59000,Lille,11/04/2019,7,22.00,87.87,90.83,199.88,61,0.87
+Toulibeo,"[43.265861,5.375178]",108,Rue des Erables,13008,Marseille,12/12/2023,2,11.00,87.15,98.42,61.30,22,0.89
+Mobilite Electrique,"[43.618536,1.456498]",39,Rue de la Republique,31000,Toulouse,17/10/2015,10,99.99,94.45,85.32,183.07,40,0.54
+Electra,"[43.253061,5.392187]",53,Rue des Peupliers,13008,Marseille,07/06/2017,9,75.00,90.98,91.37,98.62,74,0.25
+Electra,"[50.641353,3.042979]",182,Avenue du Parc,59000,Lille,30/04/2017,9,22.00,92.53,90.00,97.23,53,0.80
+Electra,"[48.568794,7.753937]",129,Boulevard des Acacias,67000,Strasbourg,08/10/2018,7,22.00,91.92,85.95,4.10,33,0.21
+Mobilite Electrique,"[44.824389,-0.574756]",172,Boulevard des Acacias,33000,Bordeaux,12/03/2015,11,99.99,92.34,98.83,183.52,70,0.51
+TotalEnergies Chargings Service,"[44.833074,-0.561791]",151,Avenue du Parc,33000,Bordeaux,16/07/2018,7,11.00,89.39,99.91,68.09,37,0.75
+Mobilite Electrique,"[43.593386,1.444681]",74,Rue des Lilas,31000,Toulouse,19/02/2019,7,50.00,94.06,91.51,151.61,58,0.87
+Electra,"[47.227034,-1.551008]",99,Avenue du Parc,44000,Nantes,08/09/2015,10,3.70,93.71,99.10,148.01,49,0.58
+ChargeMap,"[45.752107,4.858377]",49,Rue des Lilas,69003,Lyon,18/06/2018,8,22.00,86.74,96.02,205.46,10,0.41
+Toulibeo,"[50.623693,3.059493]",13,Boulevard des Acacias,59000,Lille,14/01/2021,5,99.99,96.27,91.02,146.60,32,0.51
+TotalEnergies Chargings Service,"[48.858643,2.392039]",100,Rue des Peupliers,75012,Paris,10/05/2015,11,50.00,91.18,94.44,4.32,57,0.82
+ChargeMap,"[43.263318,5.377167]",53,Rue de la Republique,13008,Marseille,26/05/2021,5,50.00,95.56,96.17,68.97,53,0.70
+TotalEnergies Chargings Service,"[50.614398,3.076935]",105,Avenue de la Gare,59000,Lille,19/06/2021,5,11.00,91.06,89.63,128.89,32,0.62
+Toulibeo,"[48.847667,2.387577]",178,Avenue de la Gare,75012,Paris,12/07/2023,2,3.70,85.46,95.28,3.72,21,0.69
+TotalEnergies Chargings Service,"[48.583313,7.730428]",193,Avenue de la Gare,67000,Strasbourg,20/12/2016,9,11.00,96.92,97.08,102.87,7,0.33
+Toulibeo,"[50.619321,3.075217]",121,Rue des Erables,59000,Lille,14/09/2016,9,50.00,89.58,99.60,54.68,65,0.78
+TotalEnergies Chargings Service,"[43.26638,5.404682]",115,Rue du Moulin,13008,Marseille,18/11/2018,7,7.40,86.80,96.13,116.77,13,0.70
+TotalEnergies Chargings Service,"[50.646558,3.058759]",167,Rue du Moulin,59000,Lille,07/05/2018,8,3.70,98.45,85.35,167.11,16,0.82
+Electra,"[48.591545,7.731965]",95,Avenue du Parc,67000,Strasbourg,25/01/2023,3,7.40,91.20,89.48,23.68,47,0.44
+Electra,"[48.83633,2.379603]",145,Rue de la Republique,75012,Paris,19/08/2019,6,75.00,90.63,86.45,119.79,27,0.39
+Electra,"[43.276565,5.386231]",99,Rue de la Republique,13008,Marseille,08/07/2017,8,7.40,99.85,99.51,142.43,17,0.31
+TotalEnergies Chargings Service,"[43.250428,5.408996]",147,Rue du Moulin,13008,Marseille,15/06/2020,6,75.00,88.00,86.64,195.08,71,0.48
+Electra,"[47.206945,-1.548178]",96,Rue des Lilas,44000,Nantes,14/04/2017,9,75.00,94.75,92.68,46.76,24,0.44
+ChargeMap,"[43.596323,1.446715]",62,Rue de la Republique,31000,Toulouse,28/12/2015,10,3.70,94.87,92.37,55.04,75,0.23
+Mobilite Electrique,"[50.62932,3.045459]",185,Rue du Moulin,59000,Lille,25/03/2020,6,50.00,99.57,93.11,22.05,60,0.79
+ChargeMap,"[50.614125,3.043498]",35,Rue des Erables,59000,Lille,26/06/2020,6,3.70,94.17,92.02,9.20,55,0.69
+Toulibeo,"[47.233349,-1.552561]",29,Avenue du Parc,44000,Nantes,12/06/2015,11,99.99,86.96,87.03,186.95,28,0.38
+Toulibeo,"[44.818836,-0.587105]",54,Rue de la Republique,33000,Bordeaux,03/03/2016,10,99.99,91.29,97.01,95.35,14,0.45
+Toulibeo,"[48.60161,7.741939]",2,Rue des Lilas,67000,Strasbourg,27/05/2019,7,11.00,94.51,86.47,163.38,7,0.69
+Electra,"[48.824996,2.390023]",143,Rue des Peupliers,75012,Paris,10/04/2022,4,3.70,99.36,91.49,17.07,27,0.26
+ChargeMap,"[45.741257,4.857254]",49,Boulevard des Acacias,69003,Lyon,16/12/2016,9,75.00,88.22,97.32,44.11,74,0.77
+Toulibeo,"[43.254867,5.398861]",47,Avenue du Parc,13008,Marseille,05/09/2022,3,50.00,96.05,96.77,18.69,34,0.66
+ChargeMap,"[50.622135,3.074874]",120,Rue des Peupliers,59000,Lille,14/01/2015,11,50.00,92.41,90.91,94.25,37,0.69
+Electra,"[45.775246,4.862681]",101,Rue des Peupliers,69003,Lyon,04/08/2022,3,7.40,87.84,91.90,112.50,67,0.21
+Mobilite Electrique,"[43.288412,5.405202]",163,Boulevard des Acacias,13008,Marseille,24/05/2015,11,3.70,94.89,94.60,105.89,59,0.29
+ChargeMap,"[48.58013,7.750103]",165,Boulevard des Acacias,67000,Strasbourg,29/08/2023,2,50.00,95.16,98.81,39.80,58,0.57
+Toulibeo,"[48.839679,2.404576]",191,Boulevard des Acacias,75012,Paris,06/12/2017,8,99.99,98.77,85.73,89.12,13,0.36
+Mobilite Electrique,"[50.611685,3.066561]",62,Rue des Erables,59000,Lille,07/02/2018,8,7.40,93.52,89.29,127.31,45,0.30
+Toulibeo,"[45.747317,4.877181]",175,Boulevard des Acacias,69003,Lyon,13/01/2024,2,3.70,85.64,88.26,71.20,41,0.44
+Toulibeo,"[50.639024,3.052295]",74,Rue des Erables,59000,Lille,14/09/2023,2,3.70,90.49,87.70,112.34,28,0.26
+Toulibeo,"[43.270759,5.373085]",163,Rue des Erables,13008,Marseille,01/04/2019,7,11.00,92.14,91.72,34.21,56,0.33
+Toulibeo,"[50.632927,3.062754]",176,Avenue de la Gare,59000,Lille,26/12/2018,7,75.00,86.97,98.37,48.19,3,0.79
+Toulibeo,"[43.586201,1.424285]",129,Boulevard des Acacias,31000,Toulouse,25/10/2018,7,75.00,87.32,98.69,4.24,1,0.73
+ChargeMap,"[47.220204,-1.542533]",45,Avenue de la Gare,44000,Nantes,16/08/2016,9,50.00,90.85,99.95,72.20,71,0.23
+Mobilite Electrique,"[43.599471,1.4531]",116,Avenue du Parc,31000,Toulouse,05/06/2022,4,75.00,86.72,85.97,102.69,42,0.85
+ChargeMap,"[43.289944,5.377464]",133,Boulevard des Acacias,13008,Marseille,12/12/2023,2,3.70,92.62,89.33,91.82,11,0.38
+Electra,"[50.648429,3.063211]",87,Rue du Moulin,59000,Lille,01/09/2020,5,7.40,88.09,92.18,121.80,20,0.72
+Toulibeo,"[48.567247,7.72645]",74,Avenue du Parc,67000,Strasbourg,09/03/2018,8,7.40,87.90,87.46,11.29,72,0.45
+Toulibeo,"[45.738144,4.846024]",65,Rue du Moulin,69003,Lyon,31/10/2021,4,99.99,95.99,86.12,41.53,32,0.49
+Toulibeo,"[43.620728,1.442311]",185,Rue du Moulin,31000,Toulouse,18/03/2023,3,7.40,87.27,98.45,100.26,5,0.54
+Mobilite Electrique,"[47.203995,-1.547116]",105,Rue de la Republique,44000,Nantes,24/06/2020,6,3.70,90.80,95.31,43.66,34,0.23
+Mobilite Electrique,"[50.620511,3.076101]",68,Rue des Peupliers,59000,Lille,06/05/2019,7,75.00,98.05,93.95,21.25,24,0.32
+Mobilite Electrique,"[43.25903,5.371935]",191,Rue des Erables,13008,Marseille,23/09/2020,5,7.40,88.57,98.92,140.39,25,0.82
+TotalEnergies Chargings Service,"[48.579282,7.74046]",194,Rue de la Republique,67000,Strasbourg,02/02/2021,5,22.00,94.49,94.71,18.51,33,0.41
+ChargeMap,"[43.588857,1.427721]",44,Rue des Peupliers,31000,Toulouse,30/03/2022,4,22.00,97.99,87.15,67.20,17,0.89
+Mobilite Electrique,"[48.571366,7.726338]",25,Boulevard des Acacias,67000,Strasbourg,31/01/2023,3,75.00,87.33,97.31,137.85,28,0.65
+Electra,"[48.581321,7.748539]",80,Avenue de la Gare,67000,Strasbourg,14/03/2022,4,7.40,90.87,95.20,168.53,3,0.86
+Toulibeo,"[44.844212,-0.597722]",73,Rue des Erables,33000,Bordeaux,10/03/2015,11,75.00,93.60,91.53,218.32,48,0.85
+Mobilite Electrique,"[43.280316,5.409275]",60,Rue des Erables,13008,Marseille,19/09/2020,5,7.40,89.28,90.53,114.96,19,0.30
+Electra,"[48.841748,2.401094]",79,Avenue du Parc,75012,Paris,25/05/2022,4,22.00,86.02,87.86,185.24,3,0.67
+Toulibeo,"[45.775512,4.844579]",3,Rue des Lilas,69003,Lyon,20/06/2021,5,22.00,89.34,93.49,3.56,71,0.22
+Mobilite Electrique,"[50.622137,3.063527]",188,Rue de la Republique,59000,Lille,16/03/2021,5,75.00,86.85,91.15,40.17,2,0.35
+Mobilite Electrique,"[44.833237,-0.57087]",37,Rue des Lilas,33000,Bordeaux,17/02/2015,11,50.00,87.97,94.72,157.58,9,0.43
+TotalEnergies Chargings Service,"[44.82037,-0.584967]",95,Rue des Lilas,33000,Bordeaux,29/04/2021,5,11.00,93.39,97.87,102.68,22,0.55
+Mobilite Electrique,"[45.765033,4.857784]",42,Rue des Peupliers,69003,Lyon,15/10/2020,5,75.00,96.46,98.70,9.33,28,0.47
+Electra,"[48.835189,2.401295]",44,Boulevard des Acacias,75012,Paris,18/04/2023,3,22.00,95.34,89.66,122.43,8,0.74
+TotalEnergies Chargings Service,"[43.27126,5.374868]",66,Avenue du Parc,13008,Marseille,21/10/2016,9,3.70,92.51,97.04,141.62,52,0.82
+Electra,"[44.825731,-0.563118]",146,Rue de la Republique,33000,Bordeaux,25/04/2019,7,7.40,87.90,99.24,23.08,14,0.23
+TotalEnergies Chargings Service,"[43.259785,5.377126]",196,Rue des Lilas,13008,Marseille,05/02/2017,9,50.00,98.48,91.12,21.30,62,0.88
+ChargeMap,"[45.757336,4.848776]",79,Rue des Erables,69003,Lyon,26/10/2023,2,3.70,86.68,91.35,121.74,31,0.27
+Mobilite Electrique,"[48.851094,2.40517]",137,Boulevard des Acacias,75012,Paris,11/03/2018,8,99.99,96.05,99.09,8.27,65,0.49
+ChargeMap,"[47.209877,-1.569859]",8,Rue des Lilas,44000,Nantes,08/04/2015,11,75.00,89.74,91.20,86.87,53,0.70
+TotalEnergies Chargings Service,"[50.622729,3.052432]",131,Avenue du Parc,59000,Lille,23/08/2020,5,3.70,90.24,97.05,131.40,70,0.69
+Toulibeo,"[43.251695,5.409488]",47,Rue des Peupliers,13008,Marseille,01/06/2022,4,99.99,95.53,95.99,40.73,47,0.20
+Toulibeo,"[47.233771,-1.567319]",68,Rue des Peupliers,44000,Nantes,09/04/2022,4,50.00,97.48,89.21,59.41,20,0.83
+Electra,"[44.838455,-0.598691]",129,Avenue du Parc,33000,Bordeaux,16/05/2023,3,11.00,96.13,86.15,198.01,58,0.32
+Electra,"[48.838166,2.398424]",183,Rue des Peupliers,75012,Paris,05/10/2017,8,7.40,95.98,88.87,1.64,29,0.49
+Electra,"[45.75964,4.875653]",182,Avenue de la Gare,69003,Lyon,14/03/2018,8,99.99,98.99,98.04,87.09,20,0.49
+Electra,"[48.852484,2.378786]",46,Rue des Lilas,75012,Paris,30/07/2021,4,75.00,98.82,88.68,31.05,48,0.43
+ChargeMap,"[47.225391,-1.552629]",39,Avenue de la Gare,44000,Nantes,26/05/2015,11,7.40,87.47,92.61,37.95,41,0.23
+ChargeMap,"[50.626326,3.065269]",93,Rue du Moulin,59000,Lille,31/12/2022,3,75.00,99.70,92.29,113.19,12,0.89
+Mobilite Electrique,"[50.633773,3.071491]",181,Rue de la Republique,59000,Lille,07/03/2021,5,3.70,90.26,86.78,45.55,30,0.89
+Mobilite Electrique,"[47.204877,-1.542896]",176,Boulevard des Acacias,44000,Nantes,01/10/2023,2,50.00,91.67,85.97,159.38,30,0.57
+Mobilite Electrique,"[43.276002,5.399412]",9,Rue des Lilas,13008,Marseille,29/07/2022,3,3.70,88.37,92.31,157.01,2,0.71
+ChargeMap,"[43.587751,1.432694]",133,Rue des Peupliers,31000,Toulouse,28/06/2016,10,7.40,85.06,93.14,188.49,41,0.88
+ChargeMap,"[43.28793,5.398609]",66,Rue des Erables,13008,Marseille,15/03/2021,5,22.00,98.87,99.89,140.26,37,0.69
+Mobilite Electrique,"[43.608424,1.440725]",30,Avenue du Parc,31000,Toulouse,12/05/2022,4,75.00,93.18,89.41,182.28,35,0.50
+TotalEnergies Chargings Service,"[50.617026,3.047645]",122,Rue du Moulin,59000,Lille,18/10/2018,7,75.00,86.09,91.86,134.61,69,0.71
+Electra,"[45.751841,4.847042]",118,Avenue de la Gare,69003,Lyon,06/04/2022,4,50.00,98.44,92.13,5.07,70,0.47
+TotalEnergies Chargings Service,"[48.588498,7.735791]",50,Rue de la Republique,67000,Strasbourg,04/01/2020,6,3.70,88.18,93.70,2.24,60,0.42
+ChargeMap,"[48.837718,2.383798]",81,Boulevard des Acacias,75012,Paris,08/09/2021,4,50.00,98.00,90.55,172.17,56,0.22
+ChargeMap,"[48.602262,7.754328]",189,Rue du Moulin,67000,Strasbourg,04/10/2022,3,99.99,85.57,89.29,45.87,49,0.81
+TotalEnergies Chargings Service,"[45.776811,4.87624]",98,Rue des Peupliers,69003,Lyon,03/07/2015,10,75.00,95.06,98.11,81.59,57,0.33
+ChargeMap,"[44.837094,-0.561543]",31,Rue des Erables,33000,Bordeaux,22/12/2016,9,7.40,95.27,88.68,36.16,30,0.43
+ChargeMap,"[45.763976,4.849056]",61,Rue des Erables,69003,Lyon,01/11/2019,6,22.00,86.07,90.89,175.15,15,0.77
+TotalEnergies Chargings Service,"[44.829808,-0.577851]",53,Rue des Erables,33000,Bordeaux,10/06/2015,11,3.70,89.66,92.47,127.10,30,0.54
+TotalEnergies Chargings Service,"[43.616471,1.451443]",87,Avenue de la Gare,31000,Toulouse,16/05/2023,3,75.00,90.21,94.63,16.87,74,0.20
+ChargeMap,"[43.613718,1.440298]",96,Rue des Peupliers,31000,Toulouse,14/06/2020,6,11.00,85.50,95.22,51.73,32,0.43
+TotalEnergies Chargings Service,"[48.591971,7.754903]",41,Rue des Peupliers,67000,Strasbourg,28/12/2017,8,3.70,94.94,94.85,68.16,60,0.27
+Toulibeo,"[45.761952,4.849722]",1,Avenue du Parc,69003,Lyon,06/05/2022,4,11.00,87.19,99.03,20.47,34,0.70
+Electra,"[48.847605,2.393893]",153,Avenue de la Gare,75012,Paris,02/06/2019,7,7.40,93.09,98.38,113.21,52,0.70
+Electra,"[48.593564,7.737808]",106,Avenue du Parc,67000,Strasbourg,01/12/2015,10,11.00,86.08,86.86,15.07,44,0.20
+ChargeMap,"[48.583862,7.726931]",1,Rue des Erables,67000,Strasbourg,14/07/2021,4,7.40,90.17,92.44,100.38,58,0.50
+TotalEnergies Chargings Service,"[47.237893,-1.556213]",194,Rue de la Republique,44000,Nantes,13/07/2016,9,75.00,96.69,89.56,192.67,38,0.59
+ChargeMap,"[44.818349,-0.576997]",125,Rue des Erables,33000,Bordeaux,24/04/2023,3,50.00,85.82,87.52,120.82,36,0.53
+Toulibeo,"[45.757243,4.874228]",20,Rue de la Republique,69003,Lyon,15/09/2022,3,11.00,89.86,85.49,150.35,61,0.63
+Toulibeo,"[47.221752,-1.563885]",81,Avenue du Parc,44000,Nantes,12/12/2015,10,7.40,89.86,95.01,131.77,5,0.31
+TotalEnergies Chargings Service,"[43.591647,1.454576]",148,Rue des Erables,31000,Toulouse,09/02/2022,4,99.99,85.40,99.04,166.01,24,0.61
+TotalEnergies Chargings Service,"[48.595511,7.736888]",184,Rue du Moulin,67000,Strasbourg,07/12/2017,8,99.99,94.80,90.13,4.78,30,0.52
+ChargeMap,"[50.626469,3.058356]",12,Rue des Peupliers,59000,Lille,30/04/2019,7,3.70,94.96,87.84,29.01,32,0.32
+TotalEnergies Chargings Service,"[47.200207,-1.542301]",47,Avenue de la Gare,44000,Nantes,30/06/2015,11,3.70,90.12,91.86,168.47,14,0.89
+Toulibeo,"[43.273557,5.402066]",128,Avenue de la Gare,13008,Marseille,23/01/2021,5,22.00,90.29,96.66,152.72,52,0.32
+ChargeMap,"[50.636447,3.068962]",26,Rue des Erables,59000,Lille,27/08/2017,8,3.70,93.41,86.55,120.91,26,0.45
+ChargeMap,"[43.621647,1.451209]",52,Rue des Erables,31000,Toulouse,03/06/2015,11,3.70,95.04,88.16,202.48,2,0.28
+Toulibeo,"[43.277625,5.408483]",4,Rue des Lilas,13008,Marseille,14/10/2018,7,75.00,99.74,88.72,186.62,43,0.66
+ChargeMap,"[47.219412,-1.560369]",39,Rue des Lilas,44000,Nantes,02/04/2015,11,99.99,99.26,97.90,137.76,68,0.46
+Electra,"[43.609188,1.424543]",142,Rue des Erables,31000,Toulouse,11/12/2015,10,11.00,99.26,96.21,197.16,46,0.71
+ChargeMap,"[48.567845,7.729001]",5,Avenue de la Gare,67000,Strasbourg,11/09/2016,9,3.70,95.88,99.64,60.40,9,0.73
+Electra,"[45.748321,4.863775]",44,Rue des Peupliers,69003,Lyon,01/10/2021,4,22.00,98.71,87.08,146.66,27,0.57
+Toulibeo,"[48.591451,7.737916]",71,Avenue du Parc,67000,Strasbourg,03/06/2015,11,75.00,91.96,85.41,36.85,5,0.79
+Toulibeo,"[45.739617,4.879181]",23,Rue du Moulin,69003,Lyon,05/12/2016,9,99.99,91.01,94.60,65.46,66,0.64
+Electra,"[44.833725,-0.571286]",17,Boulevard des Acacias,33000,Bordeaux,11/02/2022,4,11.00,99.79,89.87,114.12,43,0.70
+ChargeMap,"[45.770146,4.843681]",68,Rue des Erables,69003,Lyon,15/01/2018,8,11.00,87.93,95.32,189.52,39,0.63
+Toulibeo,"[48.849445,2.386491]",126,Avenue du Parc,75012,Paris,28/02/2015,11,11.00,96.23,92.08,195.42,42,0.68
+TotalEnergies Chargings Service,"[44.848255,-0.571938]",5,Rue des Peupliers,33000,Bordeaux,29/10/2016,9,50.00,87.49,85.53,120.13,26,0.73
+ChargeMap,"[44.841938,-0.583748]",73,Rue des Erables,33000,Bordeaux,30/01/2015,11,3.70,98.61,94.01,41.56,47,0.29
+ChargeMap,"[50.627566,3.058268]",154,Rue des Erables,59000,Lille,21/02/2019,7,22.00,97.18,96.93,13.89,12,0.23
+ChargeMap,"[48.843379,2.391176]",19,Rue de la Republique,75012,Paris,25/09/2021,4,99.99,96.03,89.59,160.71,64,0.69
+ChargeMap,"[50.60925,3.053938]",45,Rue des Lilas,59000,Lille,01/07/2020,5,11.00,92.16,98.05,6.91,27,0.72
+TotalEnergies Chargings Service,"[50.636601,3.047833]",161,Rue du Moulin,59000,Lille,29/07/2017,8,50.00,99.56,93.28,68.21,48,0.80
+ChargeMap,"[50.642232,3.074821]",146,Boulevard des Acacias,59000,Lille,25/08/2015,10,3.70,92.82,97.40,103.43,32,0.23
+Electra,"[47.210474,-1.547466]",150,Boulevard des Acacias,44000,Nantes,19/10/2022,3,3.70,87.23,88.08,59.50,36,0.75
+Toulibeo,"[50.618381,3.0576]",174,Rue des Lilas,59000,Lille,07/04/2018,8,7.40,95.40,97.01,77.52,64,0.62
+Mobilite Electrique,"[43.591773,1.453003]",126,Avenue du Parc,31000,Toulouse,25/12/2021,4,99.99,94.31,93.71,64.88,17,0.46
+Electra,"[48.587058,7.755504]",170,Avenue du Parc,67000,Strasbourg,04/10/2019,6,3.70,85.91,96.31,133.03,37,0.69
+Electra,"[48.842824,2.380646]",25,Rue de la Republique,75012,Paris,04/11/2023,2,22.00,91.77,99.93,60.87,22,0.53
+Mobilite Electrique,"[48.837878,2.376638]",143,Avenue du Parc,75012,Paris,28/02/2021,5,50.00,89.64,92.52,6.81,43,0.31
+Toulibeo,"[47.210524,-1.537202]",83,Rue de la Republique,44000,Nantes,06/11/2021,4,11.00,99.56,85.56,137.55,36,0.29
+Mobilite Electrique,"[45.771415,4.845534]",173,Rue des Peupliers,69003,Lyon,26/05/2021,5,50.00,95.64,92.23,107.88,73,0.84
+ChargeMap,"[44.831692,-0.584865]",178,Rue des Erables,33000,Bordeaux,22/02/2017,9,50.00,90.77,96.17,141.25,57,0.28
+TotalEnergies Chargings Service,"[47.211201,-1.536398]",128,Boulevard des Acacias,44000,Nantes,14/09/2022,3,99.99,93.99,88.12,102.15,31,0.86
+Toulibeo,"[43.621696,1.460579]",144,Avenue du Parc,31000,Toulouse,07/11/2022,3,50.00,98.02,85.52,95.61,50,0.41
+ChargeMap,"[44.827195,-0.579431]",179,Avenue de la Gare,33000,Bordeaux,10/10/2019,6,50.00,92.87,99.88,194.37,20,0.50
+Toulibeo,"[44.841671,-0.568379]",87,Avenue du Parc,33000,Bordeaux,21/05/2018,8,75.00,92.36,88.10,41.38,23,0.64
+Toulibeo,"[44.850944,-0.569961]",25,Boulevard des Acacias,33000,Bordeaux,10/09/2016,9,75.00,88.28,86.71,102.46,63,0.80
+TotalEnergies Chargings Service,"[50.63,3.063166]",107,Rue des Peupliers,59000,Lille,16/04/2019,7,22.00,89.46,93.76,181.55,35,0.42
+Toulibeo,"[50.649075,3.040346]",14,Rue du Moulin,59000,Lille,01/07/2021,4,3.70,89.09,94.97,151.10,44,0.30
+Mobilite Electrique,"[48.573054,7.728101]",123,Boulevard des Acacias,67000,Strasbourg,11/11/2017,8,7.40,92.71,87.71,57.54,70,0.51
+TotalEnergies Chargings Service,"[43.607794,1.460277]",90,Avenue du Parc,31000,Toulouse,03/08/2023,2,75.00,86.85,90.19,121.89,34,0.57
+ChargeMap,"[48.585955,7.736427]",195,Rue des Peupliers,67000,Strasbourg,14/09/2016,9,75.00,96.91,86.02,109.56,68,0.42
+TotalEnergies Chargings Service,"[45.751028,4.842092]",12,Rue du Moulin,69003,Lyon,22/06/2015,11,3.70,87.47,99.28,43.48,27,0.53
+Electra,"[43.265376,5.392972]",1,Rue du Moulin,13008,Marseille,15/07/2019,6,22.00,86.97,97.32,97.01,19,0.60
+TotalEnergies Chargings Service,"[47.20023,-1.570299]",24,Rue de la Republique,44000,Nantes,26/09/2021,4,99.99,94.53,92.58,87.01,21,0.20
+TotalEnergies Chargings Service,"[44.849008,-0.590863]",110,Boulevard des Acacias,33000,Bordeaux,15/11/2018,7,11.00,85.70,96.42,54.14,2,0.68
+TotalEnergies Chargings Service,"[45.750703,4.878233]",108,Rue des Lilas,69003,Lyon,19/08/2016,9,7.40,88.65,89.75,18.14,6,0.54
+Mobilite Electrique,"[47.229672,-1.55823]",136,Boulevard des Acacias,44000,Nantes,20/07/2016,9,7.40,97.83,87.57,175.52,37,0.77
+Electra,"[43.601081,1.457644]",125,Rue des Erables,31000,Toulouse,18/10/2021,4,3.70,93.97,91.60,37.46,11,0.55
+TotalEnergies Chargings Service,"[44.845164,-0.564236]",4,Rue des Lilas,33000,Bordeaux,16/01/2019,7,11.00,86.42,90.81,120.93,37,0.60
+Mobilite Electrique,"[48.838778,2.378809]",33,Avenue du Parc,75012,Paris,18/10/2023,2,75.00,86.99,97.82,90.48,73,0.65
+Electra,"[48.859845,2.385107]",112,Rue des Erables,75012,Paris,08/05/2019,7,22.00,98.19,91.62,181.66,19,0.87
+TotalEnergies Chargings Service,"[48.844842,2.392052]",52,Rue des Lilas,75012,Paris,23/12/2020,5,3.70,96.24,97.24,125.14,40,0.89
+Electra,"[50.642233,3.066031]",91,Rue des Erables,59000,Lille,24/09/2022,3,50.00,97.21,91.65,196.00,51,0.76
+Mobilite Electrique,"[45.742201,4.855425]",159,Rue du Moulin,69003,Lyon,22/08/2015,10,75.00,86.91,96.64,178.94,19,0.48
+Mobilite Electrique,"[48.833807,2.386026]",13,Rue du Moulin,75012,Paris,01/08/2022,3,7.40,93.59,89.62,205.18,2,0.37
+ChargeMap,"[43.601822,1.44292]",110,Rue des Lilas,31000,Toulouse,03/09/2019,6,75.00,89.03,96.20,195.61,68,0.55
+Toulibeo,"[48.82897,2.389902]",54,Avenue de la Gare,75012,Paris,26/10/2019,6,3.70,85.21,92.95,40.45,48,0.77
+ChargeMap,"[48.821102,2.390178]",105,Avenue du Parc,75012,Paris,04/01/2020,6,99.99,94.91,98.23,135.56,72,0.71
+Toulibeo,"[50.625811,3.03764]",153,Avenue du Parc,59000,Lille,09/07/2023,2,22.00,99.37,97.50,148.08,4,0.30
+ChargeMap,"[43.262207,5.371628]",130,Rue des Erables,13008,Marseille,23/07/2015,10,75.00,99.91,89.19,92.67,17,0.63
+Toulibeo,"[50.621095,3.063363]",187,Rue du Moulin,59000,Lille,25/11/2022,3,11.00,95.95,89.48,151.04,12,0.60
+Mobilite Electrique,"[50.609581,3.075643]",43,Boulevard des Acacias,59000,Lille,28/09/2017,8,75.00,99.16,91.26,91.80,17,0.27
+TotalEnergies Chargings Service,"[47.237925,-1.552725]",120,Avenue du Parc,44000,Nantes,01/07/2016,9,50.00,96.01,99.69,211.61,39,0.54
+TotalEnergies Chargings Service,"[43.269835,5.381529]",14,Avenue de la Gare,13008,Marseille,18/05/2016,10,22.00,99.28,91.17,189.17,54,0.32
+ChargeMap,"[45.741453,4.877264]",37,Boulevard des Acacias,69003,Lyon,04/02/2018,8,22.00,94.67,95.19,106.98,10,0.55
+TotalEnergies Chargings Service,"[50.646937,3.072072]",170,Rue des Peupliers,59000,Lille,18/11/2018,7,11.00,88.78,92.97,61.30,57,0.32
+TotalEnergies Chargings Service,"[50.633569,3.06564]",191,Rue de la Republique,59000,Lille,20/10/2015,10,3.70,89.68,91.62,157.77,41,0.39
+Toulibeo,"[43.599128,1.426819]",56,Rue des Erables,31000,Toulouse,07/04/2022,4,75.00,85.02,86.82,24.32,14,0.19
+Toulibeo,"[48.587787,7.730173]",107,Rue de la Republique,67000,Strasbourg,19/11/2019,6,22.00,95.34,93.39,91.20,75,0.79
+Toulibeo,"[47.210178,-1.54615]",136,Boulevard des Acacias,44000,Nantes,04/03/2015,11,50.00,87.64,86.87,208.32,36,0.83
+Toulibeo,"[44.829266,-0.593063]",25,Avenue de la Gare,33000,Bordeaux,18/07/2015,10,75.00,99.73,97.51,109.84,52,0.61
+TotalEnergies Chargings Service,"[48.587832,7.738973]",65,Boulevard des Acacias,67000,Strasbourg,10/03/2024,2,75.00,97.99,95.80,120.85,52,0.81
+Mobilite Electrique,"[44.845791,-0.57958]",140,Rue des Erables,33000,Bordeaux,01/05/2021,5,50.00,99.07,99.52,1.55,57,0.30
+Toulibeo,"[43.261651,5.401345]",4,Rue des Lilas,13008,Marseille,15/09/2019,6,11.00,88.80,97.95,147.27,65,0.24
+Toulibeo,"[45.744824,4.869135]",97,Rue du Moulin,69003,Lyon,23/11/2019,6,7.40,87.91,86.90,27.44,16,0.57
+Mobilite Electrique,"[45.741966,4.875609]",101,Boulevard des Acacias,69003,Lyon,01/07/2018,7,3.70,90.44,94.00,90.57,48,0.72
+TotalEnergies Chargings Service,"[48.853227,2.377646]",135,Boulevard des Acacias,75012,Paris,12/06/2020,6,3.70,87.32,92.57,5.95,13,0.41
+Electra,"[43.254942,5.395819]",59,Rue des Peupliers,13008,Marseille,16/12/2022,3,75.00,94.88,88.62,19.85,51,0.64
+Electra,"[50.611516,3.055338]",155,Avenue de la Gare,59000,Lille,13/12/2021,4,50.00,86.03,88.44,101.23,12,0.44
+Electra,"[43.619941,1.451095]",189,Rue des Erables,31000,Toulouse,03/04/2016,10,50.00,89.82,97.55,80.04,44,0.65
+Toulibeo,"[48.576433,7.752989]",158,Rue des Erables,67000,Strasbourg,18/05/2016,10,99.99,97.12,93.76,2.93,26,0.56
+TotalEnergies Chargings Service,"[48.844638,2.387374]",72,Avenue de la Gare,75012,Paris,14/09/2015,10,99.99,92.15,88.01,70.71,58,0.68
+Toulibeo,"[43.596266,1.432857]",56,Rue des Lilas,31000,Toulouse,17/08/2018,7,75.00,90.72,90.71,183.93,67,0.19
+Electra,"[45.760396,4.873045]",154,Avenue du Parc,69003,Lyon,25/04/2020,6,3.70,92.34,99.34,100.15,23,0.27
+TotalEnergies Chargings Service,"[48.578329,7.731781]",79,Rue des Lilas,67000,Strasbourg,17/01/2023,3,50.00,89.07,91.62,126.30,2,0.84
+Mobilite Electrique,"[47.223205,-1.539415]",158,Avenue du Parc,44000,Nantes,05/01/2024,2,7.40,97.25,99.40,84.92,60,0.80
+ChargeMap,"[50.633023,3.067692]",61,Rue des Erables,59000,Lille,08/09/2020,5,75.00,99.72,97.64,189.31,31,0.73
+Mobilite Electrique,"[50.610302,3.073978]",45,Rue de la Republique,59000,Lille,19/10/2015,10,22.00,92.70,99.06,103.06,16,0.88
+Mobilite Electrique,"[47.230315,-1.543404]",163,Avenue du Parc,44000,Nantes,20/11/2017,8,7.40,86.80,91.45,179.17,15,0.80
+Electra,"[43.262309,5.376306]",70,Rue du Moulin,13008,Marseille,17/03/2023,3,75.00,91.35,93.76,6.70,11,0.71
+TotalEnergies Chargings Service,"[43.599137,1.427401]",31,Rue des Erables,31000,Toulouse,28/04/2018,8,3.70,93.40,88.66,189.42,46,0.84
+TotalEnergies Chargings Service,"[44.822681,-0.566651]",146,Boulevard des Acacias,33000,Bordeaux,29/09/2021,4,3.70,98.69,95.27,133.26,42,0.29
+ChargeMap,"[47.220021,-1.573158]",164,Rue des Peupliers,44000,Nantes,09/06/2021,5,75.00,87.37,95.86,129.81,7,0.71
+Electra,"[45.759234,4.869768]",113,Rue des Peupliers,69003,Lyon,31/12/2022,3,11.00,95.88,93.46,105.77,14,0.68
+Toulibeo,"[47.213923,-1.542952]",163,Rue de la Republique,44000,Nantes,11/07/2021,4,75.00,87.41,93.14,83.20,4,0.73
+Electra,"[43.600903,1.44829]",182,Rue du Moulin,31000,Toulouse,15/11/2018,7,50.00,92.65,94.72,142.51,18,0.86
+Electra,"[48.575124,7.733812]",182,Avenue du Parc,67000,Strasbourg,25/12/2017,8,75.00,85.23,86.70,171.49,47,0.43
+ChargeMap,"[48.588292,7.729511]",72,Avenue du Parc,67000,Strasbourg,31/07/2021,4,75.00,96.21,92.78,163.83,26,0.63
+ChargeMap,"[50.623524,3.056238]",107,Rue du Moulin,59000,Lille,27/02/2024,2,22.00,95.95,85.22,148.24,15,0.60
+Electra,"[47.236221,-1.540415]",72,Rue des Lilas,44000,Nantes,06/03/2018,8,11.00,97.51,85.69,82.92,74,0.53
+Electra,"[47.22425,-1.550713]",192,Rue des Lilas,44000,Nantes,30/03/2015,11,3.70,89.91,89.77,163.63,53,0.32
+TotalEnergies Chargings Service,"[48.826319,2.370087]",166,Avenue de la Gare,75012,Paris,05/04/2016,10,11.00,85.36,86.77,154.34,50,0.66
+Mobilite Electrique,"[50.614795,3.06545]",34,Rue des Peupliers,59000,Lille,15/06/2016,10,99.99,93.47,94.12,137.70,19,0.74
+Toulibeo,"[45.755852,4.8688]",183,Rue des Peupliers,69003,Lyon,28/05/2023,3,99.99,86.26,94.15,128.02,24,0.73
+Mobilite Electrique,"[45.762836,4.848268]",200,Rue de la Republique,69003,Lyon,30/09/2021,4,11.00,98.95,99.16,93.85,52,0.55
+TotalEnergies Chargings Service,"[43.262327,5.381867]",140,Rue du Moulin,13008,Marseille,31/01/2024,2,22.00,91.99,93.14,171.52,4,0.53
+Toulibeo,"[50.633541,3.058834]",86,Rue des Peupliers,59000,Lille,06/01/2020,6,22.00,88.74,98.59,22.78,53,0.19
+Electra,"[48.833654,2.383479]",1,Rue de la Republique,75012,Paris,04/08/2023,2,75.00,87.57,97.89,46.18,58,0.22
+Toulibeo,"[48.59314,7.730241]",56,Boulevard des Acacias,67000,Strasbourg,18/07/2017,8,11.00,93.75,90.37,149.04,20,0.85
+Toulibeo,"[48.82488,2.378593]",59,Rue des Lilas,75012,Paris,06/02/2020,6,7.40,87.46,88.55,3.59,35,0.40
+Toulibeo,"[50.644471,3.040038]",72,Rue du Moulin,59000,Lille,11/07/2016,9,3.70,89.65,88.53,190.02,73,0.37
+Electra,"[47.220349,-1.543677]",125,Rue du Moulin,44000,Nantes,25/03/2017,9,75.00,86.77,93.24,105.52,56,0.46
+TotalEnergies Chargings Service,"[47.23781,-1.539856]",97,Rue du Moulin,44000,Nantes,22/10/2021,4,7.40,99.59,85.12,200.11,31,0.65
+Mobilite Electrique,"[50.629076,3.040947]",36,Rue du Moulin,59000,Lille,11/08/2018,7,7.40,93.06,87.33,146.48,45,0.61
+TotalEnergies Chargings Service,"[47.212989,-1.564925]",129,Rue des Peupliers,44000,Nantes,29/06/2016,10,7.40,99.56,86.76,193.59,64,0.69
+TotalEnergies Chargings Service,"[48.8507,2.375944]",3,Avenue de la Gare,75012,Paris,21/01/2015,11,22.00,92.38,96.07,194.42,49,0.46
+TotalEnergies Chargings Service,"[44.825223,-0.598443]",11,Rue de la Republique,33000,Bordeaux,10/01/2021,5,3.70,89.77,90.25,174.60,43,0.88
+Electra,"[43.288036,5.374975]",115,Avenue du Parc,13008,Marseille,20/11/2023,2,22.00,86.48,99.67,186.06,20,0.55
+Toulibeo,"[43.597803,1.456753]",66,Rue des Peupliers,31000,Toulouse,17/09/2019,6,99.99,91.45,95.61,123.92,26,0.54
+Mobilite Electrique,"[43.271327,5.404936]",155,Avenue de la Gare,13008,Marseille,25/01/2019,7,3.70,89.98,86.50,176.56,6,0.61
+TotalEnergies Chargings Service,"[50.614638,3.066238]",120,Boulevard des Acacias,59000,Lille,18/12/2023,2,99.99,85.02,91.27,2.15,69,0.80
+Electra,"[48.573976,7.73216]",4,Avenue de la Gare,67000,Strasbourg,14/10/2017,8,7.40,98.79,89.79,125.74,57,0.19
+Electra,"[47.219872,-1.549906]",78,Rue des Erables,44000,Nantes,17/08/2021,4,11.00,86.81,97.92,156.42,71,0.23
+ChargeMap,"[43.279253,5.397667]",9,Rue des Lilas,13008,Marseille,19/02/2017,9,3.70,89.75,89.36,82.76,39,0.77
+ChargeMap,"[48.841102,2.380643]",82,Avenue du Parc,75012,Paris,07/10/2021,4,3.70,99.33,92.04,99.75,75,0.88
+Electra,"[44.846408,-0.581326]",3,Boulevard des Acacias,33000,Bordeaux,25/08/2015,10,7.40,89.78,87.42,201.48,64,0.50
+Toulibeo,"[50.648148,3.049662]",137,Rue des Erables,59000,Lille,29/06/2017,9,7.40,85.55,97.73,109.88,59,0.22
+ChargeMap,"[45.777396,4.874276]",16,Rue des Erables,69003,Lyon,18/02/2015,11,3.70,98.52,89.91,125.91,3,0.28
+Mobilite Electrique,"[48.849449,2.370421]",27,Rue des Lilas,75012,Paris,25/05/2022,4,99.99,98.69,85.30,91.05,71,0.51
+TotalEnergies Chargings Service,"[44.852172,-0.569597]",74,Rue des Erables,33000,Bordeaux,20/02/2017,9,75.00,94.11,86.91,42.85,38,0.35
+Toulibeo,"[48.582343,7.752584]",147,Rue des Lilas,67000,Strasbourg,20/07/2015,10,50.00,91.52,88.57,10.79,44,0.19
+Mobilite Electrique,"[48.825525,2.398727]",13,Rue des Lilas,75012,Paris,22/08/2018,7,22.00,87.95,93.99,123.84,74,0.51
+Toulibeo,"[43.283149,5.375086]",48,Rue des Erables,13008,Marseille,28/04/2016,10,75.00,87.36,87.44,64.60,62,0.82
+TotalEnergies Chargings Service,"[48.601102,7.76318]",19,Rue des Lilas,67000,Strasbourg,08/12/2019,6,75.00,88.68,86.43,24.18,74,0.65
+TotalEnergies Chargings Service,"[47.198417,-1.540313]",175,Boulevard des Acacias,44000,Nantes,20/10/2021,4,3.70,86.68,85.26,155.82,56,0.30
+Electra,"[48.576303,7.737204]",5,Rue des Peupliers,67000,Strasbourg,28/02/2022,4,50.00,85.56,90.54,185.35,41,0.54
+ChargeMap,"[45.770155,4.870983]",12,Rue du Moulin,69003,Lyon,17/01/2020,6,7.40,85.87,93.45,73.22,7,0.75
+ChargeMap,"[43.609271,1.443166]",18,Rue des Erables,31000,Toulouse,22/03/2016,10,11.00,94.80,91.77,59.02,66,0.79
+Toulibeo,"[44.818294,-0.584953]",162,Rue des Erables,33000,Bordeaux,13/09/2021,4,75.00,98.99,93.98,108.86,61,0.76
+ChargeMap,"[50.647585,3.041751]",123,Rue du Moulin,59000,Lille,15/10/2023,2,99.99,98.22,94.63,176.22,28,0.60
+TotalEnergies Chargings Service,"[50.640205,3.063651]",22,Avenue du Parc,59000,Lille,11/02/2017,9,50.00,93.76,88.19,69.32,54,0.21
+Mobilite Electrique,"[43.623525,1.463794]",5,Rue des Erables,31000,Toulouse,23/09/2019,6,75.00,96.50,88.84,129.31,50,0.37
+Toulibeo,"[45.745187,4.845806]",35,Rue des Peupliers,69003,Lyon,22/05/2021,5,11.00,91.23,99.83,123.42,40,0.74
+ChargeMap,"[44.830653,-0.582947]",56,Avenue du Parc,33000,Bordeaux,26/01/2016,10,3.70,90.28,88.40,126.59,23,0.24
+TotalEnergies Chargings Service,"[47.229135,-1.551753]",195,Rue des Lilas,44000,Nantes,21/01/2016,10,11.00,86.00,90.95,190.30,52,0.34
+ChargeMap,"[45.762236,4.859034]",15,Rue des Lilas,69003,Lyon,27/09/2015,10,11.00,88.38,96.51,69.91,73,0.89
+Toulibeo,"[45.739793,4.870455]",129,Boulevard des Acacias,69003,Lyon,01/01/2022,4,75.00,96.45,88.21,92.82,40,0.54
+Toulibeo,"[43.264242,5.406219]",184,Rue des Erables,13008,Marseille,20/12/2016,9,75.00,94.38,87.84,40.65,60,0.43
+TotalEnergies Chargings Service,"[48.599002,7.735465]",75,Rue de la Republique,67000,Strasbourg,28/03/2016,10,75.00,87.06,90.68,6.45,61,0.89
+TotalEnergies Chargings Service,"[44.852484,-0.574375]",45,Boulevard des Acacias,33000,Bordeaux,28/11/2023,2,3.70,92.56,99.72,209.84,48,0.74
+TotalEnergies Chargings Service,"[43.251823,5.372247]",106,Avenue du Parc,13008,Marseille,30/01/2020,6,3.70,93.93,99.54,70.91,25,0.62
+TotalEnergies Chargings Service,"[50.648008,3.066017]",26,Rue des Lilas,59000,Lille,01/11/2023,2,11.00,93.13,85.12,219.60,66,0.76
+Electra,"[43.278396,5.370112]",149,Boulevard des Acacias,13008,Marseille,19/05/2019,7,75.00,91.61,92.38,102.33,64,0.45
+TotalEnergies Chargings Service,"[48.569474,7.763849]",47,Rue des Lilas,67000,Strasbourg,06/03/2015,11,50.00,94.48,97.84,149.31,57,0.52
+Mobilite Electrique,"[47.213736,-1.573243]",12,Avenue de la Gare,44000,Nantes,23/11/2015,10,11.00,95.98,90.08,103.54,3,0.76
+Toulibeo,"[50.637378,3.05636]",52,Rue des Erables,59000,Lille,27/08/2018,7,7.40,91.83,85.72,2.55,72,0.30
+TotalEnergies Chargings Service,"[47.237414,-1.536055]",19,Avenue de la Gare,44000,Nantes,31/10/2018,7,75.00,87.91,92.29,84.33,37,0.51
+Toulibeo,"[45.761849,4.879483]",54,Rue des Peupliers,69003,Lyon,14/03/2017,9,11.00,98.39,99.97,83.80,38,0.88
+ChargeMap,"[45.748539,4.874357]",77,Rue des Lilas,69003,Lyon,11/08/2016,9,99.99,94.54,92.23,141.19,2,0.47
+Electra,"[43.261041,5.375427]",30,Rue des Peupliers,13008,Marseille,23/03/2024,2,3.70,96.27,90.84,64.18,30,0.71
+TotalEnergies Chargings Service,"[43.602911,1.46295]",190,Avenue du Parc,31000,Toulouse,11/08/2015,10,99.99,89.74,92.16,164.81,54,0.42
+Electra,"[44.834734,-0.577571]",48,Rue des Erables,33000,Bordeaux,16/11/2022,3,99.99,88.35,97.37,6.15,48,0.64
+ChargeMap,"[44.830072,-0.585106]",136,Rue des Lilas,33000,Bordeaux,30/01/2018,8,3.70,86.85,94.54,182.14,74,0.30
+Mobilite Electrique,"[44.838714,-0.573236]",112,Boulevard des Acacias,33000,Bordeaux,31/05/2020,6,75.00,95.74,86.55,115.47,32,0.53
+TotalEnergies Chargings Service,"[47.217725,-1.557257]",14,Rue des Lilas,44000,Nantes,15/07/2022,3,3.70,92.59,90.89,155.05,5,0.56
+Electra,"[43.287534,5.404532]",200,Rue de la Republique,13008,Marseille,25/01/2017,9,75.00,94.67,98.27,5.63,46,0.40
+Electra,"[48.831226,2.385068]",46,Rue des Peupliers,75012,Paris,20/08/2022,3,7.40,88.75,97.21,3.13,13,0.33
+Mobilite Electrique,"[44.830933,-0.563708]",131,Rue des Erables,33000,Bordeaux,21/01/2024,2,75.00,94.53,95.35,106.13,46,0.40
+Mobilite Electrique,"[47.223708,-1.566228]",120,Rue de la Republique,44000,Nantes,25/09/2021,4,7.40,86.77,87.09,107.64,4,0.71
+Toulibeo,"[43.603306,1.452785]",52,Avenue du Parc,31000,Toulouse,05/10/2022,3,50.00,89.59,96.16,172.47,51,0.88
+Toulibeo,"[43.588068,1.461357]",21,Rue des Peupliers,31000,Toulouse,25/12/2021,4,3.70,92.02,99.51,4.59,73,0.63
+Toulibeo,"[50.633213,3.040769]",195,Rue des Peupliers,59000,Lille,14/11/2017,8,7.40,96.22,95.51,121.12,36,0.39
+ChargeMap,"[43.586886,1.440075]",83,Rue des Peupliers,31000,Toulouse,04/09/2022,3,50.00,91.53,97.62,22.23,15,0.36
+Electra,"[50.647778,3.06321]",83,Avenue de la Gare,59000,Lille,06/11/2016,9,22.00,97.98,93.32,146.38,4,0.36
+TotalEnergies Chargings Service,"[50.638971,3.060611]",122,Avenue du Parc,59000,Lille,25/11/2022,3,22.00,97.20,86.62,71.39,21,0.85
+ChargeMap,"[47.227658,-1.558649]",164,Rue de la Republique,44000,Nantes,14/04/2016,10,22.00,98.40,89.14,145.45,22,0.44
+Electra,"[48.574707,7.735433]",29,Rue du Moulin,67000,Strasbourg,11/04/2023,3,50.00,98.14,99.41,52.81,49,0.69
+Electra,"[44.84088,-0.571437]",12,Rue de la Republique,33000,Bordeaux,22/05/2023,3,22.00,89.36,97.17,150.08,47,0.41
+Mobilite Electrique,"[48.588566,7.75668]",183,Avenue de la Gare,67000,Strasbourg,22/09/2016,9,3.70,90.46,86.19,77.33,46,0.26
+ChargeMap,"[43.60224,1.439145]",140,Rue des Peupliers,31000,Toulouse,08/02/2022,4,99.99,93.26,90.45,18.47,68,0.71
+ChargeMap,"[45.748097,4.85836]",47,Rue du Moulin,69003,Lyon,06/08/2015,10,75.00,93.17,99.00,114.42,56,0.84
+ChargeMap,"[43.620179,1.44016]",141,Rue des Peupliers,31000,Toulouse,20/01/2021,5,50.00,98.33,86.61,120.94,8,0.85
+ChargeMap,"[47.203708,-1.567048]",18,Avenue de la Gare,44000,Nantes,03/03/2020,6,11.00,98.76,88.46,84.12,45,0.29
+TotalEnergies Chargings Service,"[48.851724,2.379685]",50,Rue de la Republique,75012,Paris,20/01/2016,10,3.70,95.91,93.61,136.30,47,0.32
+Mobilite Electrique,"[45.761651,4.840679]",111,Avenue du Parc,69003,Lyon,19/01/2023,3,11.00,92.93,86.00,44.38,32,0.65
+TotalEnergies Chargings Service,"[50.641092,3.038415]",200,Rue des Erables,59000,Lille,06/02/2016,10,11.00,96.10,94.04,88.58,16,0.19
+Mobilite Electrique,"[45.741532,4.867727]",98,Avenue de la Gare,69003,Lyon,02/10/2015,10,22.00,95.57,96.85,205.99,65,0.66
+ChargeMap,"[48.844576,2.383448]",159,Rue de la Republique,75012,Paris,18/08/2022,3,50.00,95.90,96.57,209.98,69,0.54
+ChargeMap,"[48.589293,7.746871]",138,Avenue de la Gare,67000,Strasbourg,01/08/2015,10,11.00,89.43,94.50,93.92,66,0.46
+TotalEnergies Chargings Service,"[50.635633,3.046778]",67,Rue de la Republique,59000,Lille,04/08/2023,2,7.40,95.21,90.76,200.87,57,0.63
+ChargeMap,"[45.77543,4.858099]",48,Rue des Erables,69003,Lyon,02/04/2017,9,11.00,91.49,95.09,154.93,63,0.72
+ChargeMap,"[43.616078,1.442189]",68,Rue des Peupliers,31000,Toulouse,30/03/2018,8,75.00,87.65,99.23,125.00,44,0.26
+Mobilite Electrique,"[43.61246,1.427888]",94,Rue de la Republique,31000,Toulouse,09/10/2020,5,75.00,95.47,88.28,103.85,71,0.27
+Mobilite Electrique,"[50.641174,3.041421]",68,Rue des Erables,59000,Lille,27/12/2015,10,3.70,87.35,89.47,144.23,31,0.52
+Mobilite Electrique,"[45.747568,4.867726]",101,Rue des Lilas,69003,Lyon,09/12/2021,4,7.40,91.33,96.67,134.86,7,0.74
+TotalEnergies Chargings Service,"[48.573584,7.754994]",152,Rue de la Republique,67000,Strasbourg,21/03/2017,9,3.70,95.14,98.36,37.34,55,0.36
+ChargeMap,"[45.756186,4.878224]",192,Rue des Peupliers,69003,Lyon,17/05/2015,11,75.00,95.28,99.50,34.14,4,0.29
+Mobilite Electrique,"[50.645246,3.069592]",41,Avenue du Parc,59000,Lille,27/03/2015,11,22.00,90.80,94.78,81.65,12,0.22
+TotalEnergies Chargings Service,"[50.644564,3.063531]",42,Rue des Lilas,59000,Lille,25/04/2016,10,3.70,88.40,93.86,35.47,24,0.89
+Electra,"[44.826565,-0.589726]",53,Rue des Erables,33000,Bordeaux,29/01/2016,10,50.00,88.11,91.08,218.34,36,0.87
+Toulibeo,"[43.593542,1.458408]",162,Avenue de la Gare,31000,Toulouse,22/05/2020,6,7.40,98.05,96.33,154.67,48,0.40
+Mobilite Electrique,"[48.836114,2.381879]",79,Avenue du Parc,75012,Paris,22/07/2020,5,75.00,92.46,97.72,175.48,13,0.69
+Mobilite Electrique,"[47.221574,-1.555771]",151,Rue des Peupliers,44000,Nantes,25/01/2022,4,50.00,97.48,90.66,91.48,31,0.57
+TotalEnergies Chargings Service,"[45.756492,4.859056]",173,Rue de la Republique,69003,Lyon,22/02/2016,10,3.70,94.30,90.21,150.08,30,0.71
+ChargeMap,"[47.219084,-1.553498]",55,Rue des Erables,44000,Nantes,14/02/2017,9,22.00,96.36,96.89,148.46,75,0.23
+TotalEnergies Chargings Service,"[43.597858,1.442714]",184,Rue des Lilas,31000,Toulouse,21/12/2016,9,99.99,93.78,91.29,66.17,51,0.47
+Toulibeo,"[50.617014,3.040443]",67,Rue des Lilas,59000,Lille,05/02/2024,2,50.00,94.47,86.02,64.12,47,0.57
+Mobilite Electrique,"[48.59108,7.763297]",79,Rue des Erables,67000,Strasbourg,26/04/2018,8,75.00,96.92,88.30,128.42,70,0.64
+Toulibeo,"[47.200405,-1.546411]",13,Rue de la Republique,44000,Nantes,24/01/2022,4,11.00,98.49,89.96,177.51,37,0.51
+ChargeMap,"[48.833058,2.405229]",186,Rue des Lilas,75012,Paris,04/02/2016,10,3.70,95.68,88.09,95.48,11,0.63
+Toulibeo,"[45.774228,4.864997]",76,Rue des Erables,69003,Lyon,03/02/2023,3,99.99,99.62,99.88,68.32,49,0.38
+TotalEnergies Chargings Service,"[47.208954,-1.570068]",120,Rue des Lilas,44000,Nantes,24/01/2024,2,7.40,87.67,85.50,203.32,66,0.41
+TotalEnergies Chargings Service,"[50.637663,3.072458]",107,Boulevard des Acacias,59000,Lille,03/02/2018,8,22.00,92.72,93.50,117.88,11,0.62
+Toulibeo,"[47.204359,-1.546821]",181,Avenue du Parc,44000,Nantes,31/10/2017,8,11.00,90.43,96.74,209.52,40,0.74
+ChargeMap,"[43.281698,5.370397]",31,Rue des Erables,13008,Marseille,13/09/2016,9,22.00,98.20,97.52,142.87,4,0.56
+Mobilite Electrique,"[50.617276,3.046553]",33,Rue de la Republique,59000,Lille,30/11/2019,6,99.99,87.79,86.37,47.28,23,0.87
+TotalEnergies Chargings Service,"[48.596808,7.72999]",72,Boulevard des Acacias,67000,Strasbourg,02/09/2023,2,22.00,93.11,91.92,109.24,16,0.19
+ChargeMap,"[48.841716,2.377176]",6,Boulevard des Acacias,75012,Paris,20/07/2021,4,50.00,92.76,91.93,64.59,19,0.46
+Electra,"[43.597572,1.436216]",48,Rue des Lilas,31000,Toulouse,12/10/2016,9,75.00,87.18,88.36,126.00,41,0.66
+ChargeMap,"[43.61723,1.444332]",63,Rue du Moulin,31000,Toulouse,27/07/2022,3,50.00,86.25,97.82,210.00,13,0.40
+ChargeMap,"[48.825383,2.389601]",26,Rue des Peupliers,75012,Paris,16/12/2018,7,22.00,98.08,85.29,164.27,5,0.40
+Mobilite Electrique,"[45.75723,4.878207]",15,Rue des Peupliers,69003,Lyon,08/08/2021,4,99.99,95.47,93.15,183.93,13,0.42
+ChargeMap,"[44.840654,-0.562681]",143,Avenue du Parc,33000,Bordeaux,07/02/2018,8,11.00,88.84,92.79,115.31,59,0.43
+Toulibeo,"[43.585915,1.457758]",127,Boulevard des Acacias,31000,Toulouse,17/04/2019,7,75.00,87.61,96.37,64.61,43,0.69
+Mobilite Electrique,"[43.59567,1.437609]",118,Rue des Erables,31000,Toulouse,26/07/2017,8,22.00,96.14,96.19,8.29,32,0.50
+Mobilite Electrique,"[45.77437,4.852609]",102,Avenue du Parc,69003,Lyon,02/09/2017,8,11.00,98.74,85.23,195.35,31,0.52
+Electra,"[48.584791,7.749924]",71,Rue des Erables,67000,Strasbourg,23/09/2021,4,50.00,85.51,99.67,162.54,40,0.86
+Toulibeo,"[48.851093,2.399724]",84,Avenue du Parc,75012,Paris,09/10/2018,7,50.00,90.08,97.63,2.02,73,0.66
+Mobilite Electrique,"[48.830829,2.386578]",138,Rue des Lilas,75012,Paris,19/03/2019,7,11.00,85.94,89.00,106.13,55,0.44
+ChargeMap,"[43.59965,1.444198]",166,Avenue du Parc,31000,Toulouse,02/12/2016,9,3.70,98.06,89.74,158.32,38,0.67
+Electra,"[43.618342,1.453115]",161,Rue du Moulin,31000,Toulouse,16/06/2019,7,50.00,96.33,91.36,34.61,19,0.24
+Toulibeo,"[45.744427,4.872711]",17,Boulevard des Acacias,69003,Lyon,05/05/2022,4,99.99,85.17,92.20,66.02,3,0.60
+Mobilite Electrique,"[48.83744,2.38249]",167,Boulevard des Acacias,75012,Paris,05/07/2021,4,50.00,92.93,85.45,172.36,22,0.83
+ChargeMap,"[48.844006,2.382926]",172,Rue de la Republique,75012,Paris,02/05/2022,4,11.00,99.64,92.29,22.61,41,0.80
+Toulibeo,"[48.839872,2.394665]",118,Rue du Moulin,75012,Paris,22/09/2022,3,50.00,93.81,96.07,172.73,48,0.64
+Mobilite Electrique,"[50.61301,3.039849]",76,Rue des Lilas,59000,Lille,11/05/2017,9,75.00,97.61,93.29,203.33,61,0.23
+Mobilite Electrique,"[48.839574,2.38409]",97,Rue des Lilas,75012,Paris,04/12/2018,7,3.70,99.30,87.57,51.47,40,0.79
+TotalEnergies Chargings Service,"[44.828781,-0.57567]",76,Boulevard des Acacias,33000,Bordeaux,08/01/2023,3,3.70,99.32,93.50,30.62,9,0.51
+ChargeMap,"[43.277716,5.373401]",48,Rue des Erables,13008,Marseille,19/06/2019,7,50.00,93.65,94.52,83.56,47,0.79
+Mobilite Electrique,"[48.848573,2.374798]",13,Rue de la Republique,75012,Paris,15/09/2023,2,7.40,94.34,86.24,19.25,1,0.35
+ChargeMap,"[48.592937,7.734733]",132,Rue des Peupliers,67000,Strasbourg,01/04/2015,11,11.00,85.84,89.63,54.13,26,0.33
+Electra,"[50.642181,3.057826]",171,Boulevard des Acacias,59000,Lille,14/06/2016,10,11.00,89.91,98.17,207.61,59,0.71
+TotalEnergies Chargings Service,"[43.597554,1.447963]",91,Avenue de la Gare,31000,Toulouse,23/08/2020,5,75.00,98.28,92.92,37.76,54,0.41
+Toulibeo,"[48.575,7.754487]",36,Rue des Erables,67000,Strasbourg,28/02/2020,6,11.00,91.52,92.75,198.20,8,0.65
+Mobilite Electrique,"[44.825537,-0.597035]",41,Rue de la Republique,33000,Bordeaux,29/05/2019,7,11.00,89.73,91.06,93.52,49,0.31
+TotalEnergies Chargings Service,"[50.636531,3.05255]",51,Rue du Moulin,59000,Lille,11/10/2018,7,75.00,94.93,95.34,168.95,66,0.40
+Toulibeo,"[48.837059,2.393196]",154,Rue du Moulin,75012,Paris,27/08/2021,4,50.00,92.01,87.30,76.61,4,0.69
+TotalEnergies Chargings Service,"[48.584427,7.764064]",187,Rue de la Republique,67000,Strasbourg,04/03/2022,4,99.99,85.37,88.68,63.30,42,0.58
+Electra,"[50.635958,3.069832]",86,Rue de la Republique,59000,Lille,20/11/2015,10,7.40,85.08,96.18,214.23,62,0.55
+ChargeMap,"[43.262342,5.407562]",128,Rue des Lilas,13008,Marseille,31/10/2016,9,3.70,96.75,88.36,62.88,70,0.67
+Electra,"[44.839781,-0.583408]",57,Rue du Moulin,33000,Bordeaux,31/05/2020,6,3.70,94.45,93.82,4.50,33,0.45
+Electra,"[43.620912,1.453348]",123,Avenue du Parc,31000,Toulouse,09/02/2018,8,75.00,94.91,85.37,177.51,47,0.70
+Electra,"[43.286707,5.395055]",8,Rue des Lilas,13008,Marseille,10/12/2022,3,99.99,99.62,95.35,172.17,12,0.87
+Mobilite Electrique,"[47.225628,-1.538025]",188,Avenue du Parc,44000,Nantes,07/03/2015,11,99.99,86.85,98.09,91.33,41,0.76
+Mobilite Electrique,"[48.823297,2.398196]",137,Rue des Peupliers,75012,Paris,10/12/2018,7,99.99,92.14,91.54,17.99,5,0.78
+ChargeMap,"[44.823767,-0.586121]",183,Boulevard des Acacias,33000,Bordeaux,10/05/2021,5,50.00,85.87,88.03,167.86,33,0.34
+Electra,"[50.617446,3.063162]",80,Avenue de la Gare,59000,Lille,11/01/2015,11,7.40,88.70,86.97,85.51,57,0.70
+ChargeMap,"[45.774961,4.864369]",117,Rue du Moulin,69003,Lyon,08/11/2018,7,3.70,96.73,97.52,35.38,4,0.61
+ChargeMap,"[47.236154,-1.571727]",126,Avenue de la Gare,44000,Nantes,19/02/2022,4,22.00,98.98,86.89,196.34,71,0.65
+Toulibeo,"[45.773903,4.841235]",136,Rue des Erables,69003,Lyon,09/03/2018,8,7.40,93.07,97.16,19.70,41,0.51
+Electra,"[48.576874,7.750066]",77,Boulevard des Acacias,67000,Strasbourg,06/04/2018,8,75.00,98.52,97.52,40.80,1,0.54
+TotalEnergies Chargings Service,"[44.830846,-0.575472]",109,Rue des Lilas,33000,Bordeaux,04/12/2019,6,99.99,93.36,95.99,96.56,5,0.59
+ChargeMap,"[48.574749,7.738524]",51,Rue des Lilas,67000,Strasbourg,21/03/2019,7,99.99,95.04,89.34,149.20,15,0.76
+Electra,"[43.619943,1.433233]",68,Rue des Lilas,31000,Toulouse,01/12/2016,9,3.70,87.13,88.74,60.31,6,0.78
+Mobilite Electrique,"[48.840151,2.403824]",78,Rue du Moulin,75012,Paris,20/08/2016,9,75.00,97.26,92.71,113.86,50,0.78
+ChargeMap,"[43.269652,5.408659]",154,Rue de la Republique,13008,Marseille,25/09/2023,2,50.00,97.25,99.50,65.79,50,0.61
+Electra,"[43.27398,5.389016]",16,Boulevard des Acacias,13008,Marseille,14/06/2018,8,11.00,93.35,89.81,29.97,74,0.76
+Toulibeo,"[48.855759,2.390753]",58,Rue du Moulin,75012,Paris,26/04/2018,8,22.00,97.35,89.73,3.32,12,0.70
+Mobilite Electrique,"[45.747427,4.86579]",144,Rue de la Republique,69003,Lyon,05/01/2019,7,50.00,93.76,97.49,59.52,10,0.59
+TotalEnergies Chargings Service,"[44.856589,-0.560866]",123,Boulevard des Acacias,33000,Bordeaux,06/01/2016,10,11.00,99.18,95.39,91.63,33,0.88
+Electra,"[44.853417,-0.585904]",159,Rue des Erables,33000,Bordeaux,07/05/2017,9,75.00,88.47,99.78,34.65,22,0.53
+Toulibeo,"[48.830119,2.391586]",66,Rue des Erables,75012,Paris,03/12/2019,6,22.00,96.00,87.82,11.87,15,0.24
+Mobilite Electrique,"[43.274278,5.385591]",72,Avenue du Parc,13008,Marseille,08/05/2016,10,7.40,96.83,98.72,118.77,30,0.73
+ChargeMap,"[43.61539,1.452417]",110,Avenue du Parc,31000,Toulouse,16/10/2023,2,22.00,96.88,91.59,34.77,33,0.32
+Toulibeo,"[43.281416,5.372387]",88,Rue des Lilas,13008,Marseille,26/12/2023,2,3.70,85.96,94.15,40.65,57,0.82
+Mobilite Electrique,"[48.592243,7.753336]",54,Avenue de la Gare,67000,Strasbourg,09/12/2019,6,3.70,91.39,92.96,189.82,21,0.75
+Toulibeo,"[50.640122,3.067541]",166,Boulevard des Acacias,59000,Lille,12/02/2020,6,99.99,88.45,89.44,16.28,21,0.23
+ChargeMap,"[43.284241,5.401784]",33,Rue des Lilas,13008,Marseille,31/08/2016,9,22.00,85.94,89.18,208.98,46,0.40
+Toulibeo,"[48.858051,2.387876]",99,Rue de la Republique,75012,Paris,22/06/2017,9,3.70,93.16,92.78,188.07,17,0.58
+TotalEnergies Chargings Service,"[48.840255,2.409444]",148,Rue des Erables,75012,Paris,31/03/2024,2,75.00,89.35,93.55,147.94,5,0.66
+Mobilite Electrique,"[47.20042,-1.572417]",124,Rue des Lilas,44000,Nantes,09/07/2023,2,22.00,95.47,98.29,171.88,31,0.31
+TotalEnergies Chargings Service,"[45.745419,4.863376]",13,Boulevard des Acacias,69003,Lyon,07/03/2019,7,50.00,94.06,90.94,14.00,48,0.80
+TotalEnergies Chargings Service,"[43.27495,5.388047]",189,Boulevard des Acacias,13008,Marseille,29/10/2017,8,22.00,89.26,86.19,42.49,65,0.22
+Toulibeo,"[48.851801,2.404356]",12,Rue des Erables,75012,Paris,09/08/2022,3,75.00,86.55,90.59,165.84,19,0.73
+TotalEnergies Chargings Service,"[50.625515,3.055359]",144,Rue des Erables,59000,Lille,24/12/2017,8,75.00,93.62,94.75,2.60,41,0.24
+ChargeMap,"[47.217107,-1.549891]",53,Rue des Peupliers,44000,Nantes,09/01/2018,8,99.99,90.92,95.05,138.49,72,0.44
+ChargeMap,"[48.836292,2.401762]",64,Boulevard des Acacias,75012,Paris,15/02/2021,5,7.40,88.44,96.57,100.50,52,0.61
+Electra,"[43.591035,1.432457]",82,Avenue du Parc,31000,Toulouse,28/06/2018,8,3.70,98.19,89.59,76.30,18,0.66
+TotalEnergies Chargings Service,"[48.595908,7.754958]",71,Rue du Moulin,67000,Strasbourg,09/04/2022,4,7.40,98.39,87.69,49.47,32,0.33
+ChargeMap,"[43.5861,1.447418]",120,Rue du Moulin,31000,Toulouse,13/02/2015,11,22.00,96.46,94.34,189.92,1,0.60
+TotalEnergies Chargings Service,"[43.611942,1.434208]",62,Rue du Moulin,31000,Toulouse,25/07/2020,5,22.00,93.24,86.45,78.89,5,0.46
+Electra,"[48.586396,7.764321]",161,Boulevard des Acacias,67000,Strasbourg,16/12/2020,5,75.00,89.59,85.90,108.46,38,0.66
+Mobilite Electrique,"[48.582375,7.755296]",138,Rue du Moulin,67000,Strasbourg,13/12/2021,4,22.00,86.98,93.57,137.89,23,0.20
+Mobilite Electrique,"[47.216439,-1.55296]",36,Rue des Erables,44000,Nantes,07/02/2021,5,11.00,89.19,94.31,151.75,11,0.86
+TotalEnergies Chargings Service,"[44.851405,-0.597066]",175,Rue de la Republique,33000,Bordeaux,04/07/2016,9,99.99,86.82,91.88,130.25,47,0.22
+ChargeMap,"[48.85302,2.402565]",44,Avenue de la Gare,75012,Paris,05/10/2018,7,11.00,85.19,93.86,121.36,44,0.56
+Toulibeo,"[48.575874,7.739463]",95,Boulevard des Acacias,67000,Strasbourg,29/12/2016,9,50.00,89.93,87.45,161.16,33,0.71
+Toulibeo,"[47.224139,-1.557653]",50,Avenue du Parc,44000,Nantes,09/07/2016,9,11.00,98.49,99.01,106.49,11,0.23
+Mobilite Electrique,"[48.846061,2.408894]",62,Rue de la Republique,75012,Paris,01/01/2016,10,22.00,85.03,90.95,194.74,12,0.26
+TotalEnergies Chargings Service,"[48.577908,7.736009]",155,Avenue du Parc,67000,Strasbourg,25/08/2015,10,50.00,89.83,86.24,150.05,18,0.45
+Mobilite Electrique,"[43.622428,1.455844]",112,Boulevard des Acacias,31000,Toulouse,29/11/2020,5,50.00,95.88,92.77,115.59,65,0.67
+ChargeMap,"[43.590146,1.435617]",17,Rue des Lilas,31000,Toulouse,27/12/2015,10,50.00,85.58,87.01,149.69,47,0.39
+Electra,"[43.284011,5.377686]",120,Rue de la Republique,13008,Marseille,08/02/2024,2,11.00,87.42,87.40,67.67,31,0.83
+Mobilite Electrique,"[48.855101,2.409605]",164,Rue du Moulin,75012,Paris,25/09/2023,2,7.40,94.31,95.33,207.59,72,0.62
+TotalEnergies Chargings Service,"[43.26248,5.370932]",1,Rue du Moulin,13008,Marseille,28/01/2021,5,7.40,97.02,87.74,208.87,54,0.82
+Electra,"[43.289867,5.40657]",195,Rue des Peupliers,13008,Marseille,05/09/2018,7,11.00,94.13,91.08,14.50,61,0.36
+TotalEnergies Chargings Service,"[47.207082,-1.543014]",167,Avenue de la Gare,44000,Nantes,22/06/2017,9,3.70,87.86,98.41,22.37,46,0.57
+Toulibeo,"[43.275594,5.383653]",20,Rue du Moulin,13008,Marseille,05/01/2018,8,50.00,98.48,93.67,188.90,36,0.21
+Toulibeo,"[48.579084,7.742757]",160,Boulevard des Acacias,67000,Strasbourg,20/06/2022,4,50.00,99.68,91.63,162.44,32,0.86
+Toulibeo,"[43.267876,5.375189]",143,Rue des Lilas,13008,Marseille,05/02/2017,9,7.40,87.39,88.21,40.17,17,0.80
+Toulibeo,"[47.215235,-1.536444]",151,Rue de la Republique,44000,Nantes,09/08/2018,7,7.40,90.12,88.90,4.18,43,0.42
+Electra,"[48.828636,2.408309]",183,Rue des Peupliers,75012,Paris,16/05/2022,4,75.00,96.64,97.30,29.65,41,0.78
+Electra,"[48.840443,2.386996]",95,Rue des Erables,75012,Paris,22/02/2017,9,50.00,85.56,86.26,166.42,68,0.20
+Toulibeo,"[48.576889,7.745443]",37,Boulevard des Acacias,67000,Strasbourg,07/05/2016,10,11.00,97.38,95.80,93.93,75,0.31
+Electra,"[43.613528,1.446058]",70,Boulevard des Acacias,31000,Toulouse,14/10/2022,3,22.00,99.23,89.98,215.87,39,0.43
+TotalEnergies Chargings Service,"[48.837691,2.404498]",144,Rue des Lilas,75012,Paris,11/11/2017,8,99.99,89.02,92.72,5.27,32,0.33
+Toulibeo,"[44.836554,-0.595596]",116,Boulevard des Acacias,33000,Bordeaux,20/06/2020,6,75.00,95.90,87.89,216.46,67,0.21
+Electra,"[43.264116,5.379963]",144,Avenue de la Gare,13008,Marseille,18/07/2022,3,75.00,88.85,95.21,145.98,8,0.21
+Mobilite Electrique,"[44.830484,-0.559605]",135,Rue des Erables,33000,Bordeaux,05/05/2022,4,7.40,87.38,99.49,142.49,54,0.41
+Mobilite Electrique,"[43.251759,5.394866]",4,Rue de la Republique,13008,Marseille,24/05/2015,11,75.00,85.71,95.34,23.81,34,0.65
+Electra,"[43.25925,5.385055]",113,Rue des Lilas,13008,Marseille,27/10/2018,7,7.40,90.09,92.94,70.69,68,0.26
+TotalEnergies Chargings Service,"[48.828698,2.394214]",18,Rue de la Republique,75012,Paris,17/03/2015,11,50.00,89.85,88.44,63.33,49,0.72
+TotalEnergies Chargings Service,"[48.594329,7.764186]",94,Avenue de la Gare,67000,Strasbourg,02/08/2019,6,7.40,92.93,85.17,171.84,69,0.42
+Toulibeo,"[48.571774,7.744216]",49,Rue des Lilas,67000,Strasbourg,06/10/2018,7,22.00,99.48,94.04,76.11,27,0.32
+Mobilite Electrique,"[47.220456,-1.550961]",132,Boulevard des Acacias,44000,Nantes,22/04/2022,4,99.99,93.82,98.52,200.28,62,0.60
+Toulibeo,"[48.822651,2.404394]",199,Rue des Erables,75012,Paris,06/01/2021,5,50.00,98.17,86.99,161.34,51,0.85
+Toulibeo,"[45.738862,4.861911]",131,Rue des Peupliers,69003,Lyon,01/04/2023,3,99.99,87.89,99.09,199.83,61,0.56
+Toulibeo,"[47.214584,-1.557958]",57,Avenue du Parc,44000,Nantes,13/04/2022,4,75.00,95.47,85.17,182.11,52,0.32
+TotalEnergies Chargings Service,"[48.836143,2.392057]",24,Rue des Peupliers,75012,Paris,26/02/2023,3,11.00,88.48,97.21,189.36,70,0.44
+Mobilite Electrique,"[48.84696,2.405123]",1,Avenue du Parc,75012,Paris,28/12/2016,9,99.99,88.55,89.64,176.42,32,0.64
+ChargeMap,"[43.277302,5.39711]",131,Rue du Moulin,13008,Marseille,30/05/2020,6,22.00,98.01,90.22,102.45,6,0.81
+Toulibeo,"[50.612564,3.054693]",117,Avenue du Parc,59000,Lille,25/02/2019,7,7.40,97.08,85.64,63.57,70,0.19
+TotalEnergies Chargings Service,"[48.842277,2.372357]",70,Boulevard des Acacias,75012,Paris,04/12/2022,3,3.70,97.77,85.76,55.65,5,0.30
+TotalEnergies Chargings Service,"[43.255763,5.405254]",148,Rue des Erables,13008,Marseille,27/11/2016,9,75.00,95.06,96.16,138.49,50,0.67
+Electra,"[47.230354,-1.554806]",167,Rue des Lilas,44000,Nantes,26/06/2023,3,3.70,88.16,97.53,187.21,19,0.72
+TotalEnergies Chargings Service,"[45.74763,4.849179]",135,Rue des Peupliers,69003,Lyon,20/07/2022,3,22.00,98.45,92.06,133.19,13,0.55
+Toulibeo,"[43.606836,1.436954]",4,Rue du Moulin,31000,Toulouse,31/07/2015,10,11.00,99.03,91.73,7.16,2,0.48
+Electra,"[50.640648,3.038171]",74,Rue des Erables,59000,Lille,13/06/2019,7,7.40,92.80,92.36,1.47,55,0.78
+Toulibeo,"[44.827335,-0.593618]",91,Rue des Lilas,33000,Bordeaux,09/12/2017,8,7.40,85.53,85.45,159.99,45,0.62
+Electra,"[50.609965,3.069049]",190,Rue des Erables,59000,Lille,18/01/2021,5,11.00,87.06,98.38,59.19,34,0.58
+Electra,"[44.825958,-0.567054]",5,Rue du Moulin,33000,Bordeaux,23/01/2020,6,75.00,98.80,93.23,115.46,44,0.61
+Electra,"[50.610931,3.060755]",42,Avenue de la Gare,59000,Lille,11/02/2015,11,11.00,90.33,93.85,62.47,2,0.43
+Mobilite Electrique,"[47.204876,-1.56329]",161,Rue des Peupliers,44000,Nantes,25/08/2017,8,7.40,96.20,90.74,76.75,70,0.86
+Mobilite Electrique,"[48.850827,2.390941]",84,Rue de la Republique,75012,Paris,25/04/2015,11,7.40,87.41,92.25,11.36,50,0.70
+Mobilite Electrique,"[43.267499,5.3856]",169,Avenue de la Gare,13008,Marseille,10/01/2018,8,99.99,99.04,93.07,88.23,15,0.26
+Toulibeo,"[45.746583,4.874599]",154,Rue des Erables,69003,Lyon,15/11/2017,8,7.40,99.80,87.10,88.29,17,0.68
+Mobilite Electrique,"[43.257415,5.409678]",144,Rue des Lilas,13008,Marseille,27/09/2016,9,3.70,91.19,91.92,97.44,34,0.70
+Electra,"[43.614447,1.44592]",32,Boulevard des Acacias,31000,Toulouse,09/08/2023,2,11.00,86.18,94.44,4.55,47,0.88
+ChargeMap,"[44.837628,-0.563783]",98,Rue de la Republique,33000,Bordeaux,16/05/2018,8,75.00,94.04,92.64,60.13,73,0.43
+ChargeMap,"[47.219638,-1.537813]",151,Boulevard des Acacias,44000,Nantes,24/09/2019,6,99.99,97.55,94.48,197.82,54,0.39
+Toulibeo,"[48.8218,2.381743]",94,Rue de la Republique,75012,Paris,18/05/2018,8,11.00,90.89,89.02,75.45,28,0.66
+ChargeMap,"[50.646301,3.061684]",71,Rue des Lilas,59000,Lille,23/02/2024,2,11.00,97.24,99.59,146.59,74,0.88
+Electra,"[47.229542,-1.561347]",40,Boulevard des Acacias,44000,Nantes,06/10/2017,8,99.99,87.37,86.36,214.48,17,0.35
+Electra,"[47.228817,-1.567973]",55,Rue des Peupliers,44000,Nantes,05/06/2015,11,22.00,93.75,86.63,42.07,45,0.48
+Mobilite Electrique,"[48.60285,7.75388]",153,Boulevard des Acacias,67000,Strasbourg,29/05/2017,9,50.00,91.77,97.78,108.90,64,0.74
+TotalEnergies Chargings Service,"[48.852412,2.399024]",171,Rue des Lilas,75012,Paris,18/06/2021,5,7.40,89.24,99.51,81.40,6,0.46
+ChargeMap,"[48.839436,2.386924]",58,Rue des Peupliers,75012,Paris,18/06/2018,8,7.40,95.73,85.97,5.04,63,0.52
+Mobilite Electrique,"[50.629829,3.044772]",161,Rue des Erables,59000,Lille,24/12/2018,7,99.99,92.13,86.64,32.09,37,0.49
+Mobilite Electrique,"[47.229377,-1.563322]",70,Rue de la Republique,44000,Nantes,23/11/2017,8,3.70,86.76,98.76,133.53,70,0.34
+Electra,"[43.596354,1.436317]",67,Rue des Lilas,31000,Toulouse,12/08/2018,7,50.00,89.17,95.42,171.52,2,0.35
+Toulibeo,"[48.584006,7.759311]",69,Avenue de la Gare,67000,Strasbourg,07/03/2020,6,11.00,93.81,92.01,167.03,55,0.79
+Toulibeo,"[48.602799,7.73426]",72,Rue du Moulin,67000,Strasbourg,29/06/2018,8,22.00,92.72,85.60,49.27,55,0.56
+Mobilite Electrique,"[48.584998,7.736327]",104,Rue de la Republique,67000,Strasbourg,26/06/2022,4,22.00,90.62,98.34,143.31,2,0.59
+TotalEnergies Chargings Service,"[44.848914,-0.5705]",72,Rue de la Republique,33000,Bordeaux,22/11/2020,5,3.70,90.58,96.72,184.60,11,0.89
+TotalEnergies Chargings Service,"[50.636032,3.061745]",24,Rue des Peupliers,59000,Lille,21/04/2016,10,99.99,88.42,99.85,58.56,41,0.86
+Toulibeo,"[45.748214,4.850254]",197,Rue des Erables,69003,Lyon,13/11/2021,4,3.70,93.08,91.67,72.35,2,0.61
+Mobilite Electrique,"[50.62665,3.067092]",81,Avenue de la Gare,59000,Lille,28/02/2020,6,75.00,89.79,98.96,121.44,54,0.44
+TotalEnergies Chargings Service,"[48.84442,2.402902]",133,Boulevard des Acacias,75012,Paris,17/03/2019,7,11.00,87.12,94.07,66.53,28,0.69
+Electra,"[45.74373,4.862348]",108,Boulevard des Acacias,69003,Lyon,06/07/2021,4,50.00,92.67,90.17,206.95,25,0.44
+Toulibeo,"[43.588093,1.452435]",180,Rue de la Republique,31000,Toulouse,15/07/2022,3,11.00,89.70,86.53,170.13,16,0.73
+Mobilite Electrique,"[50.634821,3.068382]",119,Rue des Lilas,59000,Lille,25/07/2017,8,7.40,86.25,95.02,32.78,39,0.48
+ChargeMap,"[44.855208,-0.579609]",52,Rue de la Republique,33000,Bordeaux,21/01/2024,2,99.99,85.32,86.47,66.39,19,0.68
+TotalEnergies Chargings Service,"[45.75685,4.869094]",78,Rue du Moulin,69003,Lyon,12/08/2016,9,11.00,99.98,87.94,114.14,72,0.20
+Electra,"[43.258877,5.390285]",149,Boulevard des Acacias,13008,Marseille,19/03/2024,2,50.00,87.23,96.50,101.83,55,0.52
+Electra,"[48.573574,7.743869]",163,Rue des Erables,67000,Strasbourg,23/03/2019,7,50.00,91.65,91.47,99.69,28,0.69
+ChargeMap,"[43.586,1.462644]",106,Avenue du Parc,31000,Toulouse,17/01/2019,7,3.70,96.69,97.46,44.60,1,0.52
+Mobilite Electrique,"[50.619517,3.07079]",31,Rue des Lilas,59000,Lille,07/07/2016,9,3.70,94.80,88.96,207.71,58,0.41
+ChargeMap,"[43.271809,5.379071]",126,Rue des Peupliers,13008,Marseille,18/05/2021,5,11.00,98.90,88.59,183.03,46,0.86
+Toulibeo,"[50.632484,3.042777]",194,Rue des Erables,59000,Lille,21/12/2017,8,50.00,86.09,87.29,166.67,48,0.64
+TotalEnergies Chargings Service,"[48.824035,2.407946]",150,Rue de la Republique,75012,Paris,06/10/2021,4,99.99,94.06,93.68,61.96,33,0.83
+Mobilite Electrique,"[48.60015,7.7312]",122,Rue des Lilas,67000,Strasbourg,05/04/2018,8,3.70,99.80,96.74,210.21,48,0.47
+Electra,"[48.844859,2.389142]",191,Rue des Erables,75012,Paris,23/10/2016,9,99.99,90.78,97.77,57.44,61,0.67
+Toulibeo,"[48.600828,7.730838]",154,Rue des Peupliers,67000,Strasbourg,16/02/2023,3,3.70,90.44,90.43,189.14,26,0.34
+TotalEnergies Chargings Service,"[45.753794,4.872822]",181,Boulevard des Acacias,69003,Lyon,25/04/2023,3,11.00,88.67,89.79,2.82,28,0.39
+Electra,"[47.2281,-1.543121]",195,Rue de la Republique,44000,Nantes,10/08/2016,9,3.70,90.53,90.61,209.97,59,0.64
+TotalEnergies Chargings Service,"[44.856413,-0.583753]",160,Avenue du Parc,33000,Bordeaux,10/10/2021,4,75.00,92.79,99.90,64.12,51,0.33
+Electra,"[44.839835,-0.563605]",131,Boulevard des Acacias,33000,Bordeaux,30/09/2016,9,7.40,91.64,89.18,141.15,69,0.73
+Mobilite Electrique,"[48.582559,7.742378]",54,Rue des Erables,67000,Strasbourg,21/09/2017,8,3.70,85.84,85.73,160.42,53,0.25
+Toulibeo,"[50.621955,3.073608]",72,Rue de la Republique,59000,Lille,14/05/2017,9,11.00,97.79,87.81,124.72,23,0.57
+Mobilite Electrique,"[45.763168,4.874747]",171,Avenue du Parc,69003,Lyon,15/02/2015,11,22.00,86.34,93.66,49.84,22,0.47
+TotalEnergies Chargings Service,"[48.598326,7.754206]",110,Rue des Erables,67000,Strasbourg,02/09/2018,7,75.00,92.37,85.55,79.82,52,0.40
+Electra,"[43.618028,1.443892]",184,Rue des Lilas,31000,Toulouse,16/04/2019,7,11.00,87.94,97.64,155.67,17,0.37
+Toulibeo,"[44.840231,-0.572599]",129,Rue de la Republique,33000,Bordeaux,11/05/2021,5,11.00,88.83,94.47,56.43,23,0.41
+ChargeMap,"[43.271041,5.407134]",136,Rue des Peupliers,13008,Marseille,19/01/2015,11,99.99,88.31,91.08,2.66,6,0.75
+ChargeMap,"[43.597085,1.425854]",38,Rue des Erables,31000,Toulouse,15/01/2022,4,22.00,92.66,94.81,3.09,35,0.46
+TotalEnergies Chargings Service,"[47.21311,-1.559247]",54,Rue des Peupliers,44000,Nantes,11/06/2019,7,7.40,93.37,98.33,70.03,21,0.22
+TotalEnergies Chargings Service,"[47.219189,-1.553218]",110,Rue de la Republique,44000,Nantes,16/01/2021,5,11.00,91.88,85.55,200.63,68,0.57
+ChargeMap,"[50.634801,3.070484]",66,Avenue de la Gare,59000,Lille,10/06/2018,8,99.99,95.12,88.53,38.82,28,0.57
+TotalEnergies Chargings Service,"[48.56448,7.754105]",59,Rue des Peupliers,67000,Strasbourg,31/03/2022,4,99.99,97.22,95.09,63.06,26,0.59
+Toulibeo,"[43.607233,1.443348]",115,Rue des Peupliers,31000,Toulouse,07/02/2016,10,99.99,98.58,89.44,30.55,10,0.31
+Mobilite Electrique,"[43.61641,1.430241]",143,Boulevard des Acacias,31000,Toulouse,07/11/2022,3,7.40,92.76,89.27,97.44,51,0.37
+TotalEnergies Chargings Service,"[50.620898,3.075095]",6,Rue des Peupliers,59000,Lille,03/09/2016,9,11.00,85.33,91.08,188.38,43,0.79
+ChargeMap,"[43.606744,1.432465]",92,Rue des Erables,31000,Toulouse,15/01/2022,4,22.00,97.65,93.76,193.04,50,0.33
+TotalEnergies Chargings Service,"[47.206952,-1.553973]",16,Rue des Peupliers,44000,Nantes,02/09/2018,7,99.99,91.97,86.16,106.28,29,0.19
+Toulibeo,"[47.205713,-1.563595]",115,Avenue de la Gare,44000,Nantes,21/12/2017,8,50.00,97.58,87.79,89.44,4,0.22
+Electra,"[43.60565,1.452773]",100,Boulevard des Acacias,31000,Toulouse,15/01/2016,10,22.00,91.66,99.13,20.08,37,0.37
+Toulibeo,"[44.840188,-0.581706]",67,Avenue du Parc,33000,Bordeaux,13/01/2023,3,75.00,94.32,90.81,95.11,74,0.70
+Electra,"[43.289141,5.391837]",53,Boulevard des Acacias,13008,Marseille,08/11/2016,9,22.00,96.00,97.82,64.88,22,0.35
+TotalEnergies Chargings Service,"[47.220512,-1.559688]",24,Avenue de la Gare,44000,Nantes,25/04/2018,8,7.40,88.59,97.67,82.89,3,0.71
+TotalEnergies Chargings Service,"[48.835383,2.404912]",188,Rue de la Republique,75012,Paris,24/01/2022,4,50.00,93.81,88.17,181.48,41,0.57
+TotalEnergies Chargings Service,"[50.642105,3.047847]",17,Boulevard des Acacias,59000,Lille,08/10/2021,4,50.00,86.49,91.56,83.39,39,0.38
+Toulibeo,"[44.833064,-0.58517]",157,Boulevard des Acacias,33000,Bordeaux,31/12/2018,7,22.00,93.28,85.39,113.59,39,0.89
+TotalEnergies Chargings Service,"[45.744231,4.868136]",124,Avenue du Parc,69003,Lyon,25/08/2018,7,99.99,87.29,90.83,79.08,13,0.82
+Mobilite Electrique,"[47.205912,-1.552792]",130,Avenue du Parc,44000,Nantes,06/08/2022,3,3.70,89.55,91.94,109.58,14,0.21
+Toulibeo,"[43.253178,5.408067]",28,Rue de la Republique,13008,Marseille,07/06/2017,9,3.70,97.62,85.18,39.22,64,0.86
+Electra,"[48.58274,7.730293]",179,Rue du Moulin,67000,Strasbourg,07/05/2023,3,3.70,96.72,89.77,6.36,16,0.63
+Toulibeo,"[44.839217,-0.573554]",60,Avenue du Parc,33000,Bordeaux,19/12/2022,3,50.00,94.78,85.62,4.61,6,0.36
+Mobilite Electrique,"[48.821965,2.403186]",131,Avenue du Parc,75012,Paris,16/01/2015,11,99.99,96.20,85.07,177.18,54,0.81
+Mobilite Electrique,"[48.856248,2.403357]",46,Rue des Peupliers,75012,Paris,10/02/2019,7,22.00,90.91,94.66,189.78,8,0.61
+Mobilite Electrique,"[43.61797,1.451744]",192,Boulevard des Acacias,31000,Toulouse,11/09/2019,6,3.70,96.98,94.90,210.65,36,0.51
+Toulibeo,"[43.615196,1.447608]",125,Rue des Peupliers,31000,Toulouse,18/12/2015,10,22.00,97.33,89.88,160.42,45,0.51
+ChargeMap,"[48.826485,2.385109]",95,Rue des Erables,75012,Paris,06/10/2019,6,7.40,89.96,94.47,156.08,41,0.62
+Electra,"[43.276126,5.373989]",86,Avenue du Parc,13008,Marseille,09/07/2020,5,11.00,95.32,97.35,6.65,38,0.44
+ChargeMap,"[47.214619,-1.564995]",84,Avenue du Parc,44000,Nantes,24/10/2020,5,50.00,86.04,95.58,40.55,69,0.35
+Mobilite Electrique,"[47.228639,-1.558916]",145,Avenue de la Gare,44000,Nantes,14/10/2023,2,7.40,88.69,92.81,93.65,68,0.69
+Mobilite Electrique,"[43.283926,5.388089]",59,Boulevard des Acacias,13008,Marseille,30/03/2021,5,11.00,87.86,96.39,161.18,69,0.78
+TotalEnergies Chargings Service,"[45.755278,4.86016]",146,Avenue du Parc,69003,Lyon,17/01/2019,7,99.99,88.09,88.61,76.90,5,0.78
+Toulibeo,"[45.767615,4.874684]",135,Rue des Peupliers,69003,Lyon,05/09/2017,8,99.99,89.20,96.38,80.80,65,0.68
+Mobilite Electrique,"[44.833248,-0.581752]",152,Rue des Lilas,33000,Bordeaux,09/05/2023,3,75.00,91.35,89.23,139.23,4,0.74
+TotalEnergies Chargings Service,"[48.596393,7.745194]",66,Boulevard des Acacias,67000,Strasbourg,17/03/2024,2,3.70,97.44,86.26,5.86,44,0.30
+Mobilite Electrique,"[50.644561,3.052699]",102,Avenue de la Gare,59000,Lille,14/03/2016,10,99.99,99.39,89.29,163.74,62,0.52
+TotalEnergies Chargings Service,"[44.82403,-0.581601]",121,Rue des Peupliers,33000,Bordeaux,18/12/2015,10,3.70,96.37,93.85,165.86,8,0.21
+Mobilite Electrique,"[44.84096,-0.56372]",26,Rue des Peupliers,33000,Bordeaux,15/08/2015,10,3.70,94.01,96.21,161.12,57,0.64
+Toulibeo,"[43.623923,1.45341]",180,Boulevard des Acacias,31000,Toulouse,05/12/2015,10,3.70,85.43,85.68,51.30,42,0.52
+TotalEnergies Chargings Service,"[43.258923,5.377508]",53,Avenue du Parc,13008,Marseille,08/06/2022,4,3.70,96.99,95.56,57.09,12,0.45
+Electra,"[45.746173,4.842527]",24,Rue de la Republique,69003,Lyon,16/01/2019,7,11.00,93.48,85.49,144.72,13,0.75
+ChargeMap,"[43.619347,1.443577]",32,Rue des Lilas,31000,Toulouse,12/10/2016,9,99.99,86.31,93.55,130.75,51,0.78
+TotalEnergies Chargings Service,"[47.203131,-1.541018]",148,Avenue du Parc,44000,Nantes,28/04/2017,9,50.00,85.98,87.77,207.18,43,0.80
+Mobilite Electrique,"[48.586309,7.740178]",173,Avenue de la Gare,67000,Strasbourg,04/02/2018,8,22.00,90.94,92.06,31.24,32,0.23
+Toulibeo,"[48.855938,2.384496]",10,Rue des Erables,75012,Paris,11/07/2022,3,75.00,99.19,88.63,210.17,69,0.89
+TotalEnergies Chargings Service,"[48.843091,2.390197]",18,Rue du Moulin,75012,Paris,18/02/2015,11,11.00,99.50,87.06,179.92,19,0.42
+Mobilite Electrique,"[44.840571,-0.594111]",103,Avenue de la Gare,33000,Bordeaux,14/01/2023,3,50.00,91.58,86.29,159.05,72,0.84
+ChargeMap,"[48.832257,2.397818]",22,Rue des Lilas,75012,Paris,13/08/2017,8,75.00,86.40,86.00,95.67,21,0.76
+ChargeMap,"[44.856312,-0.588867]",88,Boulevard des Acacias,33000,Bordeaux,02/01/2020,6,3.70,92.21,93.81,100.30,11,0.46
+TotalEnergies Chargings Service,"[50.630976,3.076053]",183,Rue du Moulin,59000,Lille,16/02/2022,4,11.00,93.63,97.73,141.87,67,0.37
+TotalEnergies Chargings Service,"[48.836282,2.389226]",162,Rue de la Republique,75012,Paris,17/06/2022,4,11.00,90.04,87.78,88.01,41,0.39
+Electra,"[48.587732,7.73463]",45,Rue des Lilas,67000,Strasbourg,08/01/2024,2,50.00,87.82,91.25,206.59,35,0.63
+TotalEnergies Chargings Service,"[44.829805,-0.575669]",28,Avenue de la Gare,33000,Bordeaux,04/01/2019,7,99.99,96.55,87.30,69.04,30,0.21
+TotalEnergies Chargings Service,"[44.822441,-0.576335]",63,Avenue du Parc,33000,Bordeaux,18/03/2023,3,99.99,88.83,88.16,211.68,9,0.55
+ChargeMap,"[45.769899,4.86164]",72,Rue de la Republique,69003,Lyon,01/10/2018,7,11.00,89.06,86.77,133.69,9,0.44
+Toulibeo,"[43.606585,1.453653]",94,Avenue du Parc,31000,Toulouse,03/09/2015,10,99.99,91.23,98.90,180.43,61,0.54
+ChargeMap,"[50.637928,3.070165]",154,Rue du Moulin,59000,Lille,07/12/2017,8,11.00,88.12,89.14,127.87,47,0.35
+ChargeMap,"[43.252609,5.399918]",117,Boulevard des Acacias,13008,Marseille,05/10/2017,8,22.00,86.77,97.14,61.93,63,0.38
+Electra,"[48.579267,7.733988]",33,Avenue du Parc,67000,Strasbourg,19/05/2021,5,99.99,92.24,85.39,185.25,46,0.42
+ChargeMap,"[44.818656,-0.574315]",112,Rue des Peupliers,33000,Bordeaux,18/07/2020,5,3.70,87.67,87.68,93.90,48,0.20
+ChargeMap,"[43.263164,5.379452]",72,Rue des Erables,13008,Marseille,21/05/2020,6,99.99,96.47,90.77,29.15,44,0.42
+Electra,"[50.630598,3.044957]",171,Avenue du Parc,59000,Lille,09/11/2021,4,11.00,97.83,95.17,170.35,25,0.50
+Mobilite Electrique,"[48.565316,7.734168]",60,Avenue du Parc,67000,Strasbourg,19/03/2016,10,99.99,93.23,96.12,205.16,34,0.73
+Mobilite Electrique,"[47.236641,-1.570721]",5,Rue des Lilas,44000,Nantes,29/04/2020,6,3.70,87.48,89.87,211.26,53,0.56
+TotalEnergies Chargings Service,"[43.60792,1.431612]",59,Rue des Peupliers,31000,Toulouse,03/08/2022,3,75.00,95.75,94.10,152.67,44,0.66
+TotalEnergies Chargings Service,"[43.609405,1.42575]",181,Avenue du Parc,31000,Toulouse,27/10/2022,3,50.00,91.29,86.41,80.76,51,0.28
+ChargeMap,"[50.621439,3.051885]",20,Rue des Lilas,59000,Lille,26/04/2015,11,3.70,89.89,91.87,140.53,47,0.19
+Mobilite Electrique,"[48.851794,2.375269]",154,Rue des Erables,75012,Paris,13/03/2024,2,11.00,96.83,85.70,94.25,33,0.67
+Electra,"[43.267068,5.372125]",53,Boulevard des Acacias,13008,Marseille,23/10/2021,4,22.00,95.32,95.23,134.57,25,0.23
+Toulibeo,"[44.855245,-0.597465]",50,Rue du Moulin,33000,Bordeaux,16/11/2016,9,22.00,89.27,90.59,66.87,56,0.33
+TotalEnergies Chargings Service,"[43.267089,5.400667]",71,Rue des Peupliers,13008,Marseille,22/06/2017,9,75.00,85.33,89.54,56.02,53,0.83
+Electra,"[43.609888,1.441175]",15,Rue de la Republique,31000,Toulouse,16/03/2021,5,7.40,92.16,87.13,123.85,12,0.54
+TotalEnergies Chargings Service,"[45.739517,4.840203]",150,Rue de la Republique,69003,Lyon,10/02/2015,11,99.99,88.96,87.08,49.34,32,0.29
+Electra,"[43.28148,5.40778]",43,Avenue du Parc,13008,Marseille,25/04/2021,5,3.70,91.33,94.79,171.12,35,0.80
+Toulibeo,"[43.258984,5.370052]",112,Rue du Moulin,13008,Marseille,30/03/2022,4,75.00,87.57,95.30,147.78,63,0.48
+Mobilite Electrique,"[50.621901,3.0508]",10,Rue des Peupliers,59000,Lille,13/11/2015,10,7.40,92.67,86.38,132.99,35,0.88
+ChargeMap,"[48.834551,2.404001]",183,Avenue du Parc,75012,Paris,07/08/2015,10,50.00,94.73,99.09,75.31,38,0.72
+Toulibeo,"[43.59861,1.448282]",193,Rue des Peupliers,31000,Toulouse,12/12/2023,2,99.99,98.25,96.54,189.83,29,0.88
+Toulibeo,"[44.824279,-0.578807]",183,Boulevard des Acacias,33000,Bordeaux,08/06/2018,8,7.40,95.01,85.12,71.33,2,0.35
+Mobilite Electrique,"[45.754458,4.848761]",93,Rue du Moulin,69003,Lyon,04/12/2020,5,11.00,87.32,94.53,130.64,28,0.67
+Mobilite Electrique,"[43.597328,1.425628]",196,Avenue de la Gare,31000,Toulouse,18/09/2019,6,50.00,98.56,99.82,170.00,50,0.19
+Toulibeo,"[50.62308,3.037543]",169,Rue des Erables,59000,Lille,21/09/2018,7,75.00,86.56,90.81,81.96,71,0.81
+Toulibeo,"[47.213046,-1.572938]",88,Avenue du Parc,44000,Nantes,19/09/2015,10,99.99,96.68,92.16,110.88,20,0.25
+ChargeMap,"[43.590129,1.447482]",165,Avenue de la Gare,31000,Toulouse,08/09/2022,3,75.00,98.91,97.89,110.01,12,0.43
+TotalEnergies Chargings Service,"[48.571513,7.742529]",189,Avenue du Parc,67000,Strasbourg,09/01/2018,8,11.00,90.80,97.79,155.84,31,0.80
+Toulibeo,"[48.824402,2.404996]",11,Rue du Moulin,75012,Paris,12/09/2016,9,22.00,94.46,97.56,180.59,56,0.73
+TotalEnergies Chargings Service,"[45.764184,4.870477]",65,Boulevard des Acacias,69003,Lyon,20/04/2021,5,22.00,87.37,89.34,132.77,56,0.55
+Electra,"[45.770231,4.851117]",43,Rue de la Republique,69003,Lyon,12/08/2020,5,7.40,95.37,85.54,208.29,56,0.49
+Electra,"[45.761598,4.843937]",66,Avenue du Parc,69003,Lyon,12/04/2020,6,3.70,85.01,85.04,211.04,30,0.64
+TotalEnergies Chargings Service,"[48.852922,2.399169]",162,Rue de la Republique,75012,Paris,04/07/2022,3,11.00,87.44,87.12,49.07,64,0.77
+Mobilite Electrique,"[50.648833,3.060082]",138,Rue des Peupliers,59000,Lille,08/05/2015,11,22.00,96.78,88.71,145.44,15,0.76
+ChargeMap,"[43.275631,5.398129]",38,Avenue de la Gare,13008,Marseille,03/02/2017,9,22.00,87.86,96.87,174.01,46,0.61
+Toulibeo,"[47.201915,-1.573067]",175,Rue du Moulin,44000,Nantes,09/04/2020,6,7.40,89.77,97.86,97.53,74,0.28
+Electra,"[47.208055,-1.56454]",18,Avenue du Parc,44000,Nantes,18/03/2022,4,3.70,99.21,95.70,38.51,40,0.46
+TotalEnergies Chargings Service,"[43.253502,5.393083]",174,Rue du Moulin,13008,Marseille,07/02/2017,9,75.00,91.89,93.91,51.23,67,0.61
+Mobilite Electrique,"[50.615381,3.071956]",101,Rue de la Republique,59000,Lille,11/10/2023,2,22.00,97.18,96.50,17.19,68,0.44
+Mobilite Electrique,"[50.624869,3.051287]",23,Avenue de la Gare,59000,Lille,20/05/2018,8,99.99,94.08,91.08,20.38,9,0.62
+Mobilite Electrique,"[47.207838,-1.541665]",185,Avenue de la Gare,44000,Nantes,25/12/2017,8,75.00,88.59,85.55,175.41,29,0.32
+TotalEnergies Chargings Service,"[47.204204,-1.548092]",115,Rue du Moulin,44000,Nantes,24/03/2017,9,50.00,85.47,96.66,171.48,16,0.82
+TotalEnergies Chargings Service,"[47.207822,-1.535614]",130,Avenue de la Gare,44000,Nantes,23/06/2022,4,7.40,87.00,96.59,16.91,73,0.25
+TotalEnergies Chargings Service,"[50.614202,3.064024]",189,Rue de la Republique,59000,Lille,07/11/2019,6,99.99,86.71,90.04,68.78,65,0.78
+Toulibeo,"[50.643481,3.039531]",94,Rue des Peupliers,59000,Lille,03/11/2017,8,99.99,89.57,94.28,9.63,49,0.46
+ChargeMap,"[47.215009,-1.536071]",90,Rue des Lilas,44000,Nantes,19/06/2018,8,50.00,92.22,98.19,195.75,3,0.51
+Toulibeo,"[45.752353,4.856197]",96,Rue de la Republique,69003,Lyon,15/03/2023,3,75.00,91.52,86.33,150.27,67,0.32
+ChargeMap,"[45.774431,4.872638]",95,Boulevard des Acacias,69003,Lyon,22/05/2023,3,3.70,85.74,90.02,8.13,30,0.38
+TotalEnergies Chargings Service,"[44.821897,-0.565628]",47,Rue des Lilas,33000,Bordeaux,28/05/2021,5,3.70,91.08,86.74,187.62,16,0.64
+Mobilite Electrique,"[48.839184,2.378692]",30,Rue du Moulin,75012,Paris,25/02/2020,6,11.00,90.91,94.39,12.22,22,0.78
+TotalEnergies Chargings Service,"[47.214179,-1.546845]",150,Rue de la Republique,44000,Nantes,12/08/2017,8,75.00,94.59,91.83,9.48,23,0.19
+ChargeMap,"[45.752952,4.866784]",92,Rue des Erables,69003,Lyon,28/08/2019,6,75.00,89.94,89.51,62.54,5,0.29
+Electra,"[47.221927,-1.546686]",146,Rue des Lilas,44000,Nantes,16/07/2019,6,7.40,98.04,89.40,96.73,64,0.70
+TotalEnergies Chargings Service,"[44.820089,-0.561471]",120,Avenue du Parc,33000,Bordeaux,28/02/2022,4,99.99,96.69,95.92,56.46,62,0.30
+ChargeMap,"[48.600453,7.755083]",67,Boulevard des Acacias,67000,Strasbourg,03/04/2020,6,3.70,86.49,94.78,142.61,11,0.83
+Mobilite Electrique,"[50.637582,3.052546]",99,Boulevard des Acacias,59000,Lille,26/03/2016,10,50.00,91.51,98.45,173.70,8,0.72
+Toulibeo,"[44.856995,-0.567303]",54,Rue des Erables,33000,Bordeaux,04/07/2020,5,75.00,90.59,89.19,14.70,38,0.78
+Electra,"[48.846073,2.407177]",200,Rue du Moulin,75012,Paris,17/08/2016,9,50.00,90.21,97.17,219.08,65,0.30
+TotalEnergies Chargings Service,"[45.769468,4.862451]",189,Avenue de la Gare,69003,Lyon,16/02/2023,3,22.00,91.67,86.86,188.54,12,0.81
+TotalEnergies Chargings Service,"[43.612417,1.458898]",24,Rue des Erables,31000,Toulouse,29/10/2021,4,11.00,89.63,98.36,38.09,69,0.76
+ChargeMap,"[43.280993,5.395359]",158,Rue des Peupliers,13008,Marseille,24/12/2017,8,75.00,96.24,91.36,177.59,74,0.84
+ChargeMap,"[43.591113,1.444139]",146,Boulevard des Acacias,31000,Toulouse,31/05/2022,4,22.00,91.04,85.88,14.21,42,0.53
+Electra,"[48.576447,7.764019]",4,Boulevard des Acacias,67000,Strasbourg,15/03/2024,2,3.70,86.11,86.39,196.94,46,0.62
+TotalEnergies Chargings Service,"[43.276683,5.390159]",87,Rue des Erables,13008,Marseille,01/05/2020,6,99.99,97.28,89.69,135.36,30,0.86
+Toulibeo,"[50.642824,3.075853]",23,Rue du Moulin,59000,Lille,18/09/2015,10,3.70,91.04,94.36,100.16,59,0.63
+TotalEnergies Chargings Service,"[43.282174,5.370467]",114,Avenue du Parc,13008,Marseille,11/06/2022,4,22.00,92.77,89.81,158.13,40,0.23
+ChargeMap,"[43.618574,1.425412]",67,Boulevard des Acacias,31000,Toulouse,04/09/2016,9,3.70,87.71,89.01,98.81,18,0.44
+Toulibeo,"[48.568473,7.730379]",99,Rue de la Republique,67000,Strasbourg,19/07/2017,8,22.00,87.31,99.88,91.02,72,0.83
+Electra,"[48.58921,7.757251]",55,Avenue du Parc,67000,Strasbourg,26/09/2019,6,3.70,94.38,95.78,129.27,37,0.24
+Mobilite Electrique,"[44.851163,-0.577515]",35,Boulevard des Acacias,33000,Bordeaux,02/09/2019,6,75.00,90.71,85.58,160.99,22,0.74
+Toulibeo,"[43.261723,5.377902]",120,Boulevard des Acacias,13008,Marseille,15/04/2022,4,22.00,89.17,92.23,38.15,31,0.36
+TotalEnergies Chargings Service,"[43.622061,1.46052]",107,Rue de la Republique,31000,Toulouse,09/11/2016,9,75.00,90.02,92.28,107.05,5,0.81
+TotalEnergies Chargings Service,"[45.768828,4.847085]",148,Rue de la Republique,69003,Lyon,03/02/2018,8,22.00,91.20,89.47,58.30,23,0.33
+Electra,"[43.594573,1.454509]",54,Avenue du Parc,31000,Toulouse,13/05/2021,5,50.00,90.68,97.05,206.32,38,0.32
+Mobilite Electrique,"[48.843286,2.376621]",60,Rue de la Republique,75012,Paris,03/07/2015,10,99.99,99.72,87.20,203.24,10,0.61
+Electra,"[44.835627,-0.561414]",177,Rue de la Republique,33000,Bordeaux,03/02/2021,5,3.70,95.93,94.43,117.57,39,0.50
+Mobilite Electrique,"[43.587478,1.455647]",198,Avenue du Parc,31000,Toulouse,18/12/2019,6,11.00,98.98,92.07,39.44,18,0.19
+TotalEnergies Chargings Service,"[44.829675,-0.576795]",106,Rue des Erables,33000,Bordeaux,19/09/2020,5,3.70,97.37,90.10,213.68,2,0.61
+TotalEnergies Chargings Service,"[43.285134,5.3898]",148,Rue des Erables,13008,Marseille,12/04/2020,6,3.70,97.95,88.40,30.46,10,0.81
+ChargeMap,"[48.839606,2.395923]",169,Rue du Moulin,75012,Paris,29/08/2023,2,99.99,92.11,95.78,102.31,61,0.70
+Electra,"[48.585533,7.759387]",111,Avenue de la Gare,67000,Strasbourg,15/04/2023,3,11.00,92.80,98.64,78.82,2,0.82
+Mobilite Electrique,"[43.615401,1.451328]",101,Boulevard des Acacias,31000,Toulouse,20/05/2016,10,3.70,97.31,93.74,46.08,9,0.36
+Toulibeo,"[48.588754,7.750869]",120,Avenue du Parc,67000,Strasbourg,20/10/2022,3,11.00,94.42,99.06,3.73,50,0.50
+Toulibeo,"[47.216577,-1.560999]",97,Rue de la Republique,44000,Nantes,19/01/2021,5,75.00,93.91,87.57,218.32,36,0.32
+Electra,"[48.591621,7.742985]",156,Rue des Erables,67000,Strasbourg,31/07/2023,2,7.40,94.25,96.80,53.23,41,0.54
+Mobilite Electrique,"[44.845731,-0.574832]",96,Avenue de la Gare,33000,Bordeaux,04/03/2021,5,50.00,85.53,89.02,206.48,15,0.44
+Mobilite Electrique,"[50.62527,3.040123]",98,Avenue de la Gare,59000,Lille,04/01/2017,9,75.00,95.12,89.44,54.38,15,0.39
+Toulibeo,"[47.234233,-1.545026]",71,Rue des Erables,44000,Nantes,07/04/2022,4,75.00,85.81,97.19,95.43,38,0.34
+TotalEnergies Chargings Service,"[48.581978,7.729147]",99,Rue de la Republique,67000,Strasbourg,30/05/2022,4,50.00,95.46,95.96,188.71,40,0.44
+TotalEnergies Chargings Service,"[48.859502,2.37463]",30,Avenue de la Gare,75012,Paris,10/06/2020,6,50.00,85.10,92.43,93.06,32,0.48
+ChargeMap,"[45.774898,4.855508]",186,Rue du Moulin,69003,Lyon,10/03/2017,9,50.00,88.25,85.42,142.33,42,0.75
+TotalEnergies Chargings Service,"[50.636971,3.070495]",89,Avenue du Parc,59000,Lille,27/01/2015,11,75.00,90.88,90.85,82.23,15,0.57
+Mobilite Electrique,"[45.755164,4.861611]",23,Rue des Peupliers,69003,Lyon,14/07/2019,6,22.00,89.86,90.94,4.53,30,0.87
+Mobilite Electrique,"[47.219809,-1.537825]",160,Rue des Erables,44000,Nantes,19/03/2020,6,50.00,92.21,86.77,110.30,52,0.52
+ChargeMap,"[43.28453,5.394625]",12,Rue des Erables,13008,Marseille,19/08/2020,5,75.00,96.90,95.53,208.87,9,0.41
+TotalEnergies Chargings Service,"[43.25873,5.40931]",137,Rue des Erables,13008,Marseille,10/04/2023,3,22.00,95.20,95.25,189.88,20,0.30
+Mobilite Electrique,"[47.218142,-1.55343]",148,Avenue de la Gare,44000,Nantes,30/03/2023,3,50.00,88.29,90.25,201.28,40,0.70
+Mobilite Electrique,"[50.629402,3.062653]",180,Rue des Peupliers,59000,Lille,14/03/2015,11,75.00,91.71,99.30,202.28,3,0.49
+TotalEnergies Chargings Service,"[44.857513,-0.592754]",25,Rue des Peupliers,33000,Bordeaux,25/10/2022,3,22.00,91.31,86.53,101.40,24,0.56
+TotalEnergies Chargings Service,"[50.613744,3.071178]",95,Rue des Erables,59000,Lille,05/12/2019,6,50.00,87.30,94.19,214.00,54,0.42
+Electra,"[43.254819,5.394189]",109,Avenue du Parc,13008,Marseille,26/03/2021,5,75.00,99.78,91.67,135.23,36,0.46
+Toulibeo,"[47.217806,-1.566211]",86,Rue de la Republique,44000,Nantes,09/07/2017,8,11.00,93.24,85.52,77.23,28,0.78
+Toulibeo,"[43.2856,5.39772]",5,Rue des Peupliers,13008,Marseille,01/10/2023,2,3.70,90.48,94.34,146.25,32,0.39
+TotalEnergies Chargings Service,"[45.758554,4.860141]",163,Rue des Peupliers,69003,Lyon,29/04/2015,11,99.99,91.76,86.74,48.62,46,0.37
+Electra,"[48.589604,7.727294]",191,Avenue de la Gare,67000,Strasbourg,04/07/2018,7,99.99,87.00,92.00,129.12,8,0.56
+Electra,"[48.831446,2.382446]",9,Rue de la Republique,75012,Paris,27/01/2019,7,75.00,85.99,98.36,49.30,3,0.56
+Toulibeo,"[48.841565,2.396062]",59,Rue des Peupliers,75012,Paris,06/06/2023,3,11.00,87.91,98.52,184.26,67,0.64
+TotalEnergies Chargings Service,"[44.856439,-0.598469]",106,Rue des Peupliers,33000,Bordeaux,02/06/2016,10,75.00,87.18,93.56,4.17,32,0.54
+Electra,"[50.613136,3.045974]",57,Rue du Moulin,59000,Lille,04/04/2020,6,50.00,90.69,91.95,80.47,74,0.22
+Electra,"[48.85967,2.406881]",39,Rue du Moulin,75012,Paris,31/10/2018,7,22.00,98.79,99.05,188.48,47,0.38
+ChargeMap,"[50.645713,3.074714]",10,Rue de la Republique,59000,Lille,09/10/2019,6,7.40,90.88,99.65,198.36,70,0.82
+Mobilite Electrique,"[45.754272,4.847453]",24,Boulevard des Acacias,69003,Lyon,29/01/2018,8,11.00,85.95,88.21,157.80,14,0.37
+Electra,"[45.764995,4.869979]",153,Rue des Erables,69003,Lyon,05/09/2022,3,50.00,90.29,89.69,80.26,34,0.25
+Toulibeo,"[48.585713,7.759117]",21,Rue des Erables,67000,Strasbourg,22/08/2021,4,50.00,85.57,88.35,93.61,13,0.28
+TotalEnergies Chargings Service,"[43.622217,1.43559]",89,Rue du Moulin,31000,Toulouse,27/01/2015,11,22.00,98.65,87.17,126.18,32,0.34
+Toulibeo,"[47.224201,-1.566175]",64,Avenue de la Gare,44000,Nantes,24/07/2019,6,3.70,95.07,85.53,40.94,43,0.42
+Toulibeo,"[50.610595,3.074093]",35,Avenue de la Gare,59000,Lille,18/10/2021,4,3.70,95.51,91.39,166.45,45,0.84
+Electra,"[48.597025,7.747793]",128,Rue des Erables,67000,Strasbourg,31/05/2021,5,50.00,97.55,97.47,27.49,67,0.66
+Electra,"[50.622513,3.069375]",10,Rue des Erables,59000,Lille,22/08/2017,8,11.00,98.06,98.98,189.35,19,0.51
+ChargeMap,"[47.208583,-1.566937]",103,Rue des Erables,44000,Nantes,11/08/2020,5,99.99,85.76,95.10,54.37,57,0.45
+Mobilite Electrique,"[47.234249,-1.560035]",175,Avenue du Parc,44000,Nantes,13/06/2016,10,7.40,98.87,89.92,149.25,8,0.26
+Mobilite Electrique,"[47.229248,-1.559707]",149,Avenue du Parc,44000,Nantes,29/03/2022,4,11.00,91.54,96.98,48.53,26,0.67
+Toulibeo,"[48.853803,2.4009]",91,Avenue de la Gare,75012,Paris,23/05/2018,8,50.00,96.53,91.23,11.06,57,0.46
+Mobilite Electrique,"[43.609132,1.438925]",127,Rue des Erables,31000,Toulouse,16/12/2016,9,50.00,95.96,93.48,123.68,7,0.54
+ChargeMap,"[50.626168,3.039665]",82,Rue des Erables,59000,Lille,29/12/2019,6,22.00,99.55,97.37,94.18,40,0.36
+Electra,"[48.832606,2.377111]",77,Rue des Peupliers,75012,Paris,10/05/2022,4,75.00,94.32,92.07,203.58,34,0.82
+ChargeMap,"[48.588319,7.743875]",50,Rue des Lilas,67000,Strasbourg,25/12/2023,2,7.40,94.96,92.58,91.57,35,0.21
+ChargeMap,"[45.776103,4.847812]",142,Avenue du Parc,69003,Lyon,28/09/2018,7,7.40,99.36,85.87,7.28,67,0.68
+Electra,"[48.821549,2.409254]",179,Rue du Moulin,75012,Paris,22/06/2019,7,7.40,99.28,86.99,69.25,34,0.25
+TotalEnergies Chargings Service,"[45.772128,4.869836]",99,Boulevard des Acacias,69003,Lyon,22/04/2015,11,11.00,88.45,86.88,90.29,48,0.69
+Electra,"[43.618207,1.438344]",6,Rue de la Republique,31000,Toulouse,26/01/2018,8,99.99,98.79,90.97,81.31,16,0.88
+ChargeMap,"[48.822974,2.384435]",152,Avenue du Parc,75012,Paris,22/08/2015,10,22.00,89.79,86.91,43.00,8,0.45
+Mobilite Electrique,"[48.590517,7.745606]",51,Avenue de la Gare,67000,Strasbourg,31/01/2021,5,99.99,99.17,88.40,133.54,28,0.66
+Electra,"[48.82545,2.380406]",35,Rue du Moulin,75012,Paris,19/01/2021,5,75.00,93.97,93.00,62.01,57,0.87
+Mobilite Electrique,"[50.642515,3.061614]",22,Avenue du Parc,59000,Lille,04/07/2021,4,50.00,95.40,92.22,102.69,63,0.51
+Mobilite Electrique,"[47.217561,-1.551543]",79,Rue de la Republique,44000,Nantes,02/01/2023,3,11.00,91.62,95.33,95.98,40,0.33
+Electra,"[44.824422,-0.57425]",44,Rue des Lilas,33000,Bordeaux,29/07/2019,6,99.99,93.46,93.20,202.35,69,0.35
+Toulibeo,"[44.824198,-0.58355]",96,Rue des Peupliers,33000,Bordeaux,27/10/2015,10,99.99,97.18,92.95,107.85,25,0.89
+ChargeMap,"[44.834015,-0.572654]",36,Rue de la Republique,33000,Bordeaux,19/10/2016,9,50.00,94.35,95.12,216.99,66,0.38
+Electra,"[48.837788,2.405826]",168,Rue de la Republique,75012,Paris,15/09/2016,9,22.00,89.73,93.13,128.13,75,0.19
+Electra,"[44.827976,-0.567654]",130,Rue de la Republique,33000,Bordeaux,27/02/2023,3,11.00,92.79,88.90,78.85,53,0.52
+Toulibeo,"[47.233181,-1.537611]",118,Avenue du Parc,44000,Nantes,25/04/2021,5,7.40,97.36,91.84,133.53,64,0.42
+Mobilite Electrique,"[48.569435,7.760524]",125,Rue du Moulin,67000,Strasbourg,24/12/2022,3,50.00,87.16,86.00,170.17,61,0.83
+TotalEnergies Chargings Service,"[50.630682,3.068862]",63,Rue des Lilas,59000,Lille,14/02/2018,8,50.00,97.26,92.85,95.56,34,0.36
+Toulibeo,"[45.739766,4.877468]",112,Rue des Lilas,69003,Lyon,22/04/2017,9,3.70,89.57,95.74,85.22,10,0.89
+Mobilite Electrique,"[48.851511,2.400709]",114,Avenue de la Gare,75012,Paris,22/02/2020,6,99.99,88.52,93.06,133.49,14,0.42
+Electra,"[48.854655,2.402347]",28,Avenue de la Gare,75012,Paris,15/05/2015,11,99.99,92.54,93.34,142.45,12,0.68
+Toulibeo,"[43.593346,1.439677]",62,Boulevard des Acacias,31000,Toulouse,19/09/2021,4,11.00,85.93,85.57,187.26,32,0.46
+ChargeMap,"[48.857033,2.399337]",54,Rue des Peupliers,75012,Paris,25/03/2020,6,7.40,88.51,96.84,75.15,19,0.67
+Mobilite Electrique,"[47.218031,-1.539009]",41,Rue du Moulin,44000,Nantes,20/03/2023,3,3.70,86.79,92.35,215.06,64,0.81
+Mobilite Electrique,"[44.833557,-0.599193]",160,Rue de la Republique,33000,Bordeaux,21/09/2015,10,50.00,91.96,87.73,186.06,15,0.35
+TotalEnergies Chargings Service,"[50.640191,3.063612]",13,Rue des Erables,59000,Lille,11/04/2017,9,22.00,92.52,99.24,217.02,57,0.85
+Toulibeo,"[47.213499,-1.544845]",142,Avenue du Parc,44000,Nantes,29/10/2018,7,75.00,89.08,99.05,101.93,69,0.59
+TotalEnergies Chargings Service,"[43.610176,1.439746]",75,Rue des Erables,31000,Toulouse,15/10/2020,5,75.00,99.97,85.74,179.26,53,0.73
+Mobilite Electrique,"[47.208122,-1.570421]",73,Avenue du Parc,44000,Nantes,26/07/2022,3,3.70,96.70,85.87,136.50,26,0.37
+Mobilite Electrique,"[44.839147,-0.56335]",175,Rue des Erables,33000,Bordeaux,19/07/2023,2,75.00,98.83,94.54,184.58,55,0.84
+Electra,"[43.253489,5.404454]",119,Rue des Erables,13008,Marseille,08/04/2018,8,7.40,93.92,91.75,157.79,54,0.59
+TotalEnergies Chargings Service,"[43.588577,1.450162]",168,Rue du Moulin,31000,Toulouse,07/03/2023,3,7.40,86.33,93.09,130.42,22,0.51
+Mobilite Electrique,"[47.20247,-1.552051]",163,Boulevard des Acacias,44000,Nantes,15/07/2020,5,22.00,91.72,92.42,7.65,33,0.88
+TotalEnergies Chargings Service,"[43.288971,5.395495]",144,Rue des Erables,13008,Marseille,11/01/2016,10,50.00,89.01,90.41,171.38,56,0.89
+Mobilite Electrique,"[48.583138,7.759435]",107,Rue des Peupliers,67000,Strasbourg,11/11/2015,10,50.00,89.35,87.49,137.00,46,0.25
+Toulibeo,"[45.742236,4.872918]",161,Rue du Moulin,69003,Lyon,27/12/2019,6,22.00,99.88,92.17,152.74,6,0.23
+Electra,"[48.566124,7.73436]",31,Rue des Peupliers,67000,Strasbourg,18/07/2015,10,50.00,96.88,92.63,168.38,34,0.72
+ChargeMap,"[43.282971,5.374642]",175,Rue des Lilas,13008,Marseille,11/02/2019,7,3.70,85.91,86.31,105.04,48,0.57
+Toulibeo,"[50.625861,3.050279]",25,Rue de la Republique,59000,Lille,04/07/2016,9,99.99,91.16,93.23,99.99,22,0.84
+ChargeMap,"[45.769589,4.865559]",108,Rue de la Republique,69003,Lyon,04/01/2017,9,7.40,87.79,93.73,85.30,50,0.57
+TotalEnergies Chargings Service,"[48.592895,7.756967]",111,Rue des Erables,67000,Strasbourg,21/10/2020,5,3.70,92.32,93.27,183.09,13,0.55
+Toulibeo,"[47.219801,-1.546248]",145,Rue des Lilas,44000,Nantes,02/03/2017,9,99.99,97.15,94.25,126.78,51,0.21
+Electra,"[47.206131,-1.553713]",73,Avenue du Parc,44000,Nantes,25/02/2023,3,75.00,96.77,85.37,122.25,10,0.37
+Mobilite Electrique,"[50.641197,3.042761]",12,Rue des Erables,59000,Lille,22/12/2016,9,99.99,92.78,87.32,192.85,38,0.40
+Electra,"[48.835112,2.39396]",19,Rue des Erables,75012,Paris,16/03/2021,5,11.00,85.06,85.02,180.13,9,0.43
+TotalEnergies Chargings Service,"[50.635774,3.069431]",65,Rue de la Republique,59000,Lille,10/06/2015,11,50.00,88.94,86.54,1.59,50,0.23
+ChargeMap,"[48.832434,2.397718]",155,Rue des Peupliers,75012,Paris,05/04/2021,5,11.00,86.19,94.88,22.72,25,0.71
+Mobilite Electrique,"[45.774333,4.878426]",35,Rue des Peupliers,69003,Lyon,11/08/2018,7,11.00,87.21,86.27,93.03,52,0.79
+Electra,"[43.591569,1.43835]",108,Rue des Erables,31000,Toulouse,17/06/2016,10,22.00,91.56,98.75,91.39,64,0.69
+TotalEnergies Chargings Service,"[43.591032,1.427531]",69,Rue du Moulin,31000,Toulouse,07/04/2019,7,11.00,90.20,85.00,200.76,11,0.54
+Mobilite Electrique,"[48.564803,7.739269]",131,Rue de la Republique,67000,Strasbourg,05/01/2018,8,3.70,98.28,93.36,190.46,6,0.48
+Electra,"[44.840317,-0.570808]",184,Boulevard des Acacias,33000,Bordeaux,24/03/2015,11,75.00,98.09,90.62,103.71,32,0.44
+Electra,"[43.58658,1.458796]",154,Rue du Moulin,31000,Toulouse,09/03/2017,9,50.00,94.76,91.02,72.52,58,0.49
+TotalEnergies Chargings Service,"[44.826213,-0.559754]",55,Rue des Erables,33000,Bordeaux,10/12/2023,2,7.40,95.53,98.00,148.07,67,0.89
+ChargeMap,"[47.237998,-1.535244]",200,Rue des Lilas,44000,Nantes,06/01/2015,11,7.40,97.75,97.91,152.76,72,0.55
+TotalEnergies Chargings Service,"[48.585179,7.745201]",186,Rue des Erables,67000,Strasbourg,30/09/2023,2,50.00,94.15,95.73,64.50,72,0.47
+Electra,"[45.751553,4.856618]",109,Boulevard des Acacias,69003,Lyon,15/03/2023,3,99.99,88.72,85.39,108.60,65,0.22
+ChargeMap,"[43.267831,5.387391]",10,Rue de la Republique,13008,Marseille,31/08/2020,5,22.00,88.51,94.96,96.26,50,0.25
+ChargeMap,"[43.594591,1.428332]",54,Avenue du Parc,31000,Toulouse,10/01/2015,11,22.00,87.67,94.92,67.11,36,0.73
+Toulibeo,"[48.845942,2.382642]",42,Rue du Moulin,75012,Paris,23/05/2021,5,50.00,89.95,95.35,159.37,17,0.38
+Mobilite Electrique,"[43.284791,5.385339]",157,Rue du Moulin,13008,Marseille,03/01/2020,6,11.00,97.14,91.15,1.76,27,0.55
+TotalEnergies Chargings Service,"[43.254748,5.372181]",175,Rue de la Republique,13008,Marseille,06/06/2017,9,50.00,87.35,97.44,177.10,26,0.79
+Mobilite Electrique,"[45.76062,4.857625]",159,Rue de la Republique,69003,Lyon,27/04/2017,9,75.00,89.28,90.23,3.81,46,0.84
+TotalEnergies Chargings Service,"[48.849728,2.391646]",178,Rue des Erables,75012,Paris,26/02/2015,11,50.00,97.03,94.61,171.45,49,0.78
+Mobilite Electrique,"[50.61559,3.071292]",64,Avenue du Parc,59000,Lille,15/05/2015,11,99.99,86.31,94.13,35.33,3,0.88
+Mobilite Electrique,"[48.591258,7.741849]",134,Avenue du Parc,67000,Strasbourg,25/11/2023,2,99.99,96.93,96.45,125.99,67,0.69
+TotalEnergies Chargings Service,"[47.233179,-1.560495]",129,Rue des Peupliers,44000,Nantes,08/06/2015,11,75.00,98.31,95.01,51.17,2,0.19
+Electra,"[48.844159,2.407704]",178,Boulevard des Acacias,75012,Paris,08/02/2019,7,7.40,88.01,94.02,107.11,9,0.33
+TotalEnergies Chargings Service,"[47.21685,-1.536372]",198,Rue de la Republique,44000,Nantes,08/02/2022,4,22.00,88.47,91.00,82.51,63,0.52
+ChargeMap,"[43.605897,1.461594]",69,Boulevard des Acacias,31000,Toulouse,03/11/2020,5,22.00,95.10,86.67,91.33,30,0.25
+Toulibeo,"[43.609917,1.450523]",28,Avenue du Parc,31000,Toulouse,02/02/2022,4,99.99,85.52,94.30,149.59,73,0.46
+Toulibeo,"[44.819946,-0.574341]",175,Rue des Peupliers,33000,Bordeaux,24/04/2020,6,3.70,90.93,92.21,19.23,63,0.79
+ChargeMap,"[44.821492,-0.595741]",174,Rue de la Republique,33000,Bordeaux,09/05/2023,3,22.00,96.10,92.49,11.85,17,0.55
+Electra,"[45.750598,4.846324]",155,Boulevard des Acacias,69003,Lyon,21/02/2018,8,3.70,94.12,95.32,65.31,10,0.79
+Mobilite Electrique,"[48.856709,2.403129]",58,Boulevard des Acacias,75012,Paris,03/07/2020,5,22.00,93.19,99.22,27.53,71,0.68
+Mobilite Electrique,"[50.620797,3.075792]",48,Rue des Peupliers,59000,Lille,25/12/2017,8,99.99,86.36,85.71,124.67,60,0.76
+Electra,"[48.827065,2.373903]",6,Rue des Erables,75012,Paris,12/08/2023,2,75.00,86.16,99.63,187.27,53,0.60
+Mobilite Electrique,"[43.602771,1.462661]",100,Rue des Lilas,31000,Toulouse,01/07/2022,3,11.00,87.91,95.27,143.63,69,0.23
+TotalEnergies Chargings Service,"[48.838177,2.386671]",53,Rue du Moulin,75012,Paris,25/05/2022,4,75.00,98.81,90.36,181.60,42,0.73
+Mobilite Electrique,"[45.749567,4.872768]",150,Rue des Erables,69003,Lyon,23/06/2020,6,3.70,88.07,95.27,129.23,40,0.50
+Electra,"[44.835166,-0.565127]",27,Rue des Lilas,33000,Bordeaux,03/09/2019,6,75.00,93.06,95.95,83.91,17,0.19
+ChargeMap,"[47.216748,-1.533672]",29,Rue des Erables,44000,Nantes,15/11/2019,6,22.00,86.63,87.42,217.81,50,0.44
+Toulibeo,"[47.203774,-1.547295]",57,Rue des Lilas,44000,Nantes,19/04/2015,11,75.00,97.58,91.89,108.94,63,0.45
+Toulibeo,"[48.822507,2.396153]",195,Boulevard des Acacias,75012,Paris,25/02/2019,7,3.70,87.21,94.38,77.53,75,0.57
+Toulibeo,"[48.825121,2.408827]",143,Avenue de la Gare,75012,Paris,13/04/2021,5,22.00,92.20,93.43,58.90,16,0.45
+Toulibeo,"[43.591767,1.443571]",82,Avenue du Parc,31000,Toulouse,20/10/2020,5,50.00,86.49,97.45,106.39,47,0.77
+Electra,"[45.755825,4.848317]",38,Boulevard des Acacias,69003,Lyon,04/12/2015,10,7.40,88.26,97.82,15.54,24,0.20
+ChargeMap,"[48.59729,7.749433]",120,Rue des Peupliers,67000,Strasbourg,18/08/2018,7,75.00,98.10,98.42,182.34,35,0.31
+ChargeMap,"[47.215174,-1.56494]",114,Boulevard des Acacias,44000,Nantes,04/02/2021,5,22.00,94.30,86.78,163.49,27,0.73
+Toulibeo,"[48.848999,2.397733]",176,Rue des Erables,75012,Paris,28/02/2016,10,22.00,87.29,93.15,116.90,55,0.42
+Electra,"[48.602399,7.75967]",20,Avenue de la Gare,67000,Strasbourg,27/09/2019,6,22.00,87.16,85.91,26.40,9,0.45
+Electra,"[43.62401,1.431573]",163,Boulevard des Acacias,31000,Toulouse,23/01/2018,8,99.99,92.50,86.37,32.79,20,0.27
+Mobilite Electrique,"[43.624463,1.445601]",148,Boulevard des Acacias,31000,Toulouse,13/12/2018,7,7.40,89.02,87.02,135.78,7,0.60
+Mobilite Electrique,"[48.832704,2.408164]",30,Rue des Peupliers,75012,Paris,18/03/2016,10,7.40,93.30,86.58,116.30,29,0.29
+ChargeMap,"[43.286492,5.391773]",110,Boulevard des Acacias,13008,Marseille,20/01/2023,3,99.99,94.90,91.90,159.85,58,0.54
+ChargeMap,"[50.629408,3.053762]",121,Rue de la Republique,59000,Lille,19/04/2019,7,75.00,95.85,89.27,108.20,24,0.50
+Electra,"[48.586772,7.762972]",53,Boulevard des Acacias,67000,Strasbourg,30/07/2018,7,7.40,97.60,97.65,118.17,11,0.83
+Electra,"[43.281796,5.381282]",186,Rue de la Republique,13008,Marseille,21/02/2024,2,22.00,98.11,85.74,20.05,55,0.25
+TotalEnergies Chargings Service,"[44.843643,-0.587734]",72,Rue des Peupliers,33000,Bordeaux,24/05/2023,3,11.00,85.11,95.32,192.56,51,0.24
+ChargeMap,"[44.85454,-0.577266]",196,Rue du Moulin,33000,Bordeaux,03/11/2023,2,75.00,93.29,87.04,170.11,2,0.25
+Electra,"[45.758084,4.863707]",29,Avenue du Parc,69003,Lyon,17/04/2018,8,50.00,92.81,93.37,156.91,70,0.62
+TotalEnergies Chargings Service,"[45.76446,4.879153]",180,Rue des Lilas,69003,Lyon,28/09/2018,7,50.00,86.70,91.63,80.12,70,0.61
+TotalEnergies Chargings Service,"[50.632543,3.056803]",58,Avenue du Parc,59000,Lille,01/07/2022,3,11.00,87.26,89.45,74.24,67,0.65
+TotalEnergies Chargings Service,"[43.272188,5.38302]",171,Avenue du Parc,13008,Marseille,08/01/2017,9,22.00,91.84,99.04,214.76,16,0.86
+TotalEnergies Chargings Service,"[43.587807,1.428228]",63,Boulevard des Acacias,31000,Toulouse,16/05/2018,8,99.99,97.27,87.89,158.91,24,0.32
+Toulibeo,"[45.740403,4.866028]",81,Rue de la Republique,69003,Lyon,30/12/2023,2,50.00,88.54,99.05,217.59,56,0.87
+Mobilite Electrique,"[50.620657,3.065829]",26,Boulevard des Acacias,59000,Lille,12/12/2017,8,11.00,89.99,94.98,153.76,74,0.23
+Electra,"[43.254209,5.409186]",96,Rue des Peupliers,13008,Marseille,05/03/2018,8,75.00,96.38,92.51,141.62,13,0.22
+Electra,"[50.646055,3.062647]",150,Avenue de la Gare,59000,Lille,15/10/2018,7,3.70,95.60,96.94,110.09,66,0.34
+TotalEnergies Chargings Service,"[48.590947,7.752115]",121,Rue des Erables,67000,Strasbourg,28/03/2017,9,22.00,87.90,94.06,127.57,54,0.52
+Mobilite Electrique,"[48.837152,2.40396]",184,Avenue du Parc,75012,Paris,05/11/2015,10,75.00,94.19,89.34,113.01,38,0.70
+TotalEnergies Chargings Service,"[43.28595,5.396875]",39,Avenue de la Gare,13008,Marseille,18/06/2019,7,7.40,93.87,91.94,159.49,36,0.34
+Mobilite Electrique,"[50.620567,3.055558]",67,Boulevard des Acacias,59000,Lille,08/12/2020,5,75.00,91.39,88.70,191.88,53,0.88
+Toulibeo,"[43.276348,5.402488]",16,Avenue de la Gare,13008,Marseille,19/02/2021,5,50.00,96.03,91.00,27.87,49,0.76
+TotalEnergies Chargings Service,"[43.607233,1.462944]",194,Boulevard des Acacias,31000,Toulouse,22/09/2016,9,7.40,98.70,87.12,80.42,38,0.32
+Mobilite Electrique,"[47.233168,-1.567153]",141,Avenue de la Gare,44000,Nantes,26/01/2020,6,50.00,92.08,94.43,22.18,10,0.56
+Toulibeo,"[48.584549,7.764246]",41,Rue des Lilas,67000,Strasbourg,29/06/2020,6,75.00,87.88,90.00,159.51,50,0.46
+TotalEnergies Chargings Service,"[44.850067,-0.591309]",200,Rue du Moulin,33000,Bordeaux,29/11/2019,6,11.00,90.92,92.86,162.70,18,0.66
+TotalEnergies Chargings Service,"[44.830246,-0.585196]",122,Boulevard des Acacias,33000,Bordeaux,23/01/2017,9,3.70,92.32,85.19,31.54,21,0.75
+TotalEnergies Chargings Service,"[50.640761,3.068765]",156,Rue des Lilas,59000,Lille,04/08/2018,7,22.00,99.87,88.79,35.21,45,0.33
+Toulibeo,"[50.611838,3.062636]",92,Rue du Moulin,59000,Lille,13/04/2021,5,11.00,85.59,86.55,177.02,74,0.60
+ChargeMap,"[47.216213,-1.541553]",197,Avenue de la Gare,44000,Nantes,28/05/2015,11,7.40,87.52,95.96,159.70,69,0.54
+Electra,"[43.276786,5.409714]",72,Rue des Peupliers,13008,Marseille,14/08/2021,4,75.00,98.78,91.65,60.37,50,0.69
+TotalEnergies Chargings Service,"[44.82733,-0.594358]",146,Rue des Erables,33000,Bordeaux,08/10/2023,2,99.99,94.98,92.20,146.56,23,0.32
+Toulibeo,"[47.211509,-1.57258]",2,Rue des Peupliers,44000,Nantes,17/05/2022,4,75.00,86.43,88.88,6.86,60,0.53
+ChargeMap,"[48.826827,2.389915]",52,Rue des Lilas,75012,Paris,31/10/2020,5,22.00,87.73,89.09,168.12,10,0.33
+Mobilite Electrique,"[43.599958,1.425161]",85,Avenue du Parc,31000,Toulouse,25/05/2022,4,22.00,86.55,94.63,197.68,68,0.20
+Mobilite Electrique,"[44.857651,-0.581387]",28,Avenue de la Gare,33000,Bordeaux,19/07/2023,2,11.00,94.39,89.75,206.70,74,0.57
+TotalEnergies Chargings Service,"[48.852538,2.37644]",118,Avenue du Parc,75012,Paris,14/02/2021,5,99.99,91.78,98.01,119.64,34,0.50
+ChargeMap,"[50.617669,3.068542]",118,Avenue du Parc,59000,Lille,04/02/2019,7,11.00,92.67,85.49,31.77,71,0.73
+Mobilite Electrique,"[43.264161,5.396375]",34,Avenue de la Gare,13008,Marseille,08/07/2019,6,3.70,89.16,93.87,97.76,37,0.61
+ChargeMap,"[43.601407,1.43504]",7,Avenue du Parc,31000,Toulouse,20/10/2016,9,11.00,94.72,94.65,139.10,31,0.53
+ChargeMap,"[44.824977,-0.581917]",36,Rue des Peupliers,33000,Bordeaux,30/08/2020,5,3.70,97.04,86.24,106.56,49,0.51
+Toulibeo,"[44.819141,-0.560352]",160,Rue des Peupliers,33000,Bordeaux,14/07/2023,2,75.00,87.62,93.33,216.89,48,0.19
+Toulibeo,"[45.767955,4.844041]",26,Rue des Peupliers,69003,Lyon,19/05/2020,6,99.99,97.08,89.82,205.91,53,0.40
+ChargeMap,"[50.61739,3.062952]",140,Rue de la Republique,59000,Lille,14/02/2022,4,99.99,93.92,86.73,22.85,16,0.54
+Electra,"[47.237505,-1.565828]",75,Rue des Peupliers,44000,Nantes,02/09/2022,3,99.99,90.05,91.85,57.13,22,0.88
+Electra,"[50.643368,3.062766]",37,Rue des Peupliers,59000,Lille,13/11/2022,3,11.00,89.86,98.91,18.37,37,0.66
+Toulibeo,"[50.637978,3.042738]",81,Rue des Lilas,59000,Lille,20/06/2020,6,22.00,85.74,92.17,61.04,5,0.59
+TotalEnergies Chargings Service,"[45.766485,4.872687]",169,Rue des Lilas,69003,Lyon,08/06/2018,8,7.40,98.83,96.04,194.72,52,0.45
+TotalEnergies Chargings Service,"[45.766893,4.842805]",70,Avenue du Parc,69003,Lyon,03/05/2017,9,7.40,85.90,85.13,115.94,19,0.69
+TotalEnergies Chargings Service,"[44.842234,-0.562035]",133,Avenue du Parc,33000,Bordeaux,22/04/2023,3,11.00,98.92,85.69,158.47,67,0.47
+Electra,"[43.284532,5.399193]",1,Rue du Moulin,13008,Marseille,20/09/2021,4,75.00,96.98,94.00,46.86,21,0.60
+Toulibeo,"[48.59761,7.725707]",8,Boulevard des Acacias,67000,Strasbourg,28/09/2023,2,3.70,90.06,99.81,94.14,38,0.43
+ChargeMap,"[50.629195,3.077164]",45,Avenue du Parc,59000,Lille,27/07/2015,10,22.00,86.67,99.33,18.18,28,0.31
+ChargeMap,"[48.832974,2.385014]",5,Rue des Lilas,75012,Paris,15/11/2019,6,22.00,89.94,96.04,123.69,17,0.56
+Toulibeo,"[48.842442,2.405362]",195,Avenue de la Gare,75012,Paris,02/12/2015,10,3.70,89.23,95.79,6.44,65,0.68
+TotalEnergies Chargings Service,"[48.585963,7.739525]",68,Boulevard des Acacias,67000,Strasbourg,07/03/2015,11,22.00,97.13,92.03,206.87,3,0.53
+Electra,"[43.59496,1.447969]",14,Avenue du Parc,31000,Toulouse,22/09/2018,7,99.99,99.13,99.20,173.66,70,0.46
+Electra,"[50.627612,3.066786]",134,Rue de la Republique,59000,Lille,23/06/2023,3,99.99,96.00,86.43,110.47,26,0.53
+ChargeMap,"[44.833955,-0.595148]",25,Avenue de la Gare,33000,Bordeaux,01/01/2023,3,11.00,90.27,88.15,174.13,34,0.88
+TotalEnergies Chargings Service,"[48.849508,2.371965]",68,Rue des Erables,75012,Paris,06/04/2018,8,3.70,96.87,99.36,31.30,68,0.60
+Mobilite Electrique,"[43.590567,1.438467]",131,Rue du Moulin,31000,Toulouse,09/06/2018,8,99.99,94.11,93.55,50.10,60,0.53
+Electra,"[50.630301,3.076466]",120,Rue des Erables,59000,Lille,24/04/2015,11,99.99,89.13,94.77,59.62,27,0.40
+Toulibeo,"[47.212846,-1.554095]",163,Rue des Lilas,44000,Nantes,28/11/2016,9,22.00,91.85,86.95,9.87,41,0.23
+Electra,"[45.739064,4.86773]",20,Avenue du Parc,69003,Lyon,15/12/2020,5,75.00,91.91,90.91,142.35,12,0.64
+Toulibeo,"[43.267025,5.392627]",191,Avenue de la Gare,13008,Marseille,28/07/2015,10,22.00,92.27,96.74,157.97,53,0.30
+Toulibeo,"[45.765346,4.86098]",192,Rue des Peupliers,69003,Lyon,01/12/2023,2,75.00,98.25,94.20,5.39,19,0.67
+Electra,"[43.266966,5.386231]",22,Rue des Peupliers,13008,Marseille,10/01/2021,5,50.00,98.69,85.49,161.17,72,0.38
+Toulibeo,"[48.823243,2.398232]",169,Rue des Lilas,75012,Paris,06/06/2023,3,3.70,97.01,90.07,207.41,43,0.61
+Electra,"[48.846255,2.402051]",176,Rue de la Republique,75012,Paris,03/11/2020,5,50.00,85.94,95.94,77.14,14,0.42
+Toulibeo,"[50.614333,3.074103]",53,Rue du Moulin,59000,Lille,29/11/2022,3,22.00,91.44,87.80,56.68,35,0.71
+TotalEnergies Chargings Service,"[47.219315,-1.53698]",124,Rue des Peupliers,44000,Nantes,02/07/2017,8,75.00,86.85,93.79,48.43,56,0.50
+Toulibeo,"[43.609213,1.450424]",105,Rue du Moulin,31000,Toulouse,20/07/2019,6,3.70,88.24,96.71,194.68,72,0.68
+TotalEnergies Chargings Service,"[47.200424,-1.569825]",53,Rue des Lilas,44000,Nantes,08/07/2019,6,50.00,99.95,95.29,43.49,62,0.63
+Toulibeo,"[45.757643,4.842962]",62,Rue de la Republique,69003,Lyon,09/04/2021,5,11.00,95.53,91.36,132.59,38,0.77
+Toulibeo,"[50.639595,3.039011]",160,Rue des Lilas,59000,Lille,22/06/2021,5,3.70,91.74,93.64,39.49,39,0.50
+TotalEnergies Chargings Service,"[43.62018,1.424579]",146,Avenue du Parc,31000,Toulouse,09/02/2015,11,22.00,85.73,86.02,36.62,3,0.43
+Electra,"[45.771814,4.866833]",127,Rue des Lilas,69003,Lyon,10/06/2022,4,3.70,87.14,93.97,163.69,24,0.77
+Toulibeo,"[47.206285,-1.545875]",181,Avenue du Parc,44000,Nantes,13/09/2021,4,11.00,98.27,95.23,86.45,46,0.31
+Mobilite Electrique,"[44.853633,-0.583757]",64,Avenue du Parc,33000,Bordeaux,13/12/2021,4,50.00,91.14,95.83,194.96,24,0.23
+Electra,"[43.250211,5.402726]",183,Rue des Erables,13008,Marseille,20/09/2019,6,7.40,91.12,88.84,22.22,24,0.58
+TotalEnergies Chargings Service,"[45.739777,4.86724]",3,Rue du Moulin,69003,Lyon,21/01/2020,6,99.99,98.42,89.47,157.26,14,0.37
+Electra,"[45.739795,4.848943]",154,Avenue du Parc,69003,Lyon,17/11/2020,5,75.00,87.05,87.45,125.35,18,0.65
+Mobilite Electrique,"[45.769093,4.872983]",18,Rue de la Republique,69003,Lyon,08/10/2022,3,3.70,92.17,96.05,30.10,15,0.45
+ChargeMap,"[43.255873,5.399682]",198,Avenue du Parc,13008,Marseille,15/03/2020,6,7.40,91.95,92.77,203.98,63,0.33
+Electra,"[48.83604,2.386312]",133,Rue des Lilas,75012,Paris,07/09/2022,3,75.00,94.03,88.32,70.36,6,0.89
+TotalEnergies Chargings Service,"[43.273253,5.40499]",121,Rue des Peupliers,13008,Marseille,27/10/2022,3,22.00,93.94,96.05,43.99,33,0.37
+ChargeMap,"[43.594505,1.453563]",168,Avenue de la Gare,31000,Toulouse,20/12/2021,4,99.99,88.97,95.03,180.16,64,0.47
+Toulibeo,"[48.566715,7.75377]",129,Boulevard des Acacias,67000,Strasbourg,13/03/2017,9,7.40,91.44,91.70,140.77,61,0.56
+ChargeMap,"[45.74892,4.866103]",151,Avenue de la Gare,69003,Lyon,09/12/2022,3,7.40,95.87,99.77,71.83,70,0.35
+ChargeMap,"[43.259741,5.409003]",6,Boulevard des Acacias,13008,Marseille,06/04/2022,4,75.00,85.14,92.97,43.67,42,0.58
+Mobilite Electrique,"[48.564888,7.764827]",68,Rue du Moulin,67000,Strasbourg,25/03/2019,7,7.40,86.82,96.90,113.23,62,0.83
+TotalEnergies Chargings Service,"[48.585107,7.760829]",89,Rue de la Republique,67000,Strasbourg,05/08/2023,2,7.40,88.58,95.40,8.80,37,0.73
+Mobilite Electrique,"[44.848359,-0.59761]",68,Rue de la Republique,33000,Bordeaux,20/04/2015,11,75.00,85.69,90.17,123.80,23,0.41
+Toulibeo,"[47.227233,-1.540381]",191,Rue de la Republique,44000,Nantes,09/03/2016,10,50.00,98.25,88.33,31.50,6,0.23
+Mobilite Electrique,"[48.595538,7.746718]",114,Boulevard des Acacias,67000,Strasbourg,13/05/2015,11,3.70,86.41,97.49,157.63,25,0.46
+Electra,"[48.582406,7.754747]",109,Avenue de la Gare,67000,Strasbourg,01/12/2020,5,50.00,85.05,96.39,143.20,28,0.83
+Toulibeo,"[50.641888,3.075166]",190,Rue des Lilas,59000,Lille,18/05/2017,9,7.40,87.59,88.81,204.17,61,0.47
+Mobilite Electrique,"[50.628905,3.05133]",139,Rue des Erables,59000,Lille,07/12/2019,6,7.40,90.21,92.95,71.68,74,0.46
+ChargeMap,"[47.213891,-1.555843]",193,Avenue de la Gare,44000,Nantes,01/09/2022,3,7.40,98.15,93.17,202.43,65,0.81
+Electra,"[48.589462,7.736181]",35,Boulevard des Acacias,67000,Strasbourg,23/01/2024,2,3.70,91.82,86.85,125.47,31,0.45
+Mobilite Electrique,"[48.598874,7.729637]",151,Avenue du Parc,67000,Strasbourg,06/12/2021,4,99.99,92.95,99.85,74.37,41,0.58
+Toulibeo,"[43.28638,5.385246]",69,Rue de la Republique,13008,Marseille,22/05/2017,9,99.99,95.27,96.25,155.10,73,0.29
+Electra,"[48.82843,2.376437]",117,Rue des Lilas,75012,Paris,01/12/2022,3,7.40,96.60,89.32,43.29,63,0.27
+Mobilite Electrique,"[50.635297,3.062508]",191,Rue des Peupliers,59000,Lille,22/08/2023,2,99.99,92.04,85.37,28.70,53,0.83
+ChargeMap,"[43.605859,1.457866]",69,Rue des Peupliers,31000,Toulouse,22/04/2019,7,3.70,97.23,98.10,126.11,47,0.47
+TotalEnergies Chargings Service,"[44.857327,-0.581507]",131,Rue de la Republique,33000,Bordeaux,11/06/2022,4,7.40,88.82,89.60,8.43,33,0.43
+Electra,"[50.61585,3.043263]",79,Rue des Erables,59000,Lille,22/06/2022,4,75.00,89.37,91.86,9.95,52,0.62
+Toulibeo,"[43.598048,1.452087]",180,Boulevard des Acacias,31000,Toulouse,09/05/2015,11,50.00,91.61,94.51,86.44,61,0.61
+Toulibeo,"[47.220384,-1.541617]",139,Rue de la Republique,44000,Nantes,04/12/2017,8,7.40,91.03,93.87,113.76,35,0.62
+Toulibeo,"[43.282435,5.377527]",174,Avenue du Parc,13008,Marseille,13/02/2015,11,7.40,91.71,99.66,103.53,40,0.56
+ChargeMap,"[48.586868,7.74199]",2,Rue des Erables,67000,Strasbourg,15/05/2019,7,99.99,91.06,92.66,205.33,31,0.33
+Toulibeo,"[47.202691,-1.57162]",118,Avenue de la Gare,44000,Nantes,27/08/2022,3,11.00,97.48,91.99,77.77,15,0.41
+Toulibeo,"[50.617161,3.072806]",123,Rue des Erables,59000,Lille,07/04/2022,4,7.40,85.36,99.55,31.56,63,0.46
+Mobilite Electrique,"[45.766987,4.855066]",168,Rue des Lilas,69003,Lyon,21/01/2020,6,7.40,99.81,89.34,2.55,62,0.77
+Toulibeo,"[48.858941,2.40683]",137,Rue des Erables,75012,Paris,30/07/2017,8,11.00,87.33,92.35,110.59,45,0.64
+Electra,"[43.261666,5.373682]",130,Rue des Lilas,13008,Marseille,20/05/2017,9,75.00,91.02,88.94,121.19,18,0.89
+Electra,"[48.597788,7.74167]",100,Rue des Lilas,67000,Strasbourg,30/07/2022,3,99.99,96.28,92.31,48.34,21,0.54
+Mobilite Electrique,"[43.613442,1.442098]",175,Rue des Lilas,31000,Toulouse,24/08/2017,8,50.00,87.26,89.10,126.73,3,0.73
+TotalEnergies Chargings Service,"[43.611423,1.454488]",137,Rue des Peupliers,31000,Toulouse,29/01/2019,7,3.70,98.78,96.56,70.81,51,0.23
+Toulibeo,"[45.755321,4.866783]",197,Rue des Peupliers,69003,Lyon,04/03/2019,7,22.00,99.42,96.81,74.96,23,0.19
+ChargeMap,"[48.571314,7.738259]",74,Avenue de la Gare,67000,Strasbourg,30/09/2020,5,7.40,89.53,93.60,97.46,7,0.25
+TotalEnergies Chargings Service,"[43.271023,5.387457]",129,Avenue de la Gare,13008,Marseille,29/01/2022,4,3.70,95.00,94.19,45.96,10,0.77
+Toulibeo,"[50.61282,3.048099]",51,Rue du Moulin,59000,Lille,16/07/2021,4,11.00,86.73,95.34,4.61,58,0.74
+Mobilite Electrique,"[47.201741,-1.542672]",54,Rue de la Republique,44000,Nantes,22/01/2015,11,99.99,99.25,96.17,60.07,42,0.59
+TotalEnergies Chargings Service,"[43.59168,1.449723]",146,Rue de la Republique,31000,Toulouse,10/12/2019,6,75.00,85.64,91.27,119.67,9,0.24
+Toulibeo,"[43.282011,5.402334]",27,Rue des Peupliers,13008,Marseille,11/09/2022,3,3.70,93.97,87.71,71.92,2,0.84
+TotalEnergies Chargings Service,"[47.199944,-1.536286]",192,Rue de la Republique,44000,Nantes,17/09/2023,2,11.00,99.85,87.34,45.47,30,0.43
+Electra,"[44.828271,-0.595972]",132,Avenue du Parc,33000,Bordeaux,03/03/2016,10,7.40,94.32,99.45,167.36,11,0.51
+Mobilite Electrique,"[43.61001,1.42982]",184,Rue de la Republique,31000,Toulouse,13/07/2023,2,99.99,86.23,89.58,86.69,3,0.44
+Electra,"[43.252997,5.381561]",87,Rue des Lilas,13008,Marseille,01/11/2019,6,7.40,87.04,98.81,147.87,31,0.47
+ChargeMap,"[48.574101,7.755818]",6,Rue des Peupliers,67000,Strasbourg,29/12/2019,6,22.00,96.77,89.53,201.98,1,0.72
+Toulibeo,"[50.647428,3.074154]",153,Avenue du Parc,59000,Lille,02/04/2024,2,75.00,99.84,87.56,200.60,11,0.76
+TotalEnergies Chargings Service,"[43.602353,1.444035]",154,Rue des Peupliers,31000,Toulouse,11/04/2024,2,3.70,94.38,99.67,136.60,37,0.54
+ChargeMap,"[48.5969,7.757056]",92,Rue du Moulin,67000,Strasbourg,09/04/2024,2,99.99,96.70,90.43,104.74,24,0.87
+TotalEnergies Chargings Service,"[43.28947,5.404674]",58,Rue de la Republique,13008,Marseille,09/06/2024,2,7.40,90.31,96.00,48.40,21,0.68
+Electra,"[44.851274,-0.593825]",193,Avenue de la Gare,33000,Bordeaux,24/05/2024,2,11.00,95.19,91.39,163.33,16,0.77
+Mobilite Electrique,"[48.598595,7.730229]",10,Rue des Lilas,67000,Strasbourg,07/06/2024,2,22.00,93.96,99.05,135.27,3,0.33
+Mobilite Electrique,"[48.594634,7.746246]",27,Rue des Peupliers,67000,Strasbourg,02/06/2024,2,22.00,87.87,89.21,167.61,5,0.37
+Mobilite Electrique,"[44.855247,-0.5628]",140,Rue des Erables,33000,Bordeaux,13/05/2024,2,75.00,88.94,90.49,128.38,63,0.67
+Electra,"[43.28242,5.397422]",68,Rue du Moulin,13008,Marseille,07/05/2024,2,75.00,96.72,97.79,108.01,72,0.76
+TotalEnergies Chargings Service,"[47.2207,-1.550161]",5,Boulevard des Acacias,44000,Nantes,13/04/2024,2,99.99,88.20,88.99,201.22,17,0.77
+Toulibeo,"[43.288506,5.406164]",9,Rue des Erables,13008,Marseille,01/06/2024,2,11.00,91.86,94.98,183.65,28,0.25
+TotalEnergies Chargings Service,"[47.230979,-1.534747]",97,Rue du Moulin,44000,Nantes,08/04/2024,2,50.00,95.03,97.56,25.20,41,0.85
+Toulibeo,"[48.565076,7.734538]",103,Rue du Moulin,67000,Strasbourg,19/05/2024,2,11.00,94.64,95.11,105.06,75,0.36
+TotalEnergies Chargings Service,"[43.253594,5.400787]",68,Rue du Moulin,13008,Marseille,07/04/2024,2,75.00,96.42,86.12,188.17,11,0.36
+Electra,"[48.848265,2.38694]",138,Rue des Lilas,75012,Paris,11/06/2024,2,50.00,97.94,96.09,87.32,54,0.23
+Electra,"[44.822016,-0.580423]",24,Rue de la Republique,33000,Bordeaux,13/04/2024,2,3.70,98.09,92.75,102.71,65,0.62
+Toulibeo,"[50.64622,3.049475]",200,Rue des Lilas,59000,Lille,12/04/2024,2,50.00,94.62,87.35,61.83,55,0.61
+Electra,"[47.223824,-1.548287]",109,Rue du Moulin,44000,Nantes,05/06/2024,2,11.00,88.56,90.98,215.99,4,0.73
+TotalEnergies Chargings Service,"[47.230655,-1.539245]",130,Rue des Erables,44000,Nantes,27/04/2024,2,99.99,95.01,93.77,219.88,21,0.37
+Mobilite Electrique,"[45.738975,4.843533]",44,Boulevard des Acacias,69003,Lyon,29/06/2024,2,7.40,86.28,97.70,173.52,46,0.79
+Electra,"[43.5929,1.439738]",61,Avenue du Parc,31000,Toulouse,17/04/2024,2,11.00,97.57,99.09,48.44,48,0.76
+Mobilite Electrique,"[47.21932,-1.543544]",68,Rue du Moulin,44000,Nantes,26/04/2024,2,75.00,97.19,85.39,104.03,54,0.59
+Electra,"[45.742868,4.855022]",99,Avenue de la Gare,69003,Lyon,11/06/2024,2,99.99,90.10,90.16,167.61,67,0.29
+Electra,"[44.841086,-0.564308]",105,Rue des Lilas,33000,Bordeaux,26/06/2024,2,99.99,89.09,90.85,98.73,3,0.57
+ChargeMap,"[43.599567,1.450211]",149,Avenue de la Gare,31000,Toulouse,28/06/2024,2,7.40,97.02,94.33,200.09,70,0.74
+Toulibeo,"[44.848979,-0.57571]",129,Rue des Lilas,33000,Bordeaux,17/04/2024,2,50.00,92.06,91.94,200.18,13,0.74
+Mobilite Electrique,"[45.742413,4.865164]",166,Rue de la Republique,69003,Lyon,29/05/2024,2,99.99,89.18,97.33,43.89,2,0.33
+Electra,"[43.60451,1.441682]",59,Rue du Moulin,31000,Toulouse,30/06/2024,2,3.70,86.39,87.32,213.43,1,0.28
+ChargeMap,"[45.761418,4.867426]",196,Rue des Peupliers,69003,Lyon,15/05/2024,2,11.00,98.13,96.35,204.82,33,0.88
+Mobilite Electrique,"[48.580628,7.746783]",200,Boulevard des Acacias,67000,Strasbourg,19/04/2024,2,3.70,99.90,96.02,112.01,42,0.38
+Toulibeo,"[43.254243,5.405965]",78,Rue du Moulin,13008,Marseille,12/04/2024,2,50.00,90.63,86.81,116.83,21,0.40
+Electra,"[50.642016,3.047804]",96,Rue des Erables,59000,Lille,17/04/2024,2,50.00,87.87,93.89,209.41,59,0.49
+Electra,"[44.85165,-0.580582]",131,Rue de la Republique,33000,Bordeaux,02/06/2024,2,75.00,99.47,90.68,21.06,2,0.59
+ChargeMap,"[50.635432,3.043922]",112,Rue des Lilas,59000,Lille,21/04/2024,2,75.00,93.82,91.03,125.45,13,0.26
+TotalEnergies Chargings Service,"[48.834649,2.388074]",189,Rue des Peupliers,75012,Paris,17/05/2024,2,50.00,89.67,85.79,1.35,38,0.37
+ChargeMap,"[45.744841,4.855516]",57,Rue des Peupliers,69003,Lyon,21/06/2024,2,99.99,97.97,94.09,62.47,21,0.42
+TotalEnergies Chargings Service,"[48.574562,7.74885]",12,Rue de la Republique,67000,Strasbourg,13/05/2024,2,22.00,90.12,99.76,32.13,30,0.88
+ChargeMap,"[43.621874,1.442109]",144,Rue de la Republique,31000,Toulouse,14/06/2024,2,75.00,98.39,98.17,60.29,32,0.20
+Electra,"[45.774656,4.85166]",73,Rue des Lilas,69003,Lyon,13/04/2024,2,75.00,93.52,90.26,129.91,40,0.87
+Mobilite Electrique,"[48.570753,7.763134]",69,Rue du Moulin,67000,Strasbourg,10/06/2024,2,3.70,93.25,99.45,87.28,32,0.55
+TotalEnergies Chargings Service,"[43.614791,1.443186]",35,Boulevard des Acacias,31000,Toulouse,06/06/2024,2,99.99,97.86,99.94,157.09,73,0.53
+Mobilite Electrique,"[43.280982,5.385731]",169,Avenue de la Gare,13008,Marseille,19/06/2024,2,3.70,94.93,93.24,79.25,41,0.19
+ChargeMap,"[44.824828,-0.589385]",95,Boulevard des Acacias,33000,Bordeaux,30/06/2024,2,99.99,96.58,99.24,176.28,59,0.54
+Electra,"[43.610933,1.447016]",65,Rue de la Republique,31000,Toulouse,14/05/2024,2,7.40,87.94,91.96,92.73,31,0.39
+Mobilite Electrique,"[44.831827,-0.59399]",64,Boulevard des Acacias,33000,Bordeaux,06/04/2024,2,50.00,90.03,98.65,1.82,4,0.89
+TotalEnergies Chargings Service,"[48.597816,7.743577]",189,Avenue du Parc,67000,Strasbourg,02/06/2024,2,50.00,85.05,94.57,138.72,57,0.66
+Toulibeo,"[43.620296,1.454732]",108,Rue de la Republique,31000,Toulouse,14/04/2024,2,50.00,96.81,93.19,77.52,30,0.26
+Electra,"[45.740625,4.870594]",156,Avenue de la Gare,69003,Lyon,05/04/2024,2,22.00,94.13,89.00,14.10,31,0.38
+Mobilite Electrique,"[43.279741,5.401422]",142,Avenue de la Gare,13008,Marseille,31/05/2024,2,50.00,94.57,95.98,128.22,22,0.45
+TotalEnergies Chargings Service,"[44.851922,-0.559803]",1,Boulevard des Acacias,33000,Bordeaux,12/04/2024,2,75.00,96.34,89.49,152.97,34,0.50
+Mobilite Electrique,"[48.594729,7.734532]",99,Avenue du Parc,67000,Strasbourg,14/05/2024,2,75.00,99.45,88.93,36.46,59,0.50
+TotalEnergies Chargings Service,"[44.845747,-0.564605]",13,Rue du Moulin,33000,Bordeaux,08/04/2024,2,99.99,96.60,96.23,120.68,15,0.39
+TotalEnergies Chargings Service,"[45.774742,4.874133]",178,Avenue du Parc,69003,Lyon,21/05/2024,2,22.00,94.25,92.58,192.77,38,0.32
+Electra,"[44.85567,-0.588901]",42,Boulevard des Acacias,33000,Bordeaux,06/05/2024,2,75.00,96.81,91.82,144.22,36,0.24
+Toulibeo,"[45.772421,4.868045]",154,Rue des Peupliers,69003,Lyon,04/05/2024,2,22.00,90.98,96.60,60.33,37,0.87
+Mobilite Electrique,"[47.212642,-1.562155]",154,Rue de la Republique,44000,Nantes,11/04/2024,2,22.00,92.33,92.20,140.42,5,0.46
+Electra,"[43.611538,1.432396]",188,Rue des Peupliers,31000,Toulouse,12/06/2024,2,22.00,94.28,88.80,112.47,59,0.81
+ChargeMap,"[43.624224,1.453645]",158,Rue des Lilas,31000,Toulouse,30/06/2024,2,99.99,97.04,96.42,144.42,74,0.87
+Mobilite Electrique,"[43.276893,5.406874]",94,Avenue du Parc,13008,Marseille,10/06/2024,2,11.00,86.54,93.08,35.86,51,0.63
+Electra,"[44.856728,-0.566331]",115,Rue des Erables,33000,Bordeaux,03/06/2024,2,3.70,98.98,91.16,81.99,45,0.26
+Electra,"[50.627384,3.07652]",118,Boulevard des Acacias,59000,Lille,26/06/2024,2,3.70,98.42,90.47,137.19,13,0.58
+Electra,"[47.232288,-1.566877]",9,Boulevard des Acacias,44000,Nantes,25/05/2024,2,99.99,88.23,90.83,196.58,16,0.23
+ChargeMap,"[43.616245,1.460586]",109,Rue des Lilas,31000,Toulouse,03/08/2024,1,3.70,91.96,91.29,137.58,3,0.74
+TotalEnergies Chargings Service,"[48.597081,7.733338]",184,Boulevard des Acacias,67000,Strasbourg,07/08/2024,1,11.00,88.58,95.55,85.90,5,0.24
+Electra,"[48.84287,2.40052]",133,Rue de la Republique,75012,Paris,15/09/2024,1,50.00,99.96,92.81,38.59,33,0.78
+Toulibeo,"[50.639844,3.050853]",177,Rue des Peupliers,59000,Lille,29/07/2024,1,3.70,97.45,91.38,140.90,28,0.30
+ChargeMap,"[44.828519,-0.562328]",61,Rue des Erables,33000,Bordeaux,09/09/2024,1,22.00,93.34,95.38,160.47,21,0.86
+Toulibeo,"[44.827421,-0.569333]",64,Rue du Moulin,33000,Bordeaux,04/09/2024,1,3.70,86.22,93.59,126.12,5,0.42
+Toulibeo,"[43.620561,1.455479]",94,Rue du Moulin,31000,Toulouse,02/09/2024,1,11.00,98.59,95.19,127.28,4,0.85
+ChargeMap,"[48.848377,2.377159]",98,Rue de la Republique,75012,Paris,24/07/2024,1,75.00,94.72,85.08,142.91,22,0.84
+TotalEnergies Chargings Service,"[44.831839,-0.572832]",166,Avenue du Parc,33000,Bordeaux,01/08/2024,1,99.99,88.49,97.54,76.57,36,0.54
+ChargeMap,"[44.830069,-0.565469]",110,Rue de la Republique,33000,Bordeaux,26/08/2024,1,7.40,92.52,96.65,50.84,52,0.57
+TotalEnergies Chargings Service,"[48.859253,2.383613]",25,Rue des Peupliers,75012,Paris,23/08/2024,1,75.00,86.56,97.73,132.11,19,0.29
+Electra,"[43.599248,1.458696]",109,Rue du Moulin,31000,Toulouse,13/07/2024,1,22.00,98.56,99.90,65.19,50,0.62
+Electra,"[44.828019,-0.567735]",71,Rue du Moulin,33000,Bordeaux,15/07/2024,1,11.00,91.34,90.21,156.13,7,0.77
+Electra,"[48.591552,7.745068]",152,Rue des Erables,67000,Strasbourg,18/09/2024,1,7.40,90.56,89.95,175.45,40,0.29
+ChargeMap,"[43.271477,5.37556]",39,Rue des Erables,13008,Marseille,14/07/2024,1,7.40,96.79,96.73,100.03,18,0.70
+Mobilite Electrique,"[45.76248,4.862597]",90,Rue des Peupliers,69003,Lyon,19/07/2024,1,3.70,93.43,85.18,51.03,16,0.49
+Mobilite Electrique,"[48.844556,2.388634]",84,Boulevard des Acacias,75012,Paris,08/09/2024,1,11.00,95.18,98.32,32.84,31,0.37
+Toulibeo,"[45.749542,4.869499]",188,Rue de la Republique,69003,Lyon,12/09/2024,1,11.00,89.79,94.78,159.31,73,0.30
+TotalEnergies Chargings Service,"[44.834338,-0.572193]",53,Avenue de la Gare,33000,Bordeaux,29/07/2024,1,22.00,89.44,93.01,46.67,52,0.32
+Electra,"[47.233878,-1.544355]",40,Rue des Peupliers,44000,Nantes,22/09/2024,1,22.00,95.28,90.47,90.88,38,0.58
+Toulibeo,"[47.200493,-1.5635]",98,Rue des Erables,44000,Nantes,05/09/2024,1,99.99,92.06,85.34,88.54,15,0.21
+Electra,"[44.839044,-0.566817]",77,Avenue de la Gare,33000,Bordeaux,16/07/2024,1,7.40,86.71,88.29,207.04,70,0.67
+Toulibeo,"[43.589953,1.433447]",127,Avenue de la Gare,31000,Toulouse,19/08/2024,1,50.00,87.37,97.47,95.73,5,0.23
+Mobilite Electrique,"[43.601829,1.446668]",10,Avenue de la Gare,31000,Toulouse,31/07/2024,1,50.00,90.02,86.71,140.32,38,0.79
+TotalEnergies Chargings Service,"[45.757434,4.866449]",183,Rue des Peupliers,69003,Lyon,28/07/2024,1,11.00,97.67,98.48,156.08,26,0.73
+Electra,"[43.267967,5.370383]",165,Rue des Erables,13008,Marseille,21/07/2024,1,11.00,93.11,97.63,148.43,9,0.38
+Toulibeo,"[48.567959,7.735495]",174,Rue des Peupliers,67000,Strasbourg,22/07/2024,1,7.40,89.47,98.56,214.36,4,0.65
+Mobilite Electrique,"[50.626476,3.073497]",87,Rue des Erables,59000,Lille,05/09/2024,1,7.40,85.70,92.16,95.11,61,0.49
+TotalEnergies Chargings Service,"[47.229596,-1.537056]",63,Rue des Peupliers,44000,Nantes,30/07/2024,1,99.99,85.60,87.74,74.88,49,0.81
+ChargeMap,"[47.210188,-1.539782]",32,Rue des Peupliers,44000,Nantes,03/09/2024,1,50.00,99.84,88.75,68.70,19,0.64
+Mobilite Electrique,"[48.828504,2.398402]",144,Boulevard des Acacias,75012,Paris,02/09/2024,1,11.00,92.36,99.35,172.31,28,0.47
+Mobilite Electrique,"[43.253546,5.394302]",117,Avenue de la Gare,13008,Marseille,16/08/2024,1,7.40,92.95,97.27,161.86,48,0.32
+Electra,"[48.838617,2.394151]",121,Rue des Lilas,75012,Paris,20/08/2024,1,3.70,88.90,86.31,40.35,69,0.21
+ChargeMap,"[50.627433,3.050635]",111,Rue du Moulin,59000,Lille,29/08/2024,1,75.00,99.29,85.65,43.04,2,0.35
+Toulibeo,"[48.847784,2.409069]",182,Rue du Moulin,75012,Paris,23/08/2024,1,50.00,90.89,94.95,186.26,68,0.78
+Toulibeo,"[43.26433,5.390558]",33,Rue de la Republique,13008,Marseille,26/07/2024,1,75.00,97.48,95.37,80.99,50,0.88
+ChargeMap,"[44.845398,-0.596211]",182,Rue des Lilas,33000,Bordeaux,03/07/2024,1,11.00,88.91,92.69,87.71,10,0.67
+ChargeMap,"[44.824413,-0.566994]",147,Boulevard des Acacias,33000,Bordeaux,25/08/2024,1,50.00,95.24,90.14,207.81,26,0.60
+Mobilite Electrique,"[48.848844,2.406707]",27,Rue des Lilas,75012,Paris,30/08/2024,1,7.40,94.34,97.45,64.39,58,0.44
+TotalEnergies Chargings Service,"[45.771207,4.877164]",193,Boulevard des Acacias,69003,Lyon,23/07/2024,1,99.99,88.04,86.80,201.08,1,0.53
+TotalEnergies Chargings Service,"[45.746392,4.86887]",93,Rue du Moulin,69003,Lyon,15/07/2024,1,11.00,88.72,98.49,209.63,54,0.81
+ChargeMap,"[48.857748,2.384645]",8,Rue des Erables,75012,Paris,08/09/2024,1,50.00,97.66,92.02,87.72,65,0.26
+Mobilite Electrique,"[45.752768,4.847138]",128,Boulevard des Acacias,69003,Lyon,11/07/2024,1,7.40,93.29,95.76,109.86,44,0.63
+Electra,"[48.573991,7.743437]",43,Rue des Erables,67000,Strasbourg,09/08/2024,1,22.00,99.85,95.21,144.84,68,0.62
+Electra,"[44.832508,-0.574949]",25,Avenue du Parc,33000,Bordeaux,05/08/2024,1,11.00,85.45,96.16,216.99,29,0.28
+Mobilite Electrique,"[50.64728,3.060543]",178,Rue des Erables,59000,Lille,16/08/2024,1,50.00,90.51,99.00,142.63,62,0.86
+Toulibeo,"[43.600606,1.448658]",21,Rue du Moulin,31000,Toulouse,27/07/2024,1,75.00,94.20,93.32,28.09,7,0.29
+Electra,"[44.848305,-0.565287]",149,Rue des Peupliers,33000,Bordeaux,25/09/2024,1,50.00,98.75,98.88,45.39,41,0.70
+Electra,"[48.859782,2.389691]",74,Rue du Moulin,75012,Paris,26/09/2024,1,75.00,95.54,85.73,178.57,58,0.58
+Mobilite Electrique,"[43.27738,5.398911]",100,Rue des Peupliers,13008,Marseille,04/07/2024,1,3.70,88.93,86.14,78.29,71,0.88
+TotalEnergies Chargings Service,"[48.590497,7.727692]",169,Rue du Moulin,67000,Strasbourg,07/09/2024,1,50.00,85.90,88.63,1.86,23,0.21
+Electra,"[44.837577,-0.561481]",81,Rue des Lilas,33000,Bordeaux,12/09/2024,1,22.00,99.19,97.99,122.95,32,0.21
+Electra,"[48.602185,7.735183]",10,Rue de la Republique,67000,Strasbourg,11/07/2024,1,3.70,87.27,88.87,82.04,68,0.50
+Mobilite Electrique,"[48.590829,7.728701]",114,Rue des Erables,67000,Strasbourg,24/07/2024,1,11.00,89.73,94.95,93.92,32,0.81
+Electra,"[48.823973,2.399584]",147,Rue des Peupliers,75012,Paris,17/08/2024,1,22.00,94.42,93.09,58.41,24,0.87
+ChargeMap,"[43.594425,1.433355]",74,Rue du Moulin,31000,Toulouse,07/07/2024,1,7.40,89.86,86.20,1.17,5,0.50
+Electra,"[50.635886,3.060646]",42,Rue des Erables,59000,Lille,30/11/2024,1,3.70,91.23,96.49,165.97,27,0.33
+Toulibeo,"[43.270982,5.408726]",93,Avenue de la Gare,13008,Marseille,22/12/2024,1,22.00,88.07,98.36,194.22,26,0.58
+Mobilite Electrique,"[48.566315,7.74087]",43,Rue de la Republique,67000,Strasbourg,15/12/2024,1,3.70,85.32,96.01,154.96,55,0.40
+Mobilite Electrique,"[45.755334,4.86221]",187,Boulevard des Acacias,69003,Lyon,23/11/2024,1,3.70,89.84,86.01,131.75,32,0.59
+TotalEnergies Chargings Service,"[45.743874,4.846359]",191,Rue des Lilas,69003,Lyon,18/12/2024,1,22.00,99.70,92.35,155.80,72,0.89
+TotalEnergies Chargings Service,"[48.593776,7.738023]",101,Avenue de la Gare,67000,Strasbourg,14/12/2024,1,7.40,87.88,87.70,38.49,4,0.85
+Mobilite Electrique,"[43.60723,1.433598]",17,Rue des Erables,31000,Toulouse,18/10/2024,1,3.70,97.73,94.60,175.40,67,0.62
+Electra,"[48.854402,2.400636]",69,Rue de la Republique,75012,Paris,01/11/2024,1,11.00,97.13,95.03,14.70,51,0.29
+ChargeMap,"[45.742462,4.849286]",92,Avenue du Parc,69003,Lyon,20/12/2024,1,3.70,93.50,89.64,38.34,30,0.60
+TotalEnergies Chargings Service,"[48.822131,2.381201]",139,Boulevard des Acacias,75012,Paris,15/12/2024,1,99.99,89.64,93.62,32.89,45,0.44
+Mobilite Electrique,"[43.261701,5.402792]",141,Avenue de la Gare,13008,Marseille,20/11/2024,1,11.00,97.50,96.31,119.15,74,0.62
+Toulibeo,"[50.629757,3.037364]",39,Avenue de la Gare,59000,Lille,21/11/2024,1,3.70,88.66,92.64,20.06,27,0.39
+Mobilite Electrique,"[48.57539,7.730521]",168,Rue des Lilas,67000,Strasbourg,17/10/2024,1,22.00,97.46,93.23,197.33,9,0.24
+Toulibeo,"[47.23367,-1.548969]",28,Rue de la Republique,44000,Nantes,04/11/2024,1,3.70,89.67,92.09,116.82,43,0.37
+ChargeMap,"[48.591357,7.760821]",8,Avenue de la Gare,67000,Strasbourg,14/11/2024,1,75.00,98.85,88.57,74.20,43,0.76
+Toulibeo,"[48.593183,7.763304]",75,Avenue du Parc,67000,Strasbourg,29/10/2024,1,3.70,86.62,99.52,111.67,13,0.35
+TotalEnergies Chargings Service,"[43.288885,5.376275]",167,Boulevard des Acacias,13008,Marseille,25/10/2024,1,50.00,89.39,87.91,84.83,12,0.53
+Toulibeo,"[48.574779,7.744704]",97,Avenue de la Gare,67000,Strasbourg,07/10/2024,1,11.00,86.83,99.98,79.83,68,0.26
+Toulibeo,"[43.255628,5.374448]",177,Rue des Erables,13008,Marseille,25/11/2024,1,11.00,95.98,86.83,115.09,35,0.88
+ChargeMap,"[48.572569,7.759381]",84,Rue des Peupliers,67000,Strasbourg,16/12/2024,1,22.00,95.50,94.97,132.90,28,0.87
+Electra,"[48.838056,2.382329]",50,Rue des Lilas,75012,Paris,17/12/2024,1,11.00,86.69,99.13,24.86,32,0.69
+Toulibeo,"[44.820226,-0.574681]",169,Avenue de la Gare,33000,Bordeaux,31/10/2024,1,3.70,91.26,85.32,210.36,53,0.59
+TotalEnergies Chargings Service,"[48.580669,7.734308]",100,Rue du Moulin,67000,Strasbourg,09/11/2024,1,7.40,95.22,95.73,132.88,4,0.87
+ChargeMap,"[48.841628,2.399945]",49,Boulevard des Acacias,75012,Paris,21/12/2024,1,75.00,85.88,97.20,212.60,47,0.24
+Electra,"[44.828608,-0.584921]",198,Rue des Erables,33000,Bordeaux,09/11/2024,1,75.00,98.02,97.32,117.94,48,0.32
+TotalEnergies Chargings Service,"[43.268626,5.390709]",12,Boulevard des Acacias,13008,Marseille,26/11/2024,1,75.00,93.33,86.86,130.20,28,0.63
+Toulibeo,"[43.59882,1.436017]",142,Avenue du Parc,31000,Toulouse,19/12/2024,1,75.00,91.18,96.93,51.89,20,0.55
+Toulibeo,"[47.23585,-1.541682]",185,Rue des Erables,44000,Nantes,10/12/2024,1,7.40,92.34,92.85,92.11,10,0.88
+Mobilite Electrique,"[45.743986,4.876921]",46,Rue de la Republique,69003,Lyon,23/12/2024,1,99.99,93.60,90.79,114.24,41,0.48
+Electra,"[48.833196,2.394549]",44,Avenue de la Gare,75012,Paris,21/10/2024,1,7.40,87.87,88.95,113.31,56,0.84
+ChargeMap,"[47.232072,-1.556292]",33,Rue des Peupliers,44000,Nantes,22/12/2024,1,75.00,89.29,89.92,197.20,58,0.77
+Toulibeo,"[48.826866,2.392157]",69,Rue des Peupliers,75012,Paris,13/12/2024,1,50.00,86.07,88.34,80.25,43,0.69
+Electra,"[45.752271,4.850896]",23,Boulevard des Acacias,69003,Lyon,31/12/2024,1,99.99,85.76,90.96,73.19,45,0.22
+TotalEnergies Chargings Service,"[48.854847,2.379451]",181,Rue des Lilas,75012,Paris,28/11/2024,1,50.00,87.64,93.40,203.45,58,0.84
+TotalEnergies Chargings Service,"[43.269251,5.378436]",128,Boulevard des Acacias,13008,Marseille,24/12/2024,1,7.40,93.64,91.74,108.93,21,0.51
+Mobilite Electrique,"[47.211845,-1.542]",116,Boulevard des Acacias,44000,Nantes,22/10/2024,1,50.00,99.01,99.97,50.69,10,0.52
+Electra,"[44.827424,-0.576638]",143,Rue des Peupliers,33000,Bordeaux,18/12/2024,1,11.00,91.49,91.53,83.47,23,0.69
+Toulibeo,"[48.847824,2.400118]",73,Boulevard des Acacias,75012,Paris,05/12/2024,1,7.40,98.70,91.28,36.79,2,0.37
+TotalEnergies Chargings Service,"[47.210157,-1.571755]",175,Boulevard des Acacias,44000,Nantes,25/12/2024,1,11.00,91.00,85.33,34.89,42,0.82
+Toulibeo,"[43.280548,5.393104]",133,Rue du Moulin,13008,Marseille,19/12/2024,1,11.00,89.69,98.02,90.58,47,0.73
+ChargeMap,"[48.853895,2.373217]",83,Boulevard des Acacias,75012,Paris,14/12/2024,1,75.00,87.53,98.82,26.01,42,0.59
+Toulibeo,"[48.598415,7.761125]",189,Boulevard des Acacias,67000,Strasbourg,02/10/2024,1,3.70,87.74,88.42,52.23,43,0.67
+ChargeMap,"[43.278899,5.370616]",198,Avenue de la Gare,13008,Marseille,02/02/2025,1,22.00,93.47,95.56,206.06,14,0.21
+TotalEnergies Chargings Service,"[43.586949,1.427489]",88,Boulevard des Acacias,31000,Toulouse,16/02/2025,1,22.00,97.70,87.26,144.96,70,0.43
+TotalEnergies Chargings Service,"[43.616891,1.457463]",98,Rue des Erables,31000,Toulouse,28/02/2025,1,7.40,87.20,91.14,104.31,13,0.86
+ChargeMap,"[43.252494,5.386679]",157,Boulevard des Acacias,13008,Marseille,05/03/2025,1,3.70,98.78,89.97,196.97,42,0.32
+TotalEnergies Chargings Service,"[45.765119,4.874941]",70,Boulevard des Acacias,69003,Lyon,02/02/2025,1,7.40,96.84,89.92,57.57,74,0.54
+ChargeMap,"[50.63657,3.040908]",184,Rue des Lilas,59000,Lille,07/03/2025,1,3.70,95.31,92.91,97.63,10,0.36
+Toulibeo,"[43.284559,5.396912]",15,Rue des Lilas,13008,Marseille,21/02/2025,1,99.99,91.52,88.49,168.38,29,0.76
+Electra,"[48.571617,7.753499]",42,Rue des Peupliers,67000,Strasbourg,23/01/2025,1,11.00,99.08,95.66,121.21,62,0.50
+Toulibeo,"[47.224877,-1.537075]",161,Rue des Lilas,44000,Nantes,02/01/2025,1,75.00,94.22,96.16,149.37,8,0.29
+ChargeMap,"[45.745448,4.847829]",71,Rue de la Republique,69003,Lyon,03/02/2025,1,99.99,88.68,96.42,135.03,57,0.52
+Toulibeo,"[43.255029,5.386481]",53,Rue des Peupliers,13008,Marseille,04/03/2025,1,99.99,97.28,91.15,159.55,53,0.77
+Toulibeo,"[45.753181,4.879787]",156,Boulevard des Acacias,69003,Lyon,19/02/2025,1,22.00,87.69,98.37,190.49,9,0.70
+TotalEnergies Chargings Service,"[48.857534,2.402711]",100,Avenue de la Gare,75012,Paris,23/01/2025,1,99.99,94.77,86.30,213.46,73,0.56
+Toulibeo,"[43.259101,5.378065]",105,Rue des Lilas,13008,Marseille,06/03/2025,1,50.00,87.25,99.30,186.81,27,0.34
+Toulibeo,"[47.238238,-1.549799]",198,Boulevard des Acacias,44000,Nantes,07/02/2025,1,3.70,90.40,95.84,214.21,45,0.74
+Electra,"[44.843163,-0.589373]",143,Rue des Erables,33000,Bordeaux,26/03/2025,1,11.00,91.18,93.74,13.37,10,0.50
+ChargeMap,"[44.840043,-0.597661]",115,Rue des Lilas,33000,Bordeaux,07/01/2025,1,11.00,85.52,87.61,198.40,36,0.70
+ChargeMap,"[43.586217,1.454271]",93,Boulevard des Acacias,31000,Toulouse,02/01/2025,1,11.00,96.22,90.88,44.04,3,0.48
+Mobilite Electrique,"[50.623796,3.062027]",71,Avenue du Parc,59000,Lille,05/03/2025,1,3.70,98.65,89.02,64.45,55,0.56
+TotalEnergies Chargings Service,"[43.254523,5.376523]",127,Rue du Moulin,13008,Marseille,04/02/2025,1,7.40,91.78,90.99,164.19,1,0.50
+Mobilite Electrique,"[45.751653,4.840437]",10,Avenue du Parc,69003,Lyon,04/01/2025,1,75.00,96.98,87.08,130.62,6,0.61
+TotalEnergies Chargings Service,"[47.207105,-1.566983]",9,Avenue de la Gare,44000,Nantes,06/02/2025,1,99.99,92.65,89.22,1.75,13,0.42
+TotalEnergies Chargings Service,"[48.590877,7.748137]",152,Rue des Erables,67000,Strasbourg,24/01/2025,1,75.00,95.24,88.13,47.60,4,0.43
+Electra,"[44.856011,-0.573769]",177,Avenue du Parc,33000,Bordeaux,19/01/2025,1,11.00,99.28,97.30,125.36,11,0.55
+Toulibeo,"[50.632294,3.053373]",122,Boulevard des Acacias,59000,Lille,08/01/2025,1,99.99,97.73,91.44,146.31,60,0.36
+ChargeMap,"[50.637298,3.073059]",152,Rue des Peupliers,59000,Lille,28/01/2025,1,22.00,98.87,99.50,166.74,35,0.81
+Toulibeo,"[48.837576,2.378582]",129,Rue des Peupliers,75012,Paris,04/02/2025,1,75.00,87.74,88.62,74.80,48,0.77
+Electra,"[43.610231,1.454991]",46,Avenue de la Gare,31000,Toulouse,26/01/2025,1,11.00,98.24,88.81,136.29,11,0.40
+Mobilite Electrique,"[44.841851,-0.565458]",41,Avenue de la Gare,33000,Bordeaux,25/02/2025,1,7.40,92.86,97.12,27.36,14,0.59
+ChargeMap,"[50.631892,3.054241]",127,Rue du Moulin,59000,Lille,06/01/2025,1,50.00,86.77,87.92,82.28,68,0.24
+TotalEnergies Chargings Service,"[50.626653,3.042117]",199,Rue des Erables,59000,Lille,19/01/2025,1,11.00,92.58,91.57,120.95,28,0.71
+Electra,"[47.222133,-1.542892]",140,Rue de la Republique,44000,Nantes,14/01/2025,1,3.70,94.71,91.34,205.34,75,0.86
+TotalEnergies Chargings Service,"[48.834874,2.406944]",140,Rue du Moulin,75012,Paris,05/02/2025,1,75.00,98.73,96.50,50.75,6,0.75
+TotalEnergies Chargings Service,"[48.588082,7.736229]",6,Avenue du Parc,67000,Strasbourg,08/03/2025,1,50.00,96.71,98.58,161.73,43,0.75
+Electra,"[43.252291,5.374596]",15,Boulevard des Acacias,13008,Marseille,25/01/2025,1,50.00,97.87,98.78,218.69,52,0.78
+Electra,"[43.593585,1.441198]",20,Avenue de la Gare,31000,Toulouse,12/02/2025,1,99.99,97.92,96.55,119.70,38,0.43
+Electra,"[44.829529,-0.587313]",22,Boulevard des Acacias,33000,Bordeaux,24/03/2025,1,7.40,91.71,98.96,5.04,3,0.45
+ChargeMap,"[48.845274,2.389144]",39,Rue des Lilas,75012,Paris,16/01/2025,1,75.00,94.65,88.01,186.88,27,0.77
+Electra,"[43.621698,1.461539]",128,Avenue de la Gare,31000,Toulouse,03/03/2025,1,99.99,89.90,87.29,69.53,15,0.24
+Electra,"[45.760477,4.854798]",84,Rue des Peupliers,69003,Lyon,26/03/2025,1,75.00,97.69,89.31,70.85,14,0.36
+TotalEnergies Chargings Service,"[45.760646,4.878587]",36,Rue des Lilas,69003,Lyon,13/01/2025,1,50.00,92.59,96.27,186.53,40,0.38
+ChargeMap,"[50.635728,3.071017]",55,Boulevard des Acacias,59000,Lille,05/02/2025,1,75.00,87.17,99.32,201.31,63,0.79
+Toulibeo,"[44.830697,-0.572503]",20,Avenue de la Gare,33000,Bordeaux,06/01/2025,1,50.00,86.37,99.83,71.37,9,0.72
+Mobilite Electrique,"[43.587721,1.431245]",149,Boulevard des Acacias,31000,Toulouse,25/03/2025,1,75.00,99.55,85.32,168.24,49,0.53
+TotalEnergies Chargings Service,"[43.608165,1.42782]",173,Rue de la Republique,31000,Toulouse,13/02/2025,1,7.40,93.59,97.97,67.12,15,0.54
+Electra,"[44.834643,-0.582372]",104,Avenue de la Gare,33000,Bordeaux,23/03/2025,1,75.00,91.35,96.19,3.57,20,0.38
+TotalEnergies Chargings Service,"[43.592526,1.458758]",15,Rue des Erables,31000,Toulouse,11/03/2025,1,11.00,86.95,95.96,65.99,32,0.28
+Mobilite Electrique,"[44.849679,-0.571596]",8,Rue des Erables,33000,Bordeaux,04/02/2025,1,11.00,92.32,93.94,70.12,61,0.89
+TotalEnergies Chargings Service,"[43.623367,1.424493]",185,Rue des Lilas,31000,Toulouse,20/01/2025,1,75.00,85.99,99.04,180.87,59,0.77
+Mobilite Electrique,"[48.848508,2.372881]",173,Rue des Peupliers,75012,Paris,05/02/2025,1,11.00,97.76,85.38,205.29,43,0.83
+Mobilite Electrique,"[48.574579,7.742499]",168,Rue de la Republique,67000,Strasbourg,15/01/2025,1,75.00,90.33,92.55,130.32,7,0.73
+TotalEnergies Chargings Service,"[48.83234,2.397087]",46,Rue des Peupliers,75012,Paris,31/03/2025,1,75.00,97.90,92.01,28.98,9,0.81
+ChargeMap,"[47.218412,-1.562492]",143,Rue des Peupliers,44000,Nantes,09/03/2025,1,22.00,94.72,86.25,178.22,10,0.89
+TotalEnergies Chargings Service,"[43.592972,1.432047]",200,Boulevard des Acacias,31000,Toulouse,13/01/2025,1,75.00,93.27,87.59,140.42,52,0.53
+Toulibeo,"[48.825416,2.406226]",58,Avenue de la Gare,75012,Paris,23/02/2025,1,50.00,92.50,86.64,131.73,53,0.22
+Toulibeo,"[45.747229,4.86101]",184,Avenue de la Gare,69003,Lyon,19/01/2025,1,7.40,86.00,89.81,95.87,30,0.75
+Mobilite Electrique,"[50.614497,3.053561]",73,Rue du Moulin,59000,Lille,10/02/2025,1,22.00,86.67,99.71,49.30,6,0.30
+TotalEnergies Chargings Service,"[44.855357,-0.597148]",66,Rue de la Republique,33000,Bordeaux,26/02/2025,1,3.70,96.28,93.21,118.59,32,0.58
+Mobilite Electrique,"[44.85132,-0.57059]",123,Rue des Lilas,33000,Bordeaux,02/02/2025,1,99.99,93.98,85.33,26.12,11,0.79
+Electra,"[50.632051,3.068581]",8,Rue des Erables,59000,Lille,23/01/2025,1,22.00,97.05,96.15,38.95,55,0.64
+ChargeMap,"[48.57173,7.726752]",160,Boulevard des Acacias,67000,Strasbourg,01/01/2025,1,99.99,96.58,98.37,2.09,30,0.65
+Mobilite Electrique,"[50.644828,3.072147]",192,Rue du Moulin,59000,Lille,15/02/2025,1,22.00,93.05,90.95,37.49,24,0.43
+ChargeMap,"[43.266072,5.394507]",60,Rue des Lilas,13008,Marseille,14/03/2025,1,75.00,92.83,85.60,128.44,61,0.80
+Electra,"[45.766274,4.853908]",30,Boulevard des Acacias,69003,Lyon,06/01/2025,1,11.00,85.74,85.87,186.77,72,0.22
+Electra,"[43.590069,1.454564]",134,Rue des Erables,31000,Toulouse,15/06/2025,1,22.00,92.24,90.79,156.84,8,0.71
+TotalEnergies Chargings Service,"[43.2668,5.406509]",15,Rue du Moulin,13008,Marseille,07/05/2025,1,7.40,92.90,87.16,81.57,34,0.67
+Electra,"[43.605233,1.454]",23,Rue des Peupliers,31000,Toulouse,25/04/2025,1,22.00,95.10,87.73,76.51,24,0.36
+ChargeMap,"[48.57489,7.758659]",70,Rue de la Republique,67000,Strasbourg,29/05/2025,1,75.00,91.89,85.15,206.92,20,0.68
+Toulibeo,"[43.270385,5.378278]",151,Rue de la Republique,13008,Marseille,24/06/2025,1,7.40,89.60,94.11,165.20,29,0.59
+TotalEnergies Chargings Service,"[47.233525,-1.536595]",189,Boulevard des Acacias,44000,Nantes,21/04/2025,1,3.70,91.49,86.83,27.05,35,0.26
+ChargeMap,"[48.599451,7.759035]",70,Rue des Erables,67000,Strasbourg,10/05/2025,1,11.00,88.94,90.40,20.02,20,0.26
+ChargeMap,"[50.62058,3.040788]",88,Avenue du Parc,59000,Lille,30/05/2025,1,75.00,98.08,86.68,139.03,5,0.52
+Toulibeo,"[47.225979,-1.564347]",192,Boulevard des Acacias,44000,Nantes,01/05/2025,1,22.00,86.59,93.02,51.20,54,0.88
+Mobilite Electrique,"[44.843493,-0.580267]",5,Avenue de la Gare,33000,Bordeaux,04/05/2025,1,22.00,87.28,91.08,43.66,67,0.76
+Toulibeo,"[48.848177,2.385409]",200,Rue des Peupliers,75012,Paris,21/05/2025,1,11.00,99.68,98.41,152.97,61,0.32
+Toulibeo,"[44.848774,-0.597899]",62,Avenue du Parc,33000,Bordeaux,22/05/2025,1,50.00,97.91,89.55,147.96,49,0.29
+TotalEnergies Chargings Service,"[48.824391,2.404893]",164,Rue des Erables,75012,Paris,10/04/2025,1,7.40,98.94,94.36,47.95,55,0.62
+TotalEnergies Chargings Service,"[43.612196,1.444714]",12,Avenue du Parc,31000,Toulouse,13/04/2025,1,3.70,92.17,95.81,178.52,45,0.61
+ChargeMap,"[48.839376,2.371316]",163,Rue de la Republique,75012,Paris,19/06/2025,1,3.70,93.70,96.36,172.57,68,0.45
+Electra,"[45.772797,4.878759]",141,Rue de la Republique,69003,Lyon,16/05/2025,1,3.70,86.99,93.52,76.33,53,0.88
+Electra,"[50.612148,3.074645]",139,Rue des Erables,59000,Lille,21/06/2025,1,75.00,95.46,99.21,41.06,72,0.29
+Electra,"[43.250564,5.402431]",174,Rue des Erables,13008,Marseille,29/06/2025,1,11.00,89.36,93.95,57.93,45,0.55
+Toulibeo,"[48.58638,7.759626]",57,Boulevard des Acacias,67000,Strasbourg,28/04/2025,1,11.00,92.41,85.90,162.67,18,0.71
+Electra,"[43.622496,1.447406]",86,Avenue du Parc,31000,Toulouse,13/05/2025,1,7.40,92.01,92.52,171.70,62,0.67
+Toulibeo,"[50.618677,3.042921]",81,Rue des Peupliers,59000,Lille,26/04/2025,1,11.00,94.98,85.84,171.90,24,0.86
+ChargeMap,"[50.620074,3.047206]",173,Boulevard des Acacias,59000,Lille,18/05/2025,1,11.00,99.50,99.41,105.99,43,0.20
+Electra,"[43.614335,1.427988]",59,Rue du Moulin,31000,Toulouse,20/04/2025,1,11.00,98.08,90.73,53.38,67,0.83
+TotalEnergies Chargings Service,"[45.747809,4.840933]",53,Rue du Moulin,69003,Lyon,25/04/2025,1,50.00,98.89,91.32,148.65,13,0.45
+TotalEnergies Chargings Service,"[43.598662,1.431614]",138,Rue des Lilas,31000,Toulouse,19/04/2025,1,3.70,87.68,90.38,217.97,40,0.59
+Electra,"[43.619494,1.433491]",127,Rue de la Republique,31000,Toulouse,17/05/2025,1,11.00,87.56,96.08,111.96,27,0.58
+ChargeMap,"[47.210038,-1.547496]",119,Rue de la Republique,44000,Nantes,11/06/2025,1,3.70,87.57,87.11,83.48,16,0.40
+Mobilite Electrique,"[50.630572,3.048369]",60,Rue des Erables,59000,Lille,14/05/2025,1,75.00,98.64,92.97,126.19,21,0.65
+ChargeMap,"[50.644686,3.040022]",89,Rue des Peupliers,59000,Lille,04/06/2025,1,7.40,92.93,97.84,178.71,34,0.73
+Toulibeo,"[50.611426,3.062577]",90,Rue des Peupliers,59000,Lille,06/05/2025,1,11.00,91.78,91.57,93.38,60,0.70
+ChargeMap,"[43.278328,5.375297]",123,Rue des Erables,13008,Marseille,22/05/2025,1,11.00,98.66,85.97,76.37,75,0.82
+Electra,"[50.616093,3.067388]",165,Avenue du Parc,59000,Lille,22/06/2025,1,3.70,91.30,91.01,191.69,35,0.39
+TotalEnergies Chargings Service,"[50.625267,3.076946]",2,Boulevard des Acacias,59000,Lille,05/05/2025,1,75.00,86.53,85.53,73.64,3,0.64
+ChargeMap,"[47.221976,-1.54379]",19,Rue de la Republique,44000,Nantes,29/04/2025,1,75.00,98.18,98.67,79.15,66,0.82
+Mobilite Electrique,"[45.742867,4.853126]",37,Rue de la Republique,69003,Lyon,07/06/2025,1,3.70,95.94,92.68,55.48,61,0.42
+Electra,"[50.647326,3.037331]",127,Avenue de la Gare,59000,Lille,16/05/2025,1,7.40,91.20,89.24,82.86,48,0.49
+ChargeMap,"[47.234242,-1.573584]",197,Rue des Peupliers,44000,Nantes,22/04/2025,1,11.00,96.37,94.26,67.23,39,0.37
+ChargeMap,"[50.614372,3.041278]",195,Rue des Erables,59000,Lille,24/04/2025,1,99.99,98.97,86.96,113.56,17,0.54
+Mobilite Electrique,"[50.633971,3.05894]",152,Boulevard des Acacias,59000,Lille,27/06/2025,1,7.40,92.06,98.39,201.73,24,0.19
+Mobilite Electrique,"[44.832681,-0.571621]",181,Avenue de la Gare,33000,Bordeaux,10/06/2025,1,99.99,99.18,95.99,157.27,24,0.86
+Electra,"[44.848478,-0.589518]",135,Rue des Lilas,33000,Bordeaux,01/04/2025,1,11.00,96.07,93.09,156.16,41,0.70
+Toulibeo,"[43.25188,5.384051]",30,Rue des Lilas,13008,Marseille,28/04/2025,1,7.40,90.10,88.97,86.02,62,0.62
+ChargeMap,"[50.628467,3.054101]",32,Rue des Erables,59000,Lille,08/05/2025,1,50.00,94.10,87.85,208.89,15,0.49
+ChargeMap,"[47.238363,-1.539571]",142,Avenue du Parc,44000,Nantes,22/05/2025,1,99.99,96.32,91.83,107.45,24,0.56
+Electra,"[43.611075,1.445509]",140,Avenue du Parc,31000,Toulouse,02/06/2025,1,75.00,94.13,93.25,59.86,48,0.36
+Toulibeo,"[48.591772,7.760618]",87,Boulevard des Acacias,67000,Strasbourg,14/05/2025,1,3.70,86.82,86.33,44.41,54,0.80
+Toulibeo,"[48.585023,7.743543]",2,Rue du Moulin,67000,Strasbourg,24/04/2025,1,7.40,92.90,90.46,194.15,38,0.58
+Toulibeo,"[45.754912,4.841149]",17,Rue des Erables,69003,Lyon,05/05/2025,1,3.70,95.88,92.78,105.44,70,0.39
+Mobilite Electrique,"[47.204717,-1.557847]",195,Rue du Moulin,44000,Nantes,18/09/2025,0,11.00,86.11,94.38,182.31,16,0.39
+Mobilite Electrique,"[50.629621,3.044879]",92,Avenue du Parc,59000,Lille,31/07/2025,0,3.70,85.94,96.39,31.99,15,0.78
+ChargeMap,"[43.599037,1.433706]",1,Rue des Peupliers,31000,Toulouse,26/08/2025,0,75.00,96.60,89.72,162.06,36,0.49
+ChargeMap,"[47.211251,-1.569023]",23,Rue des Erables,44000,Nantes,07/08/2025,0,3.70,97.41,89.78,32.27,1,0.77
+Electra,"[47.216067,-1.569534]",88,Rue du Moulin,44000,Nantes,24/08/2025,0,99.99,87.81,95.27,186.07,61,0.45
+Toulibeo,"[50.638415,3.071709]",73,Rue des Peupliers,59000,Lille,20/08/2025,0,7.40,86.25,85.05,44.27,9,0.76
+Electra,"[48.603666,7.764509]",125,Boulevard des Acacias,67000,Strasbourg,23/07/2025,0,22.00,90.11,97.61,59.32,68,0.67
+Electra,"[47.234032,-1.564645]",196,Rue des Peupliers,44000,Nantes,13/07/2025,0,99.99,86.18,98.06,152.33,9,0.74
+ChargeMap,"[48.569975,7.730109]",70,Boulevard des Acacias,67000,Strasbourg,17/08/2025,0,3.70,98.07,90.72,212.00,5,0.55
+Electra,"[47.20216,-1.541651]",168,Rue des Lilas,44000,Nantes,05/09/2025,0,3.70,98.70,97.67,100.91,70,0.19
+Toulibeo,"[43.27745,5.37565]",43,Avenue du Parc,13008,Marseille,07/07/2025,0,22.00,85.19,99.75,49.10,16,0.23
+ChargeMap,"[48.854415,2.395287]",125,Rue des Erables,75012,Paris,05/07/2025,0,3.70,87.50,96.18,180.32,39,0.89
+Electra,"[48.571342,7.742788]",75,Rue de la Republique,67000,Strasbourg,06/07/2025,0,7.40,94.17,87.08,180.20,63,0.65
+Electra,"[43.265635,5.374568]",43,Rue des Peupliers,13008,Marseille,15/09/2025,0,75.00,92.95,94.20,40.13,17,0.39
+ChargeMap,"[50.639654,3.057307]",125,Rue de la Republique,59000,Lille,08/09/2025,0,7.40,90.12,91.01,150.30,46,0.75
+Mobilite Electrique,"[47.20483,-1.551363]",91,Rue des Erables,44000,Nantes,28/08/2025,0,50.00,90.71,87.72,118.39,28,0.73
+Mobilite Electrique,"[47.204063,-1.560421]",140,Rue du Moulin,44000,Nantes,06/08/2025,0,50.00,90.74,88.16,177.18,32,0.79
+Mobilite Electrique,"[50.637351,3.076848]",199,Rue du Moulin,59000,Lille,28/09/2025,0,50.00,92.70,93.10,41.11,47,0.42
+Toulibeo,"[48.834553,2.378562]",169,Boulevard des Acacias,75012,Paris,31/07/2025,0,7.40,96.46,92.91,124.25,51,0.82
+Mobilite Electrique,"[43.261278,5.376664]",136,Rue des Peupliers,13008,Marseille,22/08/2025,0,22.00,93.70,88.13,219.21,56,0.56
+Mobilite Electrique,"[47.209623,-1.545738]",147,Avenue de la Gare,44000,Nantes,16/09/2025,0,11.00,99.59,99.61,111.25,13,0.30
+Toulibeo,"[43.258193,5.386852]",126,Rue des Lilas,13008,Marseille,19/08/2025,0,50.00,96.27,93.77,179.89,61,0.25
+TotalEnergies Chargings Service,"[50.623788,3.074317]",157,Rue de la Republique,59000,Lille,22/07/2025,0,99.99,93.52,91.25,196.56,74,0.69
+Electra,"[43.600282,1.431862]",197,Rue des Lilas,31000,Toulouse,18/08/2025,0,3.70,99.51,89.35,23.23,25,0.20
+Toulibeo,"[48.573049,7.761189]",98,Rue des Peupliers,67000,Strasbourg,19/08/2025,0,22.00,89.54,90.84,9.23,29,0.43
+Toulibeo,"[48.565954,7.76029]",21,Rue des Erables,67000,Strasbourg,27/09/2025,0,3.70,94.86,95.73,32.09,31,0.81
+ChargeMap,"[45.751434,4.843973]",37,Rue du Moulin,69003,Lyon,20/08/2025,0,99.99,87.56,92.44,135.25,50,0.29
+TotalEnergies Chargings Service,"[44.846762,-0.587228]",52,Boulevard des Acacias,33000,Bordeaux,13/07/2025,0,75.00,89.78,96.58,54.41,26,0.25
+Toulibeo,"[45.743556,4.867845]",183,Avenue de la Gare,69003,Lyon,25/08/2025,0,11.00,99.49,91.17,98.99,66,0.22
+Toulibeo,"[45.771023,4.875503]",5,Boulevard des Acacias,69003,Lyon,20/08/2025,0,22.00,98.82,91.11,181.62,25,0.48
+TotalEnergies Chargings Service,"[45.756084,4.877679]",77,Avenue du Parc,69003,Lyon,31/08/2025,0,75.00,98.25,95.61,179.81,14,0.47
+ChargeMap,"[44.850645,-0.580225]",165,Avenue du Parc,33000,Bordeaux,18/08/2025,0,7.40,87.55,87.21,46.94,19,0.67
+Electra,"[44.857186,-0.589571]",104,Rue de la Republique,33000,Bordeaux,07/07/2025,0,75.00,96.54,86.66,4.54,39,0.40
+Mobilite Electrique,"[45.768623,4.845908]",14,Rue des Lilas,69003,Lyon,15/09/2025,0,50.00,99.11,86.94,219.21,31,0.84
+TotalEnergies Chargings Service,"[45.768751,4.870373]",104,Boulevard des Acacias,69003,Lyon,13/07/2025,0,7.40,88.07,98.50,15.80,56,0.64
+TotalEnergies Chargings Service,"[43.592874,1.4358]",175,Rue des Lilas,31000,Toulouse,23/08/2025,0,11.00,91.33,92.50,178.72,63,0.84
+Electra,"[43.618271,1.431942]",12,Rue des Erables,31000,Toulouse,20/07/2025,0,22.00,88.31,97.03,177.92,25,0.23
+ChargeMap,"[43.608909,1.433242]",105,Avenue du Parc,31000,Toulouse,02/07/2025,0,3.70,92.18,99.70,66.77,66,0.28
+TotalEnergies Chargings Service,"[48.579239,7.763038]",136,Boulevard des Acacias,67000,Strasbourg,04/09/2025,0,22.00,85.80,94.31,113.08,30,0.33
+TotalEnergies Chargings Service,"[44.825885,-0.577016]",73,Rue du Moulin,33000,Bordeaux,07/07/2025,0,50.00,93.61,99.28,151.45,58,0.44
+Toulibeo,"[43.258291,5.40679]",108,Rue du Moulin,13008,Marseille,12/07/2025,0,75.00,94.07,90.38,216.98,51,0.53
+Mobilite Electrique,"[48.588859,7.754076]",170,Rue de la Republique,67000,Strasbourg,29/09/2025,0,11.00,94.50,87.57,115.41,18,0.71
+Toulibeo,"[44.834391,-0.598776]",46,Rue des Erables,33000,Bordeaux,18/09/2025,0,22.00,89.32,86.58,218.71,15,0.36
+Electra,"[44.825773,-0.572968]",184,Rue du Moulin,33000,Bordeaux,24/07/2025,0,50.00,99.12,87.13,204.36,71,0.54
+Toulibeo,"[50.627095,3.044096]",126,Rue du Moulin,59000,Lille,24/07/2025,0,75.00,89.68,96.54,21.66,29,0.55
+Toulibeo,"[48.566408,7.760316]",3,Avenue de la Gare,67000,Strasbourg,02/07/2025,0,50.00,93.85,99.45,157.21,64,0.33
+Toulibeo,"[48.845987,2.375843]",126,Avenue de la Gare,75012,Paris,08/07/2025,0,99.99,96.33,94.70,118.50,20,0.85
+Electra,"[48.846093,2.384085]",179,Rue du Moulin,75012,Paris,14/07/2025,0,50.00,86.46,88.79,8.89,7,0.68
+ChargeMap,"[43.608672,1.447164]",104,Avenue du Parc,31000,Toulouse,27/12/2025,0,99.99,99.72,94.08,133.88,33,0.85
+TotalEnergies Chargings Service,"[47.205296,-1.553153]",42,Rue des Peupliers,44000,Nantes,29/12/2025,0,3.70,93.74,99.75,169.98,39,0.60
+TotalEnergies Chargings Service,"[43.274376,5.39392]",172,Rue du Moulin,13008,Marseille,21/12/2025,0,75.00,85.41,99.31,6.54,59,0.53
+Electra,"[45.754887,4.853424]",11,Rue des Erables,69003,Lyon,22/11/2025,0,11.00,98.35,90.95,2.56,24,0.76
+Mobilite Electrique,"[48.596645,7.737647]",23,Boulevard des Acacias,67000,Strasbourg,20/11/2025,0,11.00,92.97,97.68,93.73,54,0.68
+Mobilite Electrique,"[47.205459,-1.55782]",131,Rue du Moulin,44000,Nantes,11/11/2025,0,7.40,86.19,94.34,166.05,21,0.52
+Electra,"[44.850236,-0.584719]",72,Boulevard des Acacias,33000,Bordeaux,13/12/2025,0,7.40,85.58,90.06,28.66,65,0.43
+ChargeMap,"[45.759692,4.842323]",23,Rue des Peupliers,69003,Lyon,31/10/2025,0,7.40,96.00,93.73,129.40,24,0.48
+TotalEnergies Chargings Service,"[45.772252,4.865188]",166,Avenue du Parc,69003,Lyon,22/10/2025,0,7.40,92.44,87.55,189.27,19,0.58
+Electra,"[48.858431,2.392318]",157,Rue du Moulin,75012,Paris,01/12/2025,0,99.99,88.79,88.09,53.93,42,0.40
+Electra,"[47.218856,-1.536812]",190,Rue de la Republique,44000,Nantes,24/11/2025,0,50.00,87.35,90.26,69.04,7,0.44
+Toulibeo,"[48.577155,7.729437]",156,Rue des Peupliers,67000,Strasbourg,16/12/2025,0,7.40,90.22,93.04,172.30,51,0.46
+Mobilite Electrique,"[43.273655,5.370942]",152,Avenue de la Gare,13008,Marseille,06/11/2025,0,22.00,86.18,97.09,112.87,55,0.72
+Mobilite Electrique,"[48.843105,2.376393]",97,Rue des Peupliers,75012,Paris,09/12/2025,0,75.00,85.32,88.97,151.61,63,0.83
+ChargeMap,"[44.844356,-0.597093]",162,Avenue de la Gare,33000,Bordeaux,10/11/2025,0,99.99,93.26,94.80,138.99,2,0.65
+Mobilite Electrique,"[50.623627,3.068892]",19,Rue des Peupliers,59000,Lille,24/11/2025,0,7.40,86.82,88.37,79.08,74,0.45
+ChargeMap,"[48.835953,2.370908]",118,Rue de la Republique,75012,Paris,24/10/2025,0,50.00,85.19,92.82,193.14,64,0.78
+ChargeMap,"[43.596663,1.440387]",95,Rue de la Republique,31000,Toulouse,18/12/2025,0,75.00,96.68,97.18,118.13,17,0.22
+Electra,"[45.741436,4.875587]",144,Rue des Peupliers,69003,Lyon,07/11/2025,0,11.00,92.79,98.77,187.56,4,0.29
+ChargeMap,"[48.820853,2.385472]",136,Avenue du Parc,75012,Paris,22/11/2025,0,7.40,92.51,85.10,140.90,22,0.39
+Toulibeo,"[43.60787,1.433441]",22,Boulevard des Acacias,31000,Toulouse,28/12/2025,0,75.00,96.18,98.00,25.05,61,0.64
+Toulibeo,"[45.774224,4.877875]",159,Rue du Moulin,69003,Lyon,30/11/2025,0,99.99,90.37,89.03,2.52,73,0.34
+TotalEnergies Chargings Service,"[48.839361,2.403512]",69,Rue des Peupliers,75012,Paris,07/10/2025,0,7.40,88.45,93.93,106.03,69,0.78
+TotalEnergies Chargings Service,"[47.208516,-1.566448]",188,Boulevard des Acacias,44000,Nantes,20/12/2025,0,75.00,95.51,86.40,53.61,71,0.25
+Mobilite Electrique,"[48.843924,2.377857]",90,Rue des Peupliers,75012,Paris,27/10/2025,0,75.00,96.55,86.31,28.37,1,0.44
+ChargeMap,"[48.582517,7.751321]",181,Avenue de la Gare,67000,Strasbourg,24/12/2025,0,99.99,86.18,93.63,54.88,30,0.70
+Mobilite Electrique,"[43.607019,1.440817]",193,Boulevard des Acacias,31000,Toulouse,28/12/2025,0,99.99,91.84,95.24,10.41,1,0.82
+ChargeMap,"[45.740495,4.861475]",32,Boulevard des Acacias,69003,Lyon,04/11/2025,0,75.00,89.86,85.24,132.27,11,0.28
+ChargeMap,"[50.610542,3.065279]",122,Rue de la Republique,59000,Lille,03/11/2025,0,11.00,97.02,90.46,54.68,30,0.84
+TotalEnergies Chargings Service,"[43.619193,1.454317]",47,Boulevard des Acacias,31000,Toulouse,26/11/2025,0,11.00,91.88,96.44,164.71,75,0.54
+Electra,"[48.602587,7.726169]",188,Rue des Erables,67000,Strasbourg,03/10/2025,0,50.00,99.56,85.27,12.85,54,0.52
+TotalEnergies Chargings Service,"[48.601706,7.755821]",94,Rue des Erables,67000,Strasbourg,04/10/2025,0,50.00,93.42,98.73,57.34,75,0.20
+Toulibeo,"[43.599985,1.459285]",139,Rue du Moulin,31000,Toulouse,18/11/2025,0,99.99,92.66,93.03,82.32,26,0.70
+Toulibeo,"[47.222517,-1.542902]",147,Rue du Moulin,44000,Nantes,23/12/2025,0,99.99,91.88,99.38,13.42,73,0.55
+ChargeMap,"[43.614461,1.437621]",80,Avenue du Parc,31000,Toulouse,18/10/2025,0,75.00,94.37,91.63,146.69,57,0.30
+ChargeMap,"[47.229967,-1.555429]",106,Avenue du Parc,44000,Nantes,30/12/2025,0,75.00,94.13,99.24,89.01,39,0.44
+Mobilite Electrique,"[50.628547,3.062693]",32,Rue des Erables,59000,Lille,04/11/2025,0,3.70,96.97,87.08,47.66,55,0.82
+ChargeMap,"[50.632778,3.050272]",113,Rue des Erables,59000,Lille,22/10/2025,0,11.00,98.31,91.19,183.10,66,0.85
+Electra,"[43.591982,1.425352]",79,Rue des Erables,31000,Toulouse,15/11/2025,0,3.70,96.47,89.73,99.70,65,0.70
+Electra,"[48.841577,2.395505]",89,Rue des Erables,75012,Paris,27/11/2025,0,7.40,93.90,91.34,116.33,56,0.54
+ChargeMap,"[48.568905,7.763779]",29,Avenue de la Gare,67000,Strasbourg,02/10/2025,0,75.00,92.85,96.66,176.47,7,0.25
+Electra,"[48.854137,2.399509]",151,Rue des Peupliers,75012,Paris,17/12/2025,0,22.00,99.56,96.78,89.52,57,0.82
+TotalEnergies Chargings Service,"[48.820937,2.393613]",176,Rue de la Republique,75012,Paris,10/12/2025,0,3.70,95.84,94.61,149.88,12,0.33
+Electra,"[44.833656,-0.572516]",138,Avenue de la Gare,33000,Bordeaux,13/11/2025,0,99.99,86.06,98.52,167.36,34,0.57
+Mobilite Electrique,"[44.851679,-0.562239]",163,Rue du Moulin,33000,Bordeaux,05/12/2025,0,50.00,89.02,88.35,32.54,27,0.73
+ChargeMap,"[48.564173,7.738793]",104,Rue de la Republique,67000,Strasbourg,27/12/2025,0,50.00,89.04,94.63,23.54,13,0.27
+Toulibeo,"[43.615394,1.44074]",106,Rue des Lilas,31000,Toulouse,12/12/2025,0,50.00,88.42,92.83,215.80,39,0.79
+Electra,"[50.636191,3.06886]",53,Avenue du Parc,59000,Lille,11/12/2025,0,11.00,90.09,93.70,45.92,49,0.62
+Mobilite Electrique,"[48.843836,2.378321]",123,Rue du Moulin,75012,Paris,19/10/2025,0,7.40,89.91,92.86,181.52,36,0.63
+TotalEnergies Chargings Service,"[44.83571,-0.594117]",200,Rue des Erables,33000,Bordeaux,03/11/2025,0,3.70,86.10,93.77,187.05,56,0.20
+Toulibeo,"[48.830093,2.408411]",69,Rue du Moulin,75012,Paris,18/12/2025,0,50.00,94.88,99.67,172.81,65,0.46
+ChargeMap,"[45.760768,4.846253]",9,Rue du Moulin,69003,Lyon,03/11/2025,0,50.00,88.10,88.81,30.32,49,0.44
+TotalEnergies Chargings Service,"[47.214526,-1.548559]",151,Avenue de la Gare,44000,Nantes,22/11/2025,0,22.00,90.19,88.48,128.42,14,0.33
+TotalEnergies Chargings Service,"[44.857307,-0.563104]",181,Boulevard des Acacias,33000,Bordeaux,22/10/2025,0,75.00,92.41,99.69,189.74,34,0.84
+Toulibeo,"[43.250226,5.388726]",23,Avenue de la Gare,13008,Marseille,21/11/2025,0,75.00,97.96,89.34,4.80,18,0.34
+Mobilite Electrique,"[47.221672,-1.55314]",65,Rue des Erables,44000,Nantes,30/12/2025,0,99.99,87.18,93.16,136.48,27,0.22
+TotalEnergies Chargings Service,"[43.28136,5.387022]",59,Avenue de la Gare,13008,Marseille,10/03/2026,0,7.40,97.21,86.02,212.12,24,0.60
+Toulibeo,"[43.282906,5.394773]",56,Rue du Moulin,13008,Marseille,12/01/2026,0,7.40,91.36,92.47,87.57,35,0.80
+Toulibeo,"[45.760335,4.846137]",37,Rue des Peupliers,69003,Lyon,12/01/2026,0,7.40,88.49,97.81,128.97,34,0.22
+ChargeMap,"[43.609617,1.443326]",174,Avenue du Parc,31000,Toulouse,07/01/2026,0,99.99,88.42,97.59,83.05,58,0.30
+Mobilite Electrique,"[48.825959,2.396702]",181,Rue des Erables,75012,Paris,16/03/2026,0,50.00,94.51,88.61,204.52,30,0.77
+ChargeMap,"[47.237819,-1.548176]",88,Rue des Lilas,44000,Nantes,09/03/2026,0,22.00,95.10,91.40,209.91,54,0.73
+Mobilite Electrique,"[44.834585,-0.573525]",9,Rue des Peupliers,33000,Bordeaux,18/01/2026,0,3.70,86.52,90.48,169.29,67,0.44
+Electra,"[43.276098,5.40414]",44,Rue de la Republique,13008,Marseille,21/03/2026,0,3.70,98.18,98.42,65.86,72,0.84
+Toulibeo,"[50.619927,3.076005]",61,Rue des Lilas,59000,Lille,07/03/2026,0,11.00,98.33,92.20,180.65,5,0.62
+Mobilite Electrique,"[43.268698,5.380562]",172,Rue des Peupliers,13008,Marseille,18/03/2026,0,22.00,93.91,90.80,148.56,45,0.67
+Electra,"[45.76029,4.852068]",93,Rue des Lilas,69003,Lyon,07/03/2026,0,22.00,94.95,96.65,117.92,54,0.73
+Toulibeo,"[43.256884,5.392353]",182,Rue des Lilas,13008,Marseille,12/02/2026,0,22.00,85.67,95.07,17.33,15,0.35
+Electra,"[47.237068,-1.553264]",122,Avenue du Parc,44000,Nantes,04/02/2026,0,11.00,90.41,92.65,119.20,22,0.43
+Electra,"[43.590814,1.463343]",32,Avenue de la Gare,31000,Toulouse,18/01/2026,0,7.40,94.05,95.84,24.48,13,0.52
+TotalEnergies Chargings Service,"[47.233436,-1.566079]",170,Rue des Peupliers,44000,Nantes,28/01/2026,0,3.70,93.35,89.35,2.51,59,0.38
+Electra,"[48.586969,7.752387]",6,Avenue de la Gare,67000,Strasbourg,11/03/2026,0,50.00,86.63,98.53,132.31,25,0.55
+TotalEnergies Chargings Service,"[43.620466,1.43552]",37,Rue des Lilas,31000,Toulouse,23/02/2026,0,7.40,91.88,94.36,69.72,29,0.88
+Toulibeo,"[43.608475,1.449606]",156,Rue des Peupliers,31000,Toulouse,05/03/2026,0,50.00,92.77,99.25,214.90,74,0.53
+ChargeMap,"[43.620641,1.442861]",145,Rue des Peupliers,31000,Toulouse,22/01/2026,0,75.00,96.33,96.84,128.00,61,0.55
+ChargeMap,"[43.603833,1.456988]",168,Rue des Peupliers,31000,Toulouse,31/03/2026,0,22.00,89.49,94.10,51.05,65,0.51
+Electra,"[50.630809,3.066171]",161,Rue du Moulin,59000,Lille,27/02/2026,0,7.40,89.81,94.83,128.87,11,0.43
+Toulibeo,"[50.616545,3.057174]",148,Rue des Lilas,59000,Lille,05/03/2026,0,11.00,88.05,93.57,204.16,48,0.87
+ChargeMap,"[44.828364,-0.59053]",169,Avenue du Parc,33000,Bordeaux,10/01/2026,0,3.70,96.22,85.72,181.94,72,0.87
+Toulibeo,"[48.858418,2.390889]",174,Boulevard des Acacias,75012,Paris,15/03/2026,0,7.40,90.95,97.75,121.88,50,0.49
+TotalEnergies Chargings Service,"[50.648799,3.059472]",27,Avenue du Parc,59000,Lille,31/03/2026,0,22.00,93.19,94.57,161.92,37,0.25
+ChargeMap,"[43.60157,1.435561]",69,Rue des Lilas,31000,Toulouse,10/01/2026,0,7.40,95.47,98.70,140.41,41,0.68
+Electra,"[44.837246,-0.571967]",196,Rue des Peupliers,33000,Bordeaux,28/03/2026,0,22.00,92.43,91.90,117.01,49,0.86
+Electra,"[50.646393,3.063905]",117,Rue du Moulin,59000,Lille,19/01/2026,0,99.99,97.13,91.37,66.02,22,0.68
+Toulibeo,"[50.632135,3.040528]",108,Rue des Lilas,59000,Lille,18/01/2026,0,3.70,97.82,90.40,127.19,56,0.83
+Mobilite Electrique,"[48.583539,7.734585]",45,Boulevard des Acacias,67000,Strasbourg,08/03/2026,0,75.00,86.22,90.98,204.06,2,0.35
+Electra,"[48.603387,7.747082]",27,Rue des Erables,67000,Strasbourg,25/02/2026,0,11.00,95.86,99.93,22.40,36,0.62
+Electra,"[50.648012,3.076524]",10,Rue des Peupliers,59000,Lille,21/02/2026,0,75.00,88.47,97.29,16.65,16,0.63
+Toulibeo,"[43.623092,1.463891]",196,Rue de la Republique,31000,Toulouse,12/02/2026,0,11.00,98.46,87.06,185.05,49,0.55
+Toulibeo,"[43.606473,1.459262]",197,Rue du Moulin,31000,Toulouse,06/01/2026,0,3.70,98.55,93.14,112.39,5,0.47
+ChargeMap,"[45.765647,4.869065]",94,Rue de la Republique,69003,Lyon,21/02/2026,0,50.00,95.76,91.13,11.57,10,0.59
+TotalEnergies Chargings Service,"[48.837673,2.404485]",91,Rue du Moulin,75012,Paris,01/01/2026,0,7.40,96.67,95.30,181.85,30,0.19
+Toulibeo,"[47.207276,-1.535784]",23,Avenue du Parc,44000,Nantes,25/01/2026,0,3.70,93.08,90.97,196.14,19,0.72
+TotalEnergies Chargings Service,"[45.750903,4.857866]",180,Rue du Moulin,69003,Lyon,26/02/2026,0,99.99,88.05,97.82,111.53,64,0.88
+Electra,"[48.848491,2.387459]",179,Rue des Lilas,75012,Paris,29/01/2026,0,75.00,89.65,97.63,68.71,57,0.52
+Toulibeo,"[47.229153,-1.554238]",190,Rue des Peupliers,44000,Nantes,19/03/2026,0,11.00,98.32,95.01,213.09,8,0.89
+Toulibeo,"[44.855517,-0.561347]",81,Rue des Peupliers,33000,Bordeaux,01/03/2026,0,3.70,96.91,91.67,83.59,71,0.51
+Mobilite Electrique,"[45.755088,4.875544]",25,Rue des Peupliers,69003,Lyon,29/03/2026,0,22.00,90.46,91.79,99.70,53,0.48
+ChargeMap,"[47.233179,-1.547426]",143,Rue des Peupliers,44000,Nantes,15/03/2026,0,22.00,92.74,93.75,130.65,61,0.24
+Toulibeo,"[44.819401,-0.568426]",119,Rue de la Republique,33000,Bordeaux,12/03/2026,0,7.40,94.71,89.07,113.59,25,0.32
+ChargeMap,"[48.83275,2.40636]",29,Rue des Erables,75012,Paris,19/03/2026,0,3.70,94.56,86.28,82.70,33,0.57
+Mobilite Electrique,"[45.745352,4.847805]",67,Rue du Moulin,69003,Lyon,18/03/2026,0,7.40,89.52,86.33,138.65,32,0.58
+ChargeMap,"[44.847911,-0.564088]",87,Rue des Lilas,33000,Bordeaux,06/01/2026,0,75.00,92.89,87.95,123.88,74,0.84
+TotalEnergies Chargings Service,"[47.211956,-1.570516]",147,Boulevard des Acacias,44000,Nantes,04/02/2026,0,11.00,95.58,94.40,14.15,73,0.49
+Toulibeo,"[50.611301,3.071404]",130,Boulevard des Acacias,59000,Lille,03/03/2026,0,22.00,96.95,85.32,77.63,23,0.67
+TotalEnergies Chargings Service,"[50.619228,3.074268]",191,Avenue de la Gare,59000,Lille,24/01/2026,0,75.00,85.24,90.30,200.61,50,0.39
+Mobilite Electrique,"[47.235166,-1.558856]",147,Boulevard des Acacias,44000,Nantes,11/02/2026,0,75.00,90.02,91.21,216.78,55,0.49
+Mobilite Electrique,"[45.741583,4.871548]",26,Rue des Erables,69003,Lyon,03/03/2026,0,75.00,92.99,89.01,32.49,42,0.29
+TotalEnergies Chargings Service,"[48.597236,7.750521]",107,Avenue du Parc,67000,Strasbourg,28/03/2026,0,50.00,99.98,99.52,156.03,6,0.83
+Electra,"[48.859164,2.396381]",28,Rue du Moulin,75012,Paris,22/03/2026,0,50.00,87.95,91.37,112.71,31,0.25
+Mobilite Electrique,"[45.738295,4.862504]",38,Rue de la Republique,69003,Lyon,18/03/2026,0,3.70,87.61,90.26,104.64,61,0.45
+ChargeMap,"[48.592608,7.755508]",9,Boulevard des Acacias,67000,Strasbourg,07/01/2026,0,7.40,90.63,85.14,117.99,32,0.29
+Mobilite Electrique,"[44.846442,-0.591569]",74,Avenue de la Gare,33000,Bordeaux,05/03/2026,0,3.70,88.64,98.63,97.33,71,0.71
+TotalEnergies Chargings Service,"[48.57704,7.75786]",5,Rue du Moulin,67000,Strasbourg,23/01/2026,0,7.40,92.03,89.94,105.54,53,0.32
+ChargeMap,"[48.590426,7.760758]",134,Avenue du Parc,67000,Strasbourg,25/02/2026,0,7.40,94.15,96.67,183.84,72,0.88
+TotalEnergies Chargings Service,"[45.757087,4.849808]",179,Avenue de la Gare,69003,Lyon,07/05/2026,0,22.00,91.68,86.48,51.89,39,0.22
+Electra,"[47.237288,-1.561449]",132,Rue des Peupliers,44000,Nantes,10/06/2026,0,11.00,88.49,94.66,191.99,5,0.43
+Toulibeo,"[43.255748,5.40933]",197,Rue des Lilas,13008,Marseille,11/04/2026,0,22.00,97.26,89.10,8.72,18,0.37
+Mobilite Electrique,"[50.634143,3.048033]",96,Rue des Erables,59000,Lille,01/06/2026,0,99.99,96.44,93.86,96.71,56,0.40
+Electra,"[44.840943,-0.569799]",118,Rue des Erables,33000,Bordeaux,09/04/2026,0,3.70,92.60,85.39,52.65,16,0.82
+ChargeMap,"[48.828111,2.393739]",103,Rue du Moulin,75012,Paris,09/06/2026,0,7.40,88.70,89.00,28.33,53,0.69
+Electra,"[44.830548,-0.582004]",161,Avenue du Parc,33000,Bordeaux,22/04/2026,0,50.00,92.29,95.69,119.55,3,0.37
+Mobilite Electrique,"[45.748841,4.876859]",88,Boulevard des Acacias,69003,Lyon,02/05/2026,0,22.00,86.87,90.53,145.49,8,0.81
+Electra,"[50.641508,3.071378]",25,Avenue du Parc,59000,Lille,23/06/2026,0,7.40,88.60,90.71,131.37,57,0.84
+Toulibeo,"[43.266329,5.373859]",112,Rue des Lilas,13008,Marseille,26/04/2026,0,75.00,88.85,87.56,111.32,30,0.89
+TotalEnergies Chargings Service,"[50.630842,3.041648]",107,Rue des Peupliers,59000,Lille,13/05/2026,0,7.40,95.53,88.52,66.34,2,0.40
+Mobilite Electrique,"[44.842483,-0.571527]",61,Avenue du Parc,33000,Bordeaux,26/05/2026,0,7.40,91.65,97.25,138.85,4,0.71
+ChargeMap,"[48.589098,7.730306]",31,Rue de la Republique,67000,Strasbourg,30/05/2026,0,50.00,85.96,93.19,218.30,1,0.25
+Electra,"[44.834701,-0.570159]",139,Avenue du Parc,33000,Bordeaux,01/05/2026,0,22.00,91.23,92.98,115.47,15,0.86
+TotalEnergies Chargings Service,"[44.831949,-0.586234]",188,Rue des Peupliers,33000,Bordeaux,13/06/2026,0,3.70,87.10,85.78,34.99,2,0.34
+Toulibeo,"[43.283391,5.396331]",11,Avenue de la Gare,13008,Marseille,20/04/2026,0,22.00,95.56,94.08,57.16,27,0.38
+ChargeMap,"[47.224623,-1.547408]",10,Boulevard des Acacias,44000,Nantes,25/06/2026,0,75.00,91.89,94.20,69.51,14,0.27
+TotalEnergies Chargings Service,"[43.27844,5.394652]",23,Rue du Moulin,13008,Marseille,09/05/2026,0,7.40,89.81,91.37,32.46,32,0.86
+Electra,"[50.618197,3.069701]",76,Rue des Peupliers,59000,Lille,11/05/2026,0,7.40,93.36,98.05,112.69,10,0.39
+ChargeMap,"[48.856269,2.374253]",61,Rue de la Republique,75012,Paris,11/06/2026,0,7.40,86.99,99.49,128.04,70,0.47
+Electra,"[48.598686,7.762431]",124,Boulevard des Acacias,67000,Strasbourg,09/06/2026,0,99.99,99.03,89.62,113.76,36,0.60
+ChargeMap,"[50.63824,3.047982]",89,Rue de la Republique,59000,Lille,17/04/2026,0,22.00,95.77,91.37,174.17,57,0.84
+Mobilite Electrique,"[50.624534,3.040506]",191,Rue des Erables,59000,Lille,14/06/2026,0,22.00,88.35,86.74,36.74,43,0.74
+Electra,"[45.745463,4.874882]",133,Rue des Lilas,69003,Lyon,23/06/2026,0,3.70,94.87,97.16,37.83,7,0.43
+ChargeMap,"[47.202917,-1.565991]",118,Avenue de la Gare,44000,Nantes,23/05/2026,0,50.00,95.04,86.11,200.71,12,0.49
+Electra,"[43.25118,5.387567]",43,Rue des Lilas,13008,Marseille,24/05/2026,0,99.99,91.95,92.07,136.26,34,0.80
+Toulibeo,"[50.619414,3.050918]",165,Avenue du Parc,59000,Lille,07/06/2026,0,7.40,86.32,91.74,112.08,6,0.76
+Toulibeo,"[43.257365,5.407789]",93,Avenue du Parc,13008,Marseille,14/05/2026,0,99.99,93.26,93.81,174.14,41,0.61
+Electra,"[47.209253,-1.559644]",100,Rue de la Republique,44000,Nantes,09/05/2026,0,50.00,98.14,86.53,29.36,21,0.75
+ChargeMap,"[43.253658,5.39676]",39,Rue des Lilas,13008,Marseille,23/06/2026,0,11.00,99.19,99.70,173.50,2,0.55
+Electra,"[47.22667,-1.56046]",61,Rue des Erables,44000,Nantes,06/06/2026,0,3.70,89.17,98.95,126.36,67,0.50
+Toulibeo,"[44.825442,-0.572351]",75,Avenue de la Gare,33000,Bordeaux,11/04/2026,0,11.00,85.35,98.68,88.47,63,0.54
+ChargeMap,"[43.621817,1.460019]",26,Boulevard des Acacias,31000,Toulouse,26/06/2026,0,11.00,88.83,98.50,25.63,31,0.88
+ChargeMap,"[45.744926,4.868583]",74,Rue des Erables,69003,Lyon,16/06/2026,0,50.00,91.97,87.73,11.07,72,0.89
+Mobilite Electrique,"[50.618141,3.052003]",155,Rue des Peupliers,59000,Lille,02/06/2026,0,99.99,94.99,88.35,15.61,21,0.66
+Mobilite Electrique,"[45.747372,4.870596]",170,Rue des Peupliers,69003,Lyon,19/06/2026,0,50.00,90.40,91.69,86.20,72,0.63

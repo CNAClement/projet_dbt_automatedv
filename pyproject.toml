@@ -1,0 +1,10 @@
+[project]
+name = "projet-dbt-automatedv"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "dbt>=2.0.19",
+    "duckdb==1.5.0",     #forçage de version obligatoire car le format plus récent 2.0 est incompatible avec le moteur inclu nativement dans DBT 2.0
+]

@@ -1,0 +1,23 @@
+test_dbt_innershift:
+  outputs:
+    dev:
+      type: duckdb
+      path: dev.duckdb
+      threads: 1
+
+    prod:
+      type: duckdb
+      path: prod.duckdb
+      threads: 4
+
+  target: dev
+
+dbt_automatedv:
+  outputs:
+    dev:
+      type: duckdb
+      path: data/warehouse.duckdb #calculé à partir du répertoire courant. env_var('PROJECT_DIR') si on peut valoriser env_var
+      schema: main
+      threads: 1
+
+  target: dev

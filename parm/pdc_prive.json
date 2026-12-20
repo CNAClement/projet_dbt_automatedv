@@ -1,0 +1,83 @@
+{
+  "source_directory": "donnees_input/pdc_prive",
+  "file_pattern": "<millesime>_<operateur>.csv",
+  "csv": {
+    "encoding": "UTF-8",
+    "delimiter": ",",
+    "header": true
+  },
+  "columns": [
+    {
+      "name": "NOM_PLATEFORME",
+      "duckdb_type": "VARCHAR(40)",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "Latitude et Longitude",
+      "duckdb_type": "DOUBLE[]",
+      "bigquery_type": "ARRAY<FLOAT64>",
+      "format": "JSON: [latitude, longitude]"
+    },
+    {
+      "name": "Adresse_Postale_Numero",
+      "duckdb_type": "VARCHAR(10)",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "Adresse_Postale_Rue",
+      "duckdb_type": "VARCHAR(100)",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "Adresse_Postale_Code_Postal",
+      "duckdb_type": "VARCHAR(5)",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "Adresse_Postale_Ville",
+      "duckdb_type": "VARCHAR(100)",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "DATE_DE_MISE_EN_SERVICE",
+      "duckdb_type": "DATE",
+      "bigquery_type": "DATE",
+      "format": "DD/MM/YYYY"
+    },
+    {
+      "name": "ANCIENNETE",
+      "duckdb_type": "INTEGER",
+      "bigquery_type": "INT64"
+    },
+    {
+      "name": "PUISSANCE",
+      "duckdb_type": "DECIMAL(4,2)",
+      "bigquery_type": "NUMERIC(4,2)"
+    },
+    {
+      "name": "TAUX_DE_SUCCESS_DE_CHARGE",
+      "duckdb_type": "DECIMAL(4,2)",
+      "bigquery_type": "NUMERIC(4,2)"
+    },
+    {
+      "name": "TAUX_DE_DISPONIBILITE",
+      "duckdb_type": "DECIMAL(4,2)",
+      "bigquery_type": "NUMERIC(4,2)"
+    },
+    {
+      "name": "KWH_DISTRIBUE_PAR_JOUR",
+      "duckdb_type": "DECIMAL(5,2)",
+      "bigquery_type": "NUMERIC(5,2)"
+    },
+    {
+      "name": "NBRE_DE_SESSIONS_PAR_JOUR",
+      "duckdb_type": "INTEGER",
+      "bigquery_type": "INT64"
+    },
+    {
+      "name": "PRIX_MOYEN_DE_VENTE",
+      "duckdb_type": "DECIMAL(3,2)",
+      "bigquery_type": "NUMERIC(3,2)"
+    }
+  ]
+}

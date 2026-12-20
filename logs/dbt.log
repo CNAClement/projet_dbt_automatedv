@@ -1,0 +1,36 @@
+==================== 2026-12-14T18:41:59.110201Z | 01a275dc-9128-7040-935b-99e07a969156 ====================
+18:41:59.117271 [info ]: Installing dbt project and profile setup
+18:41:59.130653 [info ]: Info Created .vscode/extensions.json with dbt extension recommendation
+18:41:59.136242 [info ]: Success Project created successfully!
+18:41:59.137133 [info ]: Info Project name: dbt_automatedv
+18:41:59.137210 [info ]: Info Project directory: dbt_automatedv
+18:42:12.784980 [info ]: Info Skipping profile setup.
+18:42:12.785198 [info ]: Validating profile inputs, adapters, and connection
+
+18:42:12.786847 [info ]: dbt 2.0.19
+18:42:12.792364 [info ]: Started loading project
+18:42:12.831507 [info ]: Loading ~/.dbt/profiles.yml
+18:42:12.851087 [info ]: Finished loading project [  0.06s]
+18:42:12.854424 [info ]: Started debugging
+18:42:12.854918 [info ]: Debugging profile: dev
+18:42:12.854990 [info ]: Debugging dbt version: 2.0.19
+18:42:12.855027 [info ]: Debugging platform: linux x86_64 (unix)
+18:42:12.856731 [info ]: Debugging adapter type: duckdb (remote)
+18:42:12.860763 [info ]: Debugging dependencies:
+  git: OK
+18:42:12.865188 [info ]: Debugging connection:
+  "path": "/data/warehouse.duckdb",
+  "schema": "main"
+18:42:12.883035 [debug]: DuckDB driver resolved: duckdb 1.5.4
+18:42:13.005390 [info ]: Debugging connection test: ERROR
+18:42:13.005648 [info ]: Finished debugging [  0.15s]
+18:42:13.005877 [error]: [AuthenticationFailed (dbt1011)]: dbt was unable to connect to the database configured for the `duckdb` adapter.
+The following error was returned:
+
+IO Error: Cannot open file "/data/warehouse.duckdb": No such file or directory
+
+Check your database credentials and try again. For more information, visit:
+https://docs.getdbt.com/docs/core/connect-data-platform/connection-profiles
+18:42:14.177795 [info ]: 
+==================== Execution Summary =====================
+Finished 'init' with 1 error for target 'dev' [15.1s]

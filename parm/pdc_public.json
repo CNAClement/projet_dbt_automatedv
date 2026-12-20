@@ -1,0 +1,31 @@
+{
+  "source_directory": "donnees_input/pdc_public",
+  "file_pattern": "<millesime>_<operateur>.csv",
+  "csv": {
+    "encoding": "UTF-8",
+    "delimiter": ",",
+    "header": true
+  },
+  "columns": [
+    {
+      "name": "ID_PDC",
+      "duckdb_type": "VARCHAR(40)",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "TAUX_DE_SUCCES_DE_CHARGE",
+      "duckdb_type": "DECIMAL(4,2)",
+      "bigquery_type": "NUMERIC(4,2)"
+    },
+    {
+      "name": "KWH_DISTRIBUE_PAR_JOUR",
+      "duckdb_type": "DECIMAL(5,2)",
+      "bigquery_type": "NUMERIC(5,2)"
+    },
+    {
+      "name": "PRIX_MOYEN_DE_VENTE",
+      "duckdb_type": "DECIMAL(3,2)",
+      "bigquery_type": "NUMERIC(3,2)"
+    }
+  ]
+}
