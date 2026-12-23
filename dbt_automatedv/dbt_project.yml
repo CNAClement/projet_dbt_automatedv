@@ -19,6 +19,21 @@ dispatch:
     search_order: [dbt_automatedv, automate_dv]
 
 vars:
+  inclure_ecube: true
+  satellites_irve:
+    pdc_1: [nom_operateur, latitude_pdc, longitude_pdc, date_ouverture_pdc,
+            moyen_de_paiement_pdc, puissance_max_pdc, segment_puissance_pdc]
+    pdc_2: [prix_moyen_pdc, taux_de_succes_de_charge_pdc,
+            energie_moyenne_delivree_par_jour_pdc, taux_de_dispo_moyen_pdc,
+            taux_dutilisation_moyen_pdc, duree_moyenne_pdc_en_min, nb_total_de_sessions_pdc,
+            nb_de_jours_avec_donnees_valides_pdc, nombre_de_sessions_pdc_par_jour_moyen,
+            energie_delivree_totale_pdc]
+    station_1: [date_mise_en_service_sta, adresse_numero, adresse_rue, adresse_code_postal,
+                adresse_ville, latitude_sta, longitude_sta, puissance_moyenne_sta,
+                segment_puissance_sta, nom_region, nom_departement]
+    station_2: [anciennete_sta, taux_de_succes_de_charge_sta,
+                energie_moyenne_distribuees_par_jour_sta, taux_de_dispo_moyen_sta,
+                nombre_de_sessions_sta_par_jour_moyen, prix_moyen_sta, nb_de_jours_avec_donnees_valides_sta]
   hashed_staging:
     hstg_pdc_public:
       source_model: {raw: raw_pdc_public}
@@ -58,7 +73,8 @@ vars:
                     nom_departement, code_commune, nom_commune, latitude_pdc, longitude_pdc,
                     type_de_site, sous_type_de_site, part_ve, parc_bdt, taux_de_dispo_moyen_pdc,
                     taux_dutilisation_moyen_pdc, duree_moyenne_pdc_en_min, nombre_total_de_sessions_pdc,
-                    nombre_de_sessions_pdc_par_jour_moyenne, energie_delivree_totale_pdc]
+                    nb_de_jours_avec_donnees_valides_pdc, nombre_de_sessions_pdc_par_jour_moyenne,
+                    energie_delivree_totale_pdc]
     hstg_retour_ecube_prive_enrichi:
       source_model: retour_ecube_prive_enrichi
       derived_columns:
@@ -73,7 +89,9 @@ vars:
           columns: [id_station, operateur, nom_plateforme, adresse_postale_numero, adresse_postale_rue,
                     adresse_postale_code_postal, adresse_postale_ville, date_de_mise_en_service,
                     anciennete, taux_de_disponibilite, nbre_de_sessions_par_jour, latitude, longitude,
-                    nom_region, nom_departement, part_ve, parc_bdt, segment_puissance_sta, puissance_moyenne_sta]
+                    nom_region, nom_departement, part_ve, parc_bdt, segment_puissance_sta, puissance_moyenne_sta,
+                    prix_moyen_sta, taux_de_dispo_moyen_sta, nb_de_jours_avec_donnees_valides_sta,
+                    nombre_de_sessions_sta_par_jour_moyen]
     hstg_tb_banatic_commune:
       source_model: {raw: raw_tb_banatic_commune}
       hashed_columns:
@@ -141,5 +159,14 @@ models:
       +materialized: view
     hashed_staging_layer:
       +materialized: view
+    raw_vault:
+      +materialized: incremental
+      +incremental_strategy: append
+      +static_analysis: baseline
+      preparation:
+        +materialized: view
+      satellites:
+        +meta:
+          apply_source_filter: true
     marts:
       +materialized: table

@@ -122,8 +122,14 @@ par nom suffit aux huit villes privées du POC, pas aux homonymes nationaux.
 | `puissance_moyenne_sta` | `PUISSANCE` renommée, en kW, `DECIMAL(8,2)`. Aucune moyenne supplémentaire. |
 | `segment_puissance_sta` | `lent` sous 50 kW, `Rapide` de 50 à moins de 150 kW, `Ultra_Rapide` dès 150 kW. |
 
-Le staging contient 19 colonnes. Le retour en contient 24 : cinq ajouts
+Le staging contient 19 colonnes. Le retour en contient 28 : neuf ajouts
 et un renommage. `anciennete` reste en années dans le privé, pas en mois.
+Quatre indicateurs sont exposés pour le mapping : `prix_moyen_sta` reprend
+le prix corrigé (sans ajouter de précision réelle), `taux_de_dispo_moyen_sta`
+convertit le taux initial en fraction, `nombre_de_sessions_sta_par_jour_moyen`
+reprend la moyenne journalière, et `nb_de_jours_avec_donnees_valides_sta`
+compte les jours actifs du trimestre, supposés valides faute de données
+journalières.
 
 **Pourquoi changer les CSV ?** `DECIMAL(4,2)` ne pouvait dépasser 99,99.
 Élargir le [paramétrage](../../../../parm/pdc_prive.json) ne change pas les

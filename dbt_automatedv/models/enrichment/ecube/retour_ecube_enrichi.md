@@ -419,7 +419,9 @@ travail (`profil`, `tirage`, `correction`, etc.). Il n'y a pas de colonne
   est de 0,2 point par trimestre depuis le T1 2024.
 - Disponibilité simulée : `0,95 + (9749 % 500) / 10000 = 0,9749`, soit **97,49 %**.
 - Utilisation : `99 × 135 / (91 × 1440) ≈ 0,1020`, soit **10,20 %** du temps
-  actif. La disponibilité n'est pas le dénominateur.
+  actif. La disponibilité n'est pas le dénominateur. Le compteur est exposé
+  dans `nb_de_jours_avec_donnees_valides_pdc` : dans la simulation, tout jour
+  actif est supposé valide, faute de données journalières.
 - Sessions par jour : `99 / 91 ≈ 1,09`.
 
 ## Rejouer l'exemple sans modifier les tables

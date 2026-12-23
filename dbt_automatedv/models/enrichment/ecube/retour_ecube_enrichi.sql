@@ -55,6 +55,7 @@ select
     (nombre_total_de_sessions_pdc * duree_moyenne_pdc_en_min / (jours * 1440.0))::decimal(6,4)
         as taux_dutilisation_moyen_pdc,
     duree_moyenne_pdc_en_min, nombre_total_de_sessions_pdc,
+    jours::integer as nb_de_jours_avec_donnees_valides_pdc,
     (nombre_total_de_sessions_pdc / jours)::decimal(5,2) as nombre_de_sessions_pdc_par_jour_moyenne,
     energie_delivree_totale_pdc
 from durees

@@ -88,3 +88,10 @@ Finished 'system' with 1 error [8.8s]
 00:21:41.203217 [info ]: 
 ==================== Execution Summary =====================
 Finished 'docs' successfully [50m 44s]
+==================== 2026-12-23T13:55:59.622544Z | 01a2a32f-f802-7753-9692-1d2a8843d62a ====================
+13:55:59.707034 [debug]: DuckDB driver resolved: duckdb_extended 0.21.0.dev+dbt0.0.32
+13:56:01.614507 [info ]: started
+14:59:39.742801 [info ]: shutdown signal received; draining in-flight requests
+14:59:39.871347 [info ]: 
+==================== Execution Summary =====================
+Finished 'docs' successfully [1h 3m 40s]

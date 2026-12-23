@@ -1,0 +1,66 @@
+version: 2
+
+groups:
+  - name: poc_irve
+    owner:
+      name: POC IRVE
+
+models:
+  - name: fct_recharge_station_trimestre
+    config:
+      group: poc_irve
+    description: >
+      Une ligne par station associée à des PDC publics et trimestre observé.
+      Le rattachement public-privé est factice. Mesures trimestrielles dans leur
+      dernière version, descriptifs actuels et réseaux connus sur tout l'historique.
+      Les communes absentes des référentiels territoriaux gardent leur code INSEE.
+    semantic_model:
+      enabled: true
+    agg_time_dimension: debut_trimestre
+    columns:
+      - name: id_station_trimestre
+        entity: {type: primary, name: station_trimestre}
+        data_tests: [unique, not_null]
+      - name: debut_trimestre
+        granularity: quarter
+        dimension: {type: time}
+      - name: region
+        dimension: {type: categorical}
+      - name: code_insee_de_la_commune
+        dimension: {type: categorical}
+      - name: segment_puissance_sta
+        dimension: {type: categorical}
+      - name: parc_bdt_sta
+        dimension: {type: categorical}
+      - name: energie_kwh
+        description: Somme des énergies trimestrielles des PDC publics, sans ajouter les données privées.
+      - name: recettes_estimees_eur
+        description: Somme des kWh de chaque PDC multipliés par son prix moyen en euros par kWh.
+      - name: kwh_par_session
+        description: Ratio par station et trimestre. Pour plusieurs lignes, diviser les totaux, sans moyenner les ratios.
+    metrics:
+      - name: energie_recharge_kwh
+        label: Énergie délivrée (kWh)
+        type: simple
+        agg: sum
+        expr: energie_kwh
+      - name: sessions_recharge
+        label: Sessions de recharge
+        type: simple
+        agg: sum
+        expr: nb_sessions
+      - name: energie_par_session
+        label: Énergie moyenne par session (kWh)
+        description: Rapport des totaux, pondéré par le nombre de sessions.
+        type: ratio
+        numerator: energie_recharge_kwh
+        denominator: sessions_recharge
+
+exposures:
+  - name: bilan_trimestriel_irve
+    type: analysis
+    description: Analyse SQL locale des volumes de recharge et des kWh par session par trimestre.
+    depends_on:
+      - ref('fct_recharge_station_trimestre')
+    owner:
+      name: POC IRVE

@@ -1,0 +1,6 @@
+{
+  "dbt.environmentVariables": {
+    "DBT_PROFILES_DIR": ".",
+    "DBT_DUCKDB_PATH": "../data/warehouse.duckdb"
+  }
+}

@@ -31,6 +31,14 @@ models:
         description: Puissance moyenne de station en kW, renommée sans agrégation depuis PUISSANCE.
       - name: anciennete
         description: Ancienneté initiale en années révolues, contrairement au flux public en mois.
+      - name: prix_moyen_sta
+        description: Prix moyen de recharge en euros TTC par kWh (convention POC), repris après correction Ecube, en DECIMAL(6,4).
+      - name: taux_de_dispo_moyen_sta
+        description: Disponibilité brute divisée par 100, en DECIMAL(6,4) entre 0 et 1.
+      - name: nb_de_jours_avec_donnees_valides_sta
+        description: Nombre entier de jours actifs dans le trimestre, bornes incluses, supposés valides faute de données journalières.
+      - name: nombre_de_sessions_sta_par_jour_moyen
+        description: Moyenne journalière reprise du flux initial ou simulée pour les stations ajoutées, en DECIMAL(5,2).
 
   - name: int_ecube_inventaire
     description: Points bruts et ajouts simulés, avant calcul des mesures manquantes.
@@ -99,6 +107,8 @@ models:
         description: Durée moyenne de charge en minutes par session.
       - name: nombre_total_de_sessions_pdc
         description: Nombre estimé de sessions pendant le trimestre actif.
+      - name: nb_de_jours_avec_donnees_valides_pdc
+        description: Nombre entier de jours actifs dans le trimestre, bornes incluses, supposés valides faute de données journalières.
       - name: nombre_de_sessions_pdc_par_jour_moyenne
         description: Sessions du trimestre divisées par le nombre de jours actifs.
       - name: energie_delivree_totale_pdc

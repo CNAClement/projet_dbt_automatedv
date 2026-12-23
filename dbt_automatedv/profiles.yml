@@ -16,7 +16,7 @@ dbt_automatedv:
   outputs:
     dev:
       type: duckdb
-      path: data/warehouse.duckdb #calculé à partir du répertoire courant. env_var('PROJECT_DIR') si on peut valoriser env_var
+      path: "{{ env_var('DBT_DUCKDB_PATH', 'data/warehouse.duckdb') }}"
       schema: main
       threads: 1
 

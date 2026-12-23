@@ -1,5 +1,18 @@
-Lancer commande DBt avec : 
-/projet_dbt_automatedv$ uv run dbt run --project-dir dbt_automatedv/ --profiles-dir dbt_automatedv/
+## Connexion DuckDB en ligne de commande et dans VS Code
+
+Depuis la racine du dépôt, utiliser le profil du projet plutôt que le profil
+utilisateur éventuel :
+
+```sh
+uv run dbt run --project-dir dbt_automatedv --profiles-dir dbt_automatedv
+```
+
+DuckDB résout le chemin depuis le répertoire de travail. Le [profil](profiles.yml)
+utilise donc `data/warehouse.duckdb` par défaut. Ouvrir la **racine du dépôt**
+dans VS Code : les [paramètres de l'extension dbt](../.vscode/settings.json)
+sélectionnent le profil local et passent `DBT_DUCKDB_PATH=../data/warehouse.duckdb`
+depuis le sous-dossier dbt. Ces paramètres ne modifient pas le terminal.
+Après modification, recharger la fenêtre VS Code (`Developer: Reload Window`).
 
 ## Organisation des données
 
@@ -18,6 +31,82 @@ Les répertoires dbt séparent les responsabilités, sans changer les schémas D
 - [enrichment/ecube](models/enrichment/ecube/) : simulation des corrections et
   ajouts du partenaire. Les intermédiaires sont éphémères et les deux retours
   sont reconstruits en tables. Ce n'est pas une zone de conservation du brut.
+
+## Raw Vault
+
+Depuis la racine, après ingestion des dix flux, pour observer les deux étapes :
+
+```sh
+uv run dbt build --project-dir dbt_automatedv --profiles-dir dbt_automatedv -s +raw_vault --vars '{inclure_ecube: false}'
+uv run dbt build --project-dir dbt_automatedv --profiles-dir dbt_automatedv -s stg_lots_raw_vault+
+```
+
+La première commande construit aussi les simulations amont mais ne journalise
+que la collecte. La seconde inclut les retours dans les mêmes tables. Pour les
+exécutions ordinaires, une seule commande reprend les dépendances et les deux
+étapes dans l'ordre :
+
+```sh
+uv run dbt build --project-dir dbt_automatedv --profiles-dir dbt_automatedv -s +raw_vault
+```
+
+- Le [journal incrémental](models/staging/stg_lots_raw_vault.sql) date en UTC
+  la première observation dbt du lot (flux, millésime si disponible, source).
+  Ce n'est pas l'heure historique de réception du CSV. Les lots découverts
+  ensemble sont espacés d'une microseconde, collecte avant Ecube. Les CSV
+  archivés sont supposés immuables. Pour chaque retour Ecube, une empreinte
+  du trimestre détecte une nouvelle livraison de contenu différent.
+- Les [vues de préparation](models/raw_vault/preparation/) alignent les douze
+  vues hachées sur le [mapping](../docs/mapping_datavault_unifie.csv).
+  Les [hubs](models/raw_vault/hubs/), [liens](models/raw_vault/links/) et
+  [satellites](models/raw_vault/satellites/) utilisent respectivement `hub`,
+  `link` et `sat` d'AutomateDV. Les noms physiques sont en minuscules, sans
+  suffixe de date. Les satellites LD6 reprennent les colonnes métier après
+  normalisation ; les `mrv_` utilisent le satellite classique car les jeux
+  actuels ne comportent qu'une ligne par clé et par lot.
+- Les hashdiffs des satellites portent sur leur propre contenu. Les satellites
+  descriptifs IRVE ignorent les changements de fichier et de millésime seuls.
+  Pour les mesures, AutomateDV compare les versions **par clé et millésime**.
+  Un attribut renseigné pour la première fois est une modification, même si le
+  prix n'a pas changé. La première livraison Ecube enrichit donc toutes les
+  observations du POC. Le filtre incrémental ignore les lots déjà passés.
+- Le [référentiel factice](models/raw_vault/referentiels/ref_simule_factice_stations.sql)
+  apparie par rang chaque nouveau groupe public à une station privée libre et
+  conserve cette affectation. Tous les PDC d'un groupe partagent la même station.
+  Le chargement échoue si le stock de stations est insuffisant. Le journal et
+  ce référentiel sont protégés de `--full-refresh`. Un rafraîchissement complet
+  des satellites ne peut pas reconstituer des versions Ecube remplacées en amont.
+
+## Bilan métier de recharge
+
+[La table métier](models/business_view/fct_recharge_station_trimestre.sql)
+réunit les 28 tables cibles du Raw Vault. Elle couvre les stations rattachées
+à des PDC publics par le référentiel factice, pas les stations privées isolées.
+Les mesures sont celles de la dernière version par entité et trimestre. Les
+descriptifs sont les derniers connus et les réseaux regroupent tous les liens
+observés. Les références territoriales incomplètes restent nulles. La
+géographie du rattachement simulé ne décrit pas l'adresse réelle d'une station.
+
+Après le chargement Ecube, depuis la racine :
+
+```sh
+uv run dbt build --project-dir dbt_automatedv --profiles-dir dbt_automatedv -s business_view
+uv run dbt docs generate --project-dir dbt_automatedv --profiles-dir dbt_automatedv
+uv run dbt docs serve --project-dir dbt_automatedv --profiles-dir dbt_automatedv
+```
+
+Le [modèle sémantique et ses métriques](models/business_view/recharge.yml)
+définissent l'énergie, les sessions et leur ratio. L'exposition correspond
+au [bilan trimestriel SQL](analyses/bilan_trimestriel_irve.sql). Pour obtenir
+le même indicateur directement dans DuckDB sans service sémantique :
+
+```sql
+select debut_trimestre,
+       round(sum(energie_kwh) / nullif(sum(nb_sessions), 0), 2) as kwh_par_session
+from main.fct_recharge_station_trimestre
+group by debut_trimestre
+order by debut_trimestre;
+```
 
 ## Hashed staging : une macro et un paramétrage YAML
 
@@ -42,7 +131,7 @@ leurs dépendances** (`+`) :
 uv run dbt build --project-dir dbt_automatedv --profiles-dir dbt_automatedv -s +hashed_staging_layer
 ```
 
-### Hypothèses métier à valider avant le Raw Vault
+### Hypothèses métier du hashed staging
 
 Les clés identifient des entités, pas nécessairement des lignes uniques. Les
 millésimes successifs restent dans les vues sans entrer dans les clés ni dans
@@ -68,8 +157,8 @@ Vérifier les formats des codes entre sources, notamment les zéros initiaux,
 avant de rapprocher les clés. Par défaut, `RECORD_SOURCE` reprend `FICHIER_SOURCE`.
 Pour les retours, il vaut `ECUBE_PUBLIC` ou `ECUBE_PRIVE`, y compris pour les
 ajouts sans CSV d'origine. `FICHIER_SOURCE` reste inchangé.
-On ne fabrique pas de `LOAD_DATETIME` à partir de l'heure de lecture d'une vue :
-un horodatage d'ingestion persistant reste à prévoir pour le Raw Vault.
+Le [journal des lots](models/staging/stg_lots_raw_vault.sql) persiste les
+horodatages du Raw Vault sans modifier les fichiers sources ni l'ingestion Python.
 
 ### Ajouter une source
 

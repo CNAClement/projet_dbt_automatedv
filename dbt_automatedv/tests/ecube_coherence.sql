@@ -12,6 +12,7 @@ select id_pdc, millesime
 from activite
 where (
     jours > 0 and anciennete between 0 and 999
+    and nb_de_jours_avec_donnees_valides_pdc = jours
     and left(id_station, 6) = left(id_pdc, 5) || 'P'
     and segment_puissance_pdc = case when puissance_max_pdc < 50 then 'lent'
         when puissance_max_pdc < 150 then 'Rapide' else 'Ultra_Rapide' end
