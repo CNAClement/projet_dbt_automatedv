@@ -1,5 +1,8 @@
 packages:
+- package: Datavault-UK/automate_dv
+  name: automate_dv
+  version: 0.12.0
 - package: dbt-labs/dbt_utils
   name: dbt_utils
   version: 1.4.2
-sha1_hash: 324340f91fa6209d83effd377f2cbe828d3bd667
+sha1_hash: d52d8e359ca9ba8daf18f32d026e56c07b0fbd9a

@@ -34,3 +34,57 @@ https://docs.getdbt.com/docs/core/connect-data-platform/connection-profiles
 18:42:14.177795 [info ]: 
 ==================== Execution Summary =====================
 Finished 'init' with 1 error for target 'dev' [15.1s]
+==================== 2026-12-22T23:21:54.946617Z | 01a2a00f-b9e8-70b0-8a21-41fe19acbfab ====================
+23:21:54.948601 [error]: [Generic (dbt1000)]: dbt docs serve: no data to serve
+
+Information schema not found: ./target/info_schema/v1
+Run `dbt build` or `dbt docs generate` to write it,
+or pass `--target-path <DIR>` pointing at a directory that contains it.
+23:21:55.454751 [info ]: 
+==================== Execution Summary =====================
+Finished 'docs' with 1 error [508ms]
+==================== 2026-12-22T23:25:57.101499Z | 01a2a013-6be9-7bf2-991a-5abe21e0eeec ====================
+23:25:57.176549 [debug]: DuckDB driver resolved: duckdb_extended 0.21.0.dev+dbt0.0.32
+23:26:00.376872 [info ]: started
+23:26:01.850833 [info ]: shutdown signal received; draining in-flight requests
+23:26:01.902183 [info ]: 
+==================== Execution Summary =====================
+Finished 'docs' successfully [4.8s]
+==================== 2026-12-22T23:26:13.700365Z | 01a2a013-aca6-7ca2-8086-f26619d4bb47 ====================
+23:26:13.995449 [debug]: DuckDB driver resolved: duckdb_extended 0.21.0.dev+dbt0.0.32
+23:26:14.895417 [info ]: started
+23:26:18.970168 [info ]: shutdown signal received; draining in-flight requests
+23:26:19.031954 [info ]: 
+==================== Execution Summary =====================
+Finished 'docs' successfully [5.3s]
+==================== 2026-12-22T23:28:06.641558Z | 01a2a015-65ec-7f92-99af-36759a2410d5 ====================
+23:28:06.759225 [debug]: DuckDB driver resolved: duckdb_extended 0.21.0.dev+dbt0.0.32
+23:28:07.788815 [info ]: started
+23:30:47.781290 [info ]: shutdown signal received; draining in-flight requests
+23:30:47.856281 [info ]: 
+==================== Execution Summary =====================
+Finished 'docs' successfully [2m 41s]
+==================== 2026-12-22T23:30:56.929791Z | 01a2a017-ff1e-7f11-92a4-a89a29353a88 ====================
+23:30:57.027898 [debug]: DuckDB driver resolved: duckdb_extended 0.21.0.dev+dbt0.0.32
+23:30:57.949705 [info ]: started
+==================== 2026-12-22T23:45:47.493622Z | 01a2a025-95df-7c40-b768-bcf93079b236 ====================
+23:45:56.268280 [error]: [IoError (dbt1001)]: install: Permission denied
+Failed to update dbt: install.sh: jq not found, installing automatically...
+install.sh: Downloading jq from: https://github.com/jqlang/jq/releases/download/jq-1.8.1/jq-linux-amd64
+install.sh: Successfully installed jq to /home/cnaar/.local/bin/jq
+install.sh: Fetching versions from: https://public.cdn.getdbt.com/fs/versions.json
+install.sh: Checking for stable version
+install.sh: Stable available version: 2.0.20
+install.sh: WARNING: --to is deprecated and does not install dbt's drivers. Use --prefix PREFIX instead: dbt goes in PREFIX/bin and its drivers in PREFIX/lib/dbt.
+install.sh: Target: x86_64-unknown-linux-gnu
+install.sh: Checking if version 2.0.20 exists on CDN: https://public.cdn.getdbt.com/fs/cli/fs-v2.0.20-x86_64-unknown-linux-gnu.tar.gz
+install.sh: Installing dbt to: /usr/bin
+install.sh: Downloading: https://public.cdn.getdbt.com/fs/cli/fs-v2.0.20-x86_64-unknown-linux-gnu.tar.gz
+ERROR: Failed to stage dbt 
+23:45:56.336280 [info ]: 
+==================== Execution Summary =====================
+Finished 'system' with 1 error [8.8s]
+00:21:41.055113 [info ]: shutdown signal received; draining in-flight requests
+00:21:41.203217 [info ]: 
+==================== Execution Summary =====================
+Finished 'docs' successfully [50m 44s]

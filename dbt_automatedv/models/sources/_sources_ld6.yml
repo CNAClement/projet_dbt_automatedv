@@ -1,0 +1,14 @@
+version: 2
+
+sources:
+  - name: raw
+    schema: main
+    tables:
+      - name: raw_tb_banatic_commune
+      - name: raw_tb_banatic_departement
+      - name: raw_tb_banatic_region
+      - name: raw_intercommunalites
+      - name: raw_metadonnees_commune
+      - name: raw_metadonnees_departements
+      - name: raw_metadonnees_intercommunalite
+      - name: raw_metadonnees_region

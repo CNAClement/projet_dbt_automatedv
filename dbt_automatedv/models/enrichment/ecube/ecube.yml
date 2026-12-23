@@ -1,0 +1,105 @@
+version: 2
+
+models:
+  - name: int_ecube_communes
+    description: Référentiel partagé des communes et de leur part de VE au T1 2024.
+
+  - name: int_ecube_prive_inventaire
+    description: Stations privées préparées et stations voisines ajoutées par Ecube.
+
+  - name: int_ecube_prive_mesures
+    description: Corrections de prix, de succès et de consommation par station et trimestre.
+
+  - name: retour_ecube_prive_enrichi
+    description: Retour Ecube privé, une ligne par station et par millésime.
+    columns:
+      - name: id_station
+        description: Clé géographique issue de la latitude et de la longitude de la station privée.
+      - name: millesime
+        description: Trimestre au format AAAATn.
+      - name: nom_region
+        description: Région de la ville indiquée dans le flux privé.
+      - name: nom_departement
+        description: Département de la ville indiquée dans le flux privé.
+      - name: part_ve
+        description: Fraction simulée de véhicules électriques dans la commune ce trimestre.
+      - name: parc_bdt
+        description: Appartenance simulée au parc BDT, stable pour une station.
+      - name: segment_puissance_sta
+        description: lent sous 50 kW, Rapide de 50 à moins de 150 kW, Ultra_Rapide dès 150 kW.
+      - name: puissance_moyenne_sta
+        description: Puissance moyenne de station en kW, renommée sans agrégation depuis PUISSANCE.
+      - name: anciennete
+        description: Ancienneté initiale en années révolues, contrairement au flux public en mois.
+
+  - name: int_ecube_inventaire
+    description: Points bruts et ajouts simulés, avant calcul des mesures manquantes.
+
+  - name: int_ecube_mesures
+    description: Mesures complétées ou corrigées, profil de station et période du point.
+
+  - name: retour_ecube_enrichi
+    description: Retour Ecube simulé, une ligne par point de charge et par trimestre.
+    columns:
+      - name: id_pdc
+        description: Identifiant du point, stable entre trimestres.
+      - name: taux_de_succes_de_charge
+        description: Succès des charges en pourcentage (95 signifie 95 %).
+      - name: kwh_distribue_par_jour
+        description: Énergie moyenne en kWh par jour actif.
+      - name: prix_moyen_de_vente
+        description: Prix moyen en euros par kWh.
+      - name: millesime
+        description: Période du fichier, par exemple 2024T2.
+      - name: operateur
+        description: Opérateur fourni par le nom du fichier brut.
+      - name: fichier_source
+        description: Nom du CSV brut, nul pour les ajouts simulés.
+      - name: trimestre
+        description: Libellé du millésime, par exemple 2024-T2.
+      - name: id_station
+        description: Identifiant simulé de la station regroupant les points.
+      - name: nom_station
+        description: Nom composé de l’opérateur, du sous-type de site, de la commune et du numéro.
+      - name: date_ouverture_pdc
+        description: Date simulée de mise en service du point.
+      - name: anciennete
+        description: Nombre de mois révolus entre l’ouverture et la fin du trimestre.
+      - name: moyen_de_paiement_pdc
+        description: Moyen de paiement simulé selon le profil de station.
+      - name: segment_puissance_pdc
+        description: Lent sous 50 kW, rapide de 50 à moins de 150 kW, ultra-rapide au-delà.
+      - name: puissance_max_pdc
+        description: Puissance maximale du point en kW, distincte de la puissance effective.
+      - name: nom_region
+        description: Région de la commune attribuée à la station.
+      - name: nom_departement
+        description: Département de la commune attribuée à la station.
+      - name: code_commune
+        description: Code INSEE de la commune, conservé en texte.
+      - name: nom_commune
+        description: Commune simulée de la station.
+      - name: latitude_pdc
+        description: Latitude fictive de la station en degrés décimaux.
+      - name: longitude_pdc
+        description: Longitude fictive de la station en degrés décimaux.
+      - name: type_de_site
+        description: Catégorie du lieu de recharge.
+      - name: sous_type_de_site
+        description: Nature précise du lieu de recharge.
+      - name: part_ve
+        description: Fraction simulée de véhicules électriques dans la commune ce trimestre.
+      - name: parc_bdt
+        description: Appartenance simulée de la station au parc BDT.
+      - name: taux_de_dispo_moyen_pdc
+        description: Fraction du temps actif pendant laquelle le point est disponible.
+      - name: taux_dutilisation_moyen_pdc
+        description: Minutes de charge divisées par les minutes de la période active.
+      - name: duree_moyenne_pdc_en_min
+        description: Durée moyenne de charge en minutes par session.
+      - name: nombre_total_de_sessions_pdc
+        description: Nombre estimé de sessions pendant le trimestre actif.
+      - name: nombre_de_sessions_pdc_par_jour_moyenne
+        description: Sessions du trimestre divisées par le nombre de jours actifs.
+      - name: energie_delivree_totale_pdc
+        description: Énergie en kWh depuis le début du trimestre ou l’ouverture si elle est postérieure.

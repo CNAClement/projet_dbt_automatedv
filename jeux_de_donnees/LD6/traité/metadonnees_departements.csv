@@ -1,0 +1,7 @@
+code,uri,type,dateCreation,intitule,intituleSansArticle,chefLieu,typeArticle,millesime
+01,https://example.org/departement/01,departement,2010-01-01,Ain,Ain,01053,0,2026
+59,https://example.org/departement/59,departement,2010-01-01,Nord,Nord,59350,0,2026
+35,https://example.org/departement/35,departement,2010-01-01,Ille-et-Vilaine,Ille-et-Vilaine,35238,0,2026
+31,https://example.org/departement/31,departement,2010-01-01,Haute-Garonne,Haute-Garonne,31555,0,2026
+13,https://example.org/departement/13,departement,2010-01-01,Bouches-du-Rhône,Bouches-du-Rhône,13055,0,2026
+67,https://example.org/departement/67,departement,2010-01-01,Bas-Rhin,Bas-Rhin,67482,0,2026

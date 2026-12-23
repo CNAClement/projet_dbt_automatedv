@@ -1,0 +1,74 @@
+{
+  "source_directory": "jeux_de_donnees/LD6/input",
+  "file_patterns": [
+    "metadonnees_commune.csv",
+    "metadonnees_commune_AAAA.csv"
+  ],
+  "csv": {
+    "encoding": "UTF-8",
+    "delimiter": ",",
+    "header": true
+  },
+  "columns": [
+    {
+      "name": "code",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "uri",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "type",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "dateCreation",
+      "duckdb_type": "DATE",
+      "bigquery_type": "DATE"
+    },
+    {
+      "name": "dateSuppression",
+      "duckdb_type": "DATE",
+      "bigquery_type": "DATE"
+    },
+    {
+      "name": "intituleSansArticle",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "chefLieu",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "categorieJuridique",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "intitule",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "intituleComplet",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "intituleEntierintituleSansArticle",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "millesime",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+version: 2
+
+models:
+  - name: stg_pdc_prive
+    description: Préparation de la clé station avant transmission du flux privé à Ecube.
+    columns:
+      - name: id_station
+        description: Latitude et longitude décimales séparées par un tiret, sans zéros décimaux finaux.
+      - name: latitude
+        description: Première coordonnée du tableau brut, en degrés décimaux.
+      - name: longitude
+        description: Seconde coordonnée du tableau brut, en degrés décimaux signés.

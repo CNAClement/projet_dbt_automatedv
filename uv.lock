@@ -4,12 +4,12 @@ requires-python = ">=3.14"
 
 [[package]]
 name = "dbt"
-version = "2.0.19"
+version = "2.0.20"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "mashumaro", extra = ["msgpack"] },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/0e/33/36c23608700ab7f2daf6955a8c754313181f381288bbe11d9c5a683801e0/dbt-2.0.19.tar.gz", hash = "sha256:8429e2479a9b8e5ad0d4914e07337d516d1f7811cfd85b1b18f09e390623a212", size = 3330, upload-time = "2026-12-10T19:22:08.764Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/69/d2/bab77a03410ac5d42a6d119a3ca5c2e84fa7363620c84c87e0daa842c841/dbt-2.0.20.tar.gz", hash = "sha256:ed03b317835f0ea1cecaa2d48f9d8c911affe4d6e5ae24d3041a3a267bac0442", size = 3332, upload-time = "2026-12-15T00:16:12.273Z" }
 
 [[package]]
 name = "duckdb"

@@ -1,0 +1,233 @@
+{
+  "source_directory": "jeux_de_donnees/LD6/input",
+  "file_patterns": [
+    "tb_banatic_commune_AAAAMMJJ.csv"
+  ],
+  "csv": {
+    "encoding": "UTF-8",
+    "delimiter": ",",
+    "header": true
+  },
+  "columns": [
+    {
+      "name": "code_insee_de_la_commune",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "siren",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "nom_de_la_commune",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "n__du_departement",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "n__de_l_arrondissement",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "nom_de_l_arrondissement",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "nom_du_canton",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "chef_lieu",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "zone_de_montagne",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "commune_touristique",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "france_ruralites_revitalisation",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "quartier_prioritaire",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "unite_urbaine",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "bassin_de_vie",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "aire_d_attraction",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "civilite_du_maire",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "nom_du_maire",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "prenom_du_maire",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "adresse",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "complement_d_adresse",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "code_postal",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "ville",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "telephone_de_la_mairie",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "adresse_electronique_de_la_mairie",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "population_totale",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "population_municipale",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "densite_demographique_hab_km2",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "variation_annuelle_moyenne_de_la_population",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "taux_d_activite_des_15_a_64_ans",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "taux_de_chomage_des_15_a_64_ans",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "revenu_fiscal_median_des_menages_par_unite_de_consommation",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "dotation_globale_de_fonctionnement_totale_dgf",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "dotation_forfaitaire",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "dotation_de_solidarite_rurale_dsr",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "dotation_de_solidarite_urbaine_dsu",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "dotation_nationale_de_perequation_totale_dnp",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "dotation_d_amenagement_des_communes_d_outre_mer_dacom",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "dgf_par_habitant",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "population_dgf",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "dotation_elu_local",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "solde_net_fsrif",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "fsrif_par_habitant",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "millesime",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "date_parution",
+      "duckdb_type": "DATE",
+      "bigquery_type": "DATE"
+    }
+  ]
+}

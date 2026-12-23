@@ -1,0 +1,273 @@
+{
+  "source_directory": "jeux_de_donnees/LD6/input",
+  "file_patterns": [
+    "tb_banatic_region_AAAAMMJJ.csv"
+  ],
+  "csv": {
+    "encoding": "UTF-8",
+    "delimiter": ",",
+    "header": true
+  },
+  "columns": [
+    {
+      "name": "code",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "Siren",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "Nom de la Région",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "Nom du chef-lieu",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "Nombre de départements",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "Nombre d'arrondissements",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "Nombre de communes",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "Nombre de cantons",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "Civilité du président du conseil régional",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "Nom du président du conseil régional",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "Prénom du président du conseil régional",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "Adresse",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "Complément d'adresse",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "Code postal",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "Ville",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "Téléphone de la région",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "Adresse électronique de la région",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "Population totale",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "Population municipale",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "Densité démographique (hab/km²)",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "Part de la population (en %) vivant sur le territoire d'une unité urbaine",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "Part de la population (en %) vivant sur le territoire d'une aire d'attraction",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "Taux d'activité des 15 à 64 ans",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "Taux de chômage des 15 à 64 ans",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "Revenu fiscal médian des ménages par unité de consommation",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "Fraction de TVA (M€)",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "TICPE",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "Dépenses de fonctionnement (M€)",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "Dépenses de fonctionnement par habitant (€/hab)",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "Dépenses d'investissement (M€)",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "Dépenses d'investissement par habitant (€/hab)",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "Recettes de fonctionnement (M€)",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "Recettes de fonctionnement par habitant (€/hab)",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "Recettes d'investissement (M€)",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "Recettes d'investissement par habitant (€/hab)",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "Epargne brute (M€)",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "Epargne brute par habitant (€/hab)",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "Epargne nette (M€)",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "Epargne nette par habitant (€/hab)",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "Nombre total de groupements",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "Nombre de CC",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "Nombre de CA",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "Nombre de CU",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "Nombre de Métropoles",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "Nombre de SIVU",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "Nombre de SIVOM",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "Nombre de SMF",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "Nombre de SMO",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "Nombre de POLEM",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "Nombre de PETR",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "Nombre d'EPT",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "date_parution",
+      "duckdb_type": "DATE",
+      "bigquery_type": "DATE"
+    }
+  ]
+}

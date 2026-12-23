@@ -1,0 +1,253 @@
+{
+  "source_directory": "jeux_de_donnees/LD6/input",
+  "file_patterns": [
+    "tb_banatic_departement_AAAAMMJJ.csv"
+  ],
+  "csv": {
+    "encoding": "UTF-8",
+    "delimiter": ",",
+    "header": true
+  },
+  "columns": [
+    {
+      "name": "code_du_departement",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "code_de_la_region",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "nom_de_la_region",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "siren",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "nom_du_departement",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "nom_du_chef_lieu",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "departement_urbain",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "nombre_d_arrondissements",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "nombre_de_communes",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "nombre_de_cantons",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "civilite_du_president_du_conseil_departemental",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "nom_du_president_du_conseil_departemental",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "prenom_du_president_du_conseil_departemental",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "population_totale",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "population_municipale",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "densite_demographique_hab_km2",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "variation_annuelle_moyenne_de_la_population_pct",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "part_de_la_population_en_vivant_sur_le_territoire_d_une_unite_urbaine",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "part_de_la_population_en_vivant_sur_le_territoire_d_une_aire_d_attraction",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "taux_d_activite_des_15_a_64_ans",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "taux_de_chômage_des_15_a_64_ans",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "revenu_fiscal_median_des_menages_par_unite_de_consommation",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "part_des_beneficiaire_de_l_aah_pct",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "part_des_beneficiaire_du_pch_pct",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "part_des_beneficiaire_de_l_apa_pct",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "part_des_beneficiaire_du_rsa_pct",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "dotation_globale_de_fonctionnement_totale_dgf",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "dotation_forfaitaire",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "dotation_de_compensation",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "dotation_de_fonctionnement_minimal",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "dotation_de_perequation_urbaine",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "dgf_par_habitant",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "population_dgf",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "fonds_national_de_perequation_droits_de_mutation_a_titre_onereux_dmto",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "nombre_total_de_groupements",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "nombre_de_cc",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "nombre_de_ca",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "nombre_de_cu",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "nombre_de_metropoles",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "nombre_de_sivu",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "nombre_de_sivom",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "nombre_de_syndicats_mixtes_fermes",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "nombre_de_syndicats_mixtes_ouverts",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "nombre_de_pôles_metropolitains",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "nombre_de_petr",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "nombre_d_ept",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "millesime",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "date_parution",
+      "duckdb_type": "DATE",
+      "bigquery_type": "DATE"
+    }
+  ]
+}

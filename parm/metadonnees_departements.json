@@ -1,0 +1,58 @@
+{
+  "source_directory": "jeux_de_donnees/LD6/input",
+  "file_patterns": [
+    "metadonnees_departements.csv"
+  ],
+  "csv": {
+    "encoding": "UTF-8",
+    "delimiter": ",",
+    "header": true
+  },
+  "columns": [
+    {
+      "name": "code",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "uri",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "type",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "dateCreation",
+      "duckdb_type": "DATE",
+      "bigquery_type": "DATE"
+    },
+    {
+      "name": "intitule",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "intituleSansArticle",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "chefLieu",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "typeArticle",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "millesime",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    }
+  ]
+}

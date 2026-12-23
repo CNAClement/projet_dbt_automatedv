@@ -1,0 +1,7 @@
+code,uri,type,datecreation,intitule,intituleSansArticle,chefLieu,typearticle
+84,https://example.org/region/84,region,2010-01-01,Auvergne-Rhône-Alpes,Auvergne-Rhône-Alpes,01053,0
+32,https://example.org/region/32,region,2010-01-01,Hauts-de-France,Hauts-de-France,59350,0
+53,https://example.org/region/53,region,2010-01-01,Bretagne,Bretagne,35238,0
+76,https://example.org/region/76,region,2010-01-01,Occitanie,Occitanie,31555,0
+93,https://example.org/region/93,region,2010-01-01,Provence-Alpes-Côte d'Azur,Provence-Alpes-Côte d'Azur,13055,0
+44,https://example.org/region/44,region,2010-01-01,Grand Est,Grand Est,67482,0

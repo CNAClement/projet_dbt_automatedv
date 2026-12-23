@@ -14,11 +14,132 @@ seeds:
   dbt_automatedv:
     +schema: raw
 
+dispatch:
+  - macro_namespace: automate_dv
+    search_order: [dbt_automatedv, automate_dv]
+
+vars:
+  hashed_staging:
+    hstg_pdc_public:
+      source_model: {raw: raw_pdc_public}
+      hashed_columns:
+        PDC_HK: ID_PDC
+        MESURES_HASHDIFF:
+          is_hashdiff: true
+          columns: [TAUX_DE_SUCCES_DE_CHARGE, KWH_DISTRIBUE_PAR_JOUR, PRIX_MOYEN_DE_VENTE]
+        PDC_HASHDIFF:
+          is_hashdiff: true
+          columns: [ID_PDC, OPERATEUR, TAUX_DE_SUCCES_DE_CHARGE, KWH_DISTRIBUE_PAR_JOUR, PRIX_MOYEN_DE_VENTE]
+    hstg_pdc_prive:
+      source_model: stg_pdc_prive
+      hashed_columns:
+        STATION_HK: id_station
+        MESURES_HASHDIFF:
+          is_hashdiff: true
+          columns: [TAUX_DE_SUCCESS_DE_CHARGE, KWH_DISTRIBUE_PAR_JOUR, PRIX_MOYEN_DE_VENTE]
+        STATION_HASHDIFF:
+          is_hashdiff: true
+          columns: [id_station, OPERATEUR, PUISSANCE, TAUX_DE_SUCCESS_DE_CHARGE, TAUX_DE_DISPONIBILITE,
+                    KWH_DISTRIBUE_PAR_JOUR, NBRE_DE_SESSIONS_PAR_JOUR, PRIX_MOYEN_DE_VENTE]
+    hstg_retour_ecube_enrichi:
+      source_model: retour_ecube_enrichi
+      derived_columns:
+        RECORD_SOURCE: "!ECUBE_PUBLIC"
+      hashed_columns:
+        PDC_HK: ID_PDC
+        STATION_HK: id_station
+        MESURES_HASHDIFF:
+          is_hashdiff: true
+          columns: [TAUX_DE_SUCCES_DE_CHARGE, KWH_DISTRIBUE_PAR_JOUR, PRIX_MOYEN_DE_VENTE]
+        ECUBE_HASHDIFF:
+          is_hashdiff: true
+          columns: [ID_PDC, operateur, id_station, nom_station, date_ouverture_pdc, anciennete,
+                    moyen_de_paiement_pdc, segment_puissance_pdc, puissance_max_pdc, nom_region,
+                    nom_departement, code_commune, nom_commune, latitude_pdc, longitude_pdc,
+                    type_de_site, sous_type_de_site, part_ve, parc_bdt, taux_de_dispo_moyen_pdc,
+                    taux_dutilisation_moyen_pdc, duree_moyenne_pdc_en_min, nombre_total_de_sessions_pdc,
+                    nombre_de_sessions_pdc_par_jour_moyenne, energie_delivree_totale_pdc]
+    hstg_retour_ecube_prive_enrichi:
+      source_model: retour_ecube_prive_enrichi
+      derived_columns:
+        RECORD_SOURCE: "!ECUBE_PRIVE"
+      hashed_columns:
+        STATION_HK: id_station
+        MESURES_HASHDIFF:
+          is_hashdiff: true
+          columns: [TAUX_DE_SUCCESS_DE_CHARGE, KWH_DISTRIBUE_PAR_JOUR, PRIX_MOYEN_DE_VENTE]
+        ECUBE_HASHDIFF:
+          is_hashdiff: true
+          columns: [id_station, operateur, nom_plateforme, adresse_postale_numero, adresse_postale_rue,
+                    adresse_postale_code_postal, adresse_postale_ville, date_de_mise_en_service,
+                    anciennete, taux_de_disponibilite, nbre_de_sessions_par_jour, latitude, longitude,
+                    nom_region, nom_departement, part_ve, parc_bdt, segment_puissance_sta, puissance_moyenne_sta]
+    hstg_tb_banatic_commune:
+      source_model: {raw: raw_tb_banatic_commune}
+      hashed_columns:
+        COMMUNE_HK: code_insee_de_la_commune
+        COMMUNE_HASHDIFF:
+          is_hashdiff: true
+          columns: [code_insee_de_la_commune, nom_de_la_commune, siren, n__du_departement]
+    hstg_tb_banatic_departement:
+      source_model: stg_tb_banatic_departement
+      hashed_columns:
+        DEPARTEMENT_HK: code_du_departement
+        DEPARTEMENT_HASHDIFF:
+          is_hashdiff: true
+          columns: [code_du_departement, nom_du_departement, siren, code_de_la_region]
+    hstg_tb_banatic_region:
+      source_model: stg_tb_banatic_region
+      hashed_columns:
+        REGION_HK: code
+        REGION_HASHDIFF:
+          is_hashdiff: true
+          columns: [code, Siren, nom_de_la_region]
+    hstg_intercommunalites:
+      source_model: {raw: raw_intercommunalites}
+      hashed_columns:
+        INTERCOMMUNALITE_HK: n__siren
+        MEMBRE_HK: siren_membre
+        INTERCOMMUNALITE_MEMBRE_HK: [n__siren, siren_membre]
+        INTERCOMMUNALITE_HASHDIFF:
+          is_hashdiff: true
+          columns: [n__siren, nom_du_groupement, nature_juridique, commune_siege]
+    hstg_metadonnees_commune:
+      source_model: {raw: raw_metadonnees_commune}
+      hashed_columns:
+        COMMUNE_HK: code
+        COMMUNE_HASHDIFF:
+          is_hashdiff: true
+          columns: [code, intitule, type, dateCreation, dateSuppression, chefLieu, categorieJuridique]
+    hstg_metadonnees_departements:
+      source_model: {raw: raw_metadonnees_departements}
+      hashed_columns:
+        DEPARTEMENT_HK: code
+        DEPARTEMENT_HASHDIFF:
+          is_hashdiff: true
+          columns: [code, intitule, type, dateCreation, chefLieu]
+    hstg_metadonnees_region:
+      source_model: {raw: raw_metadonnees_region}
+      hashed_columns:
+        REGION_HK: code
+        REGION_HASHDIFF:
+          is_hashdiff: true
+          columns: [code, intitule, type, datecreation, chefLieu]
+    hstg_metadonnees_intercommunalite:
+      source_model: {raw: raw_metadonnees_intercommunalite}
+      hashed_columns:
+        INTERCOMMUNALITE_HK: code
+        INTERCOMMUNALITE_HASHDIFF:
+          is_hashdiff: true
+          columns: [code, intitule, type, datecreation, dateSuppression, chefLieu, categorieJuridique]
+
 models:
   dbt_automatedv:
     +static_analysis: strict
     # Materialize staging models as views, and marts as tables
     staging:
+      +materialized: view
+    hashed_staging_layer:
       +materialized: view
     marts:
       +materialized: table

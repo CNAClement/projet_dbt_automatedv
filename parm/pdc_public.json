@@ -1,5 +1,5 @@
 {
-  "source_directory": "donnees_input/pdc_public",
+  "source_directory": "jeux_de_donnees/IRVE/input/pdc_public",
   "file_pattern": "<millesime>_<operateur>.csv",
   "csv": {
     "encoding": "UTF-8",

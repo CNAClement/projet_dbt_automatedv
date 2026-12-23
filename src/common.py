@@ -1,179 +1,67 @@
+import csv
 from pathlib import Path
-import json
+
 import duckdb
-import re
-import shutil
-
-# Résolution des chemins
-project_dir = Path(__file__).resolve().parent.parent
-#__file__ = fichier Python courant , .parent remonte d'un niveau (src)
 
 
-parm_dir = project_dir / "parm" 
+def schema_csv(fichier: Path, config: dict, millesime: str | None) -> tuple[dict[str, str], list[str]]:
+    options = config["csv"]
+    with fichier.open(encoding=options["encoding"], newline="") as flux:
+        entete = next(csv.reader(flux, delimiter=options["delimiter"]), [])
+    if entete:
+        entete[0] = entete[0].removeprefix("\ufeff")
 
-def lecture_fichier_config(fichier_config):
-    with fichier_config.open("r", encoding="utf-8") as f:
-        config = json.load(f)
-    return config
-
-def recuperer_parametres(config, nom_dir_traite, nom_dir_ko):
-    dossier_input = project_dir / config["source_directory"]
-
-    dossier_traite = dossier_input.parent / nom_dir_traite
-    dossier_ko = dossier_input.parent / nom_dir_ko
-    return dossier_input, dossier_traite, dossier_ko
-
-dossier_db = project_dir / "data"
-dossier_db.mkdir(parents=True, exist_ok=True)
-fichier_db = dossier_db / "warehouse.duckdb"
-
-
-def lister_fichiers(dossier_input: Path) -> list[Path]:
-    """Retourne la liste triée des fichiers CSV à traiter."""
-    return sorted(dossier_input.glob("*.csv"))
-
-
-def extraire_metadonnees(fichier: Path) -> tuple[str, str] | None:
-    """Extrait le millésime et l'opérateur depuis le nom du fichier."""
-
-    pattern = r"(?P<millesime>\d{4}T[1-4])_(?P<operateur>.+)\.csv"
-
-    match = re.fullmatch(pattern, fichier.name)
-
-    if match is None:
-        return None
-
-    return match.group("millesime"), match.group("operateur")
-
-
-def table_existe(con: duckdb.DuckDBPyConnection , table_name: str) -> bool:
-    """Vérifie si la table RAW existe dans le schéma main."""
-
-    resultat = con.execute(
-        """
-        SELECT EXISTS (
-            SELECT 1
-            FROM information_schema.tables
-            WHERE table_schema = 'main'
-              AND table_name = ?
+    colonnes = {col["name"]: col for col in config["columns"]}
+    if millesime is not None and "millesime" not in entete:
+        colonnes.pop("millesime", None)
+    alias = {col["alias"]: col["name"] for col in colonnes.values() if "alias" in col}
+    noms = [alias.get(nom, nom) for nom in entete]
+    manquantes = [nom for nom in colonnes if nom not in noms]
+    inconnues = set(noms) - colonnes.keys()
+    doublons = len(noms) - len(set(noms))
+    if inconnues or doublons or any(not colonnes[nom].get("optional") for nom in manquantes):
+        raise ValueError(
+            f"En-tête invalide : absentes={manquantes}, inconnues={inconnues}, doublons={doublons}"
         )
-        """,
-        [table_name]
-    ).fetchone()
 
-    return resultat[0]
+    types = {nom: colonnes[nom]["duckdb_type"] for nom in noms}
+    complements = [f'NULL::{colonnes[nom]["duckdb_type"]} AS "{nom}"' for nom in manquantes]
+    return types, complements
 
 
 def ingerer_fichier(
     con: duckdb.DuckDBPyConnection,
     fichier: Path,
-    millesime: str,
-    operateur: str,
+    source: str,
     config: dict,
-    table_name: str,
-    requete_ctas: str,
-    requete_insert: str
+    millesime: str | None,
+    operateur: str | None,
 ) -> None:
-    """Ingère un fichier CSV dans la table RAW, dans une transaction individuelle."""
+    types, complements = schema_csv(fichier, config, millesime)
+    options = config["csv"]
+    projection = "*"
+    params = []
+    if millesime is not None:
+        if "millesime" in types:
+            projection += " EXCLUDE (millesime)"
+        complements.append("? AS MILLESIME")
+        params.append(millesime)
+    if operateur is not None:
+        complements.append("? AS OPERATEUR")
+        params.append(operateur)
+    complements.append("? AS FICHIER_SOURCE")
+    params.extend([fichier.name, str(fichier), options["header"], options["delimiter"],
+                   options["encoding"], options.get("dateformat", "%Y-%m-%d"), types])
 
-    colonnes = {
-        col["name"]: col["duckdb_type"]
-        for col in config["columns"]
-    }
-
-    parametres = [
-        millesime,
-        operateur,
-        fichier.name,
-        str(fichier),
-        config["csv"]["header"],
-        config["csv"]["delimiter"],
-        config["csv"]["encoding"],
-        colonnes
-    ]
-
-    con.execute("BEGIN TRANSACTION")
-
-    try:
-        if table_existe(con, table_name):
-            con.execute(requete_insert, parametres)
-        else:
-            con.execute(requete_ctas, parametres)
-
-        con.execute("COMMIT")
-
-    except Exception:
-        con.execute("ROLLBACK")
-        raise
-
-
-def deplacer_fichier(fichier: Path, dossier_destination: Path) -> None:
-    """Déplace un fichier vers son répertoire de destination."""
-
-    dossier_destination.mkdir(parents=True, exist_ok=True)
-
-    destination = dossier_destination / fichier.name
-
-    if destination.exists():
-        raise FileExistsError(
-            f"Le fichier existe déjà dans le répertoire de destination : {destination}"
-        )
-
-    shutil.move(str(fichier), str(destination))
-
-
-def traiter_fichier(
-    con: duckdb.DuckDBPyConnection,
-    fichier: Path,
-    config: dict,
-    dossier_traite: Path,
-    dossier_ko: Path,
-    table_name: str,
-    requete_ctas: str,
-    requete_insert: str
-) -> None:
-    """Traite un fichier et le déplace selon le résultat de l'ingestion."""
-
-    metadonnees = extraire_metadonnees(fichier)
-
-    if metadonnees is None:
-        print(f"[KO] Nom de fichier invalide : {fichier.name}")
-        deplacer_fichier(fichier, dossier_ko)
-        return
-
-    millesime, operateur = metadonnees
-
-    try:
-        ingerer_fichier(
-            con,
-            fichier,
-            millesime,
-            operateur,
-            config,
-            table_name,
-            requete_ctas,
-            requete_insert
-        )
-
-    except Exception as erreur:
-        print(f"[KO] Erreur d'ingestion : {fichier.name} - {erreur}")
-        deplacer_fichier(fichier, dossier_ko)
-        return
-
-    try:
-        deplacer_fichier(fichier, dossier_traite)
-        print(f"[OK] {fichier.name}")
-
-    except Exception as erreur:
-        print(
-            f"[ATTENTION] {fichier.name} a été ingéré, "
-            f"mais son déplacement a échoué : {erreur}"
-        )
-
-
-
-
-# Connexion DuckDB
-con = duckdb.connect(str(fichier_db)
-#,config={"storage_compatibility_version": "v1.5.0"} #forçage de version obligatoire car le format plus récent 2.0 est incompatible avec le moteur inclu nativement dans DBT 2.0
-)
+    table = f"raw_{source}"
+    existe = con.execute(
+        "SELECT 1 FROM information_schema.tables WHERE table_schema='main' AND table_name=?",
+        [table],
+    ).fetchone()
+    action = f'INSERT INTO "{table}" BY NAME' if existe else f'CREATE TABLE "{table}" AS'
+    con.execute(f"""
+        {action}
+        SELECT {projection}, {", ".join(complements)}
+        FROM read_csv(?, header = ?, delim = ?, encoding = ?, dateformat = ?, columns = ?,
+                      auto_detect = false)
+    """, params)

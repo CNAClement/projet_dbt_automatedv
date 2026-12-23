@@ -1,0 +1,7 @@
+code,code_appel,uri,type,datecreation,dateSuppression,intituleSansArticle,chefLieu,categorieJuridique,intitule,intituleComplet,intituleEntierintituleSansArticle
+200000001,200000001,https://example.org/intercommunalite/200000001,intercommunalite,2010-01-01,,Communauté de Bourg-en-Bresse,01053,EPCI,Communauté de Bourg-en-Bresse,Communauté de Bourg-en-Bresse,Communauté de Bourg-en-Bresse
+200000002,200000002,https://example.org/intercommunalite/200000002,intercommunalite,2010-01-01,,Communauté de Lille,59350,EPCI,Communauté de Lille,Communauté de Lille,Communauté de Lille
+200000003,200000003,https://example.org/intercommunalite/200000003,intercommunalite,2010-01-01,,Communauté de Rennes,35238,EPCI,Communauté de Rennes,Communauté de Rennes,Communauté de Rennes
+200000004,200000004,https://example.org/intercommunalite/200000004,intercommunalite,2010-01-01,,Communauté de Toulouse,31555,EPCI,Communauté de Toulouse,Communauté de Toulouse,Communauté de Toulouse
+200000005,200000005,https://example.org/intercommunalite/200000005,intercommunalite,2010-01-01,,Communauté de Marseille,13055,EPCI,Communauté de Marseille,Communauté de Marseille,Communauté de Marseille
+200000006,200000006,https://example.org/intercommunalite/200000006,intercommunalite,2010-01-01,,Communauté de Strasbourg,67482,EPCI,Communauté de Strasbourg,Communauté de Strasbourg,Communauté de Strasbourg

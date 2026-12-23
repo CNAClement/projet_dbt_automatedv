@@ -1,25 +1,29 @@
 {
-  "source_directory": "donnees_input/pdc_prive",
+  "source_directory": "jeux_de_donnees/IRVE/input/pdc_prive",
   "file_pattern": "<millesime>_<operateur>.csv",
   "csv": {
     "encoding": "UTF-8",
     "delimiter": ",",
-    "header": true
+    "header": true,
+    "dateformat": "%d/%m/%Y"
   },
   "columns": [
     {
       "name": "NOM_PLATEFORME",
+      "optional": true,
       "duckdb_type": "VARCHAR(40)",
       "bigquery_type": "STRING"
     },
     {
       "name": "Latitude et Longitude",
+      "alias": "CoordonneesXY",
       "duckdb_type": "DOUBLE[]",
       "bigquery_type": "ARRAY<FLOAT64>",
       "format": "JSON: [latitude, longitude]"
     },
     {
       "name": "Adresse_Postale_Numero",
+      "alias": "Adresse_Postale_Numéro",
       "duckdb_type": "VARCHAR(10)",
       "bigquery_type": "STRING"
     },
@@ -46,16 +50,18 @@
     },
     {
       "name": "ANCIENNETE",
+      "alias": "ANCIENNETÉ",
       "duckdb_type": "INTEGER",
       "bigquery_type": "INT64"
     },
     {
       "name": "PUISSANCE",
-      "duckdb_type": "DECIMAL(4,2)",
-      "bigquery_type": "NUMERIC(4,2)"
+      "duckdb_type": "DECIMAL(8,2)",
+      "bigquery_type": "NUMERIC(8,2)"
     },
     {
       "name": "TAUX_DE_SUCCESS_DE_CHARGE",
+      "alias": "TAUX_DE_SUCCES_DE_CHARGE",
       "duckdb_type": "DECIMAL(4,2)",
       "bigquery_type": "NUMERIC(4,2)"
     },

@@ -1,0 +1,948 @@
+{
+  "source_directory": "jeux_de_donnees/LD6/input",
+  "file_patterns": [
+    "intercommunalites_AAAAMMJJ.csv"
+  ],
+  "csv": {
+    "encoding": "UTF-8",
+    "delimiter": ",",
+    "header": true
+  },
+  "columns": [
+    {
+      "name": "n__siren",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "millesime",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "departement",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "arrondissement_siege",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "commune_siege",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "nom_du_groupement",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "nature_juridique",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "mode_de_financement",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "mode_de_repartition_des_sieges",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "autre_mode_de_repartition_des_sieges",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "date_de_creation",
+      "duckdb_type": "DATE",
+      "bigquery_type": "DATE"
+    },
+    {
+      "name": "date_d_effet",
+      "duckdb_type": "DATE",
+      "bigquery_type": "DATE"
+    },
+    {
+      "name": "syndicat_a_la_carte",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "groupement_interdepartemental",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "zone_de_montagne",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "epage",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "eptb",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "numero_et_libelle_de_la_voie_du_siege",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "complement_d_adresse_du_siege",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "distribution_speciale_du_siege",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "code_postal_du_siege",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "ville_du_siege",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "telephone_du_siege",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "courriel_du_siege",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "site_internet_du_siege",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "numero_et_libelle_de_la_voie_administrative",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "complement_d_adresse_administrative",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "distribution_speciale_administrative",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "code_postal_administrative",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "ville_administrative",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "telephone_administrative",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "teom",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "reom",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "dotation_globale",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "dotation_de_compensation",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "dotation_d_intercommunalite",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "dotation_des_groupements_touristiques",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "population_dgf",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "dgf_par_habitant",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "potentiel_fiscal",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "population_totale",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "densite_demographique_hab_km2",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "civilite_president",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "nom_president",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "prenom_president",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "nombre_de_membres",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "nombre_total_des_delegues",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "siren_membre",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "nom_membre",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "categorie_des_membres_du_groupement",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "population_totale_du_membre_du_groupement",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "nombre_de_competences_exercees",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "concession_de_la_distribution_publique_d_electricite",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "concession_de_la_distribution_publique_de_gaz",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "creation_amenagement_entretien_et_gestion_des_reseaux_de_chaleur_ou_de_froid_urbains",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "soutien_aux_actions_de_maitrise_d_energie",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "creation_et_entretien_des_infrastructures_de_charge_necessaires_a_l_usage_des_vehicules_electriques_ou_hybrides_rechargeables_en_application_de_l_article_l2224_37_du_cgct",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "eclairage_public",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "installation_d_hydroelectricite_d_energies_renouvelables_et_autres_installations_visees_a_l_article_l2224_32_du_cgct",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "installation_de_production_d_electricite_de_proximite_au_sens_de_l_article_l2224_33_du_cgct",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "contribution_a_la_transition_energetique",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "eau_production_traitement_stockage_transport_distribution",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "assainissement_collectif_des_eaux_usees",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "assainissement_non_collectif_des_eaux_usees",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "gestion_des_eaux_pluviales_urbaines",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "mise_en_place_d_une_zone_a_faible_emissions_mobilite_zfe_m_l_2213_4_1_du_cgct",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "gemapi_amenagement_d_un_bassin_ou_d_une_fraction_de_bassin_hydrographique_l_211_7_1_du_code_de_l_environnement",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "gemapi_entretien_et_amenagement_d_un_cours_d_eau_canal_lac_ou_plan_d_eau_l_211_7_2_du_code_de_l_environnement",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "gemapi_defense_contre_les_inondations_et_contre_la_mer_l_211_7_5_du_code_de_l_environnement",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "gemapi_protection_et_restauration_des_sites_des_ecosystemes_aquatiques_des_zones_humides_et_des_formations_boisees_riveraines_l_211_7_8_du_code_de_l_environnement",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "approvisionnement_en_eau_l_211_7_3_du_code_de_l_environnement",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "maitrise_des_eaux_pluviales_et_de_ruissellement_ou_la_lutte_contre_l_erosion_des_sols_l_211_7_4_du_code_de_l_environnement",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "lutte_contre_la_pollution_l_211_7_6_du_code_de_l_environnement",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "protection_et_la_conservation_des_eaux_superficielles_et_souterraines_l_211_7_7_du_code_de_l_environnement",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "amenagements_hydrauliques_concourant_a_la_securite_civile_l_211_7_9_du_code_de_l_environnement",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "exploitation_entretien_et_amenagement_d_ouvrages_hydrauliques_existants_l_211_7_10_du_code_de_l_environnement",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "mise_en_place_et_exploitation_de_dispositifs_de_surveillance_de_la_ressource_en_eau_et_des_milieux_aquatiques_l_211_7_11_du_code_de_l_environnement",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "animation_et_concertation_dans_les_domaines_de_la_prevention_du_risque_d_inondation_ainsi_que_de_la_gestion_et_de_la_protection_de_la_ressource_en_eau_et_des_milieux_aquatiques_dans_un_sous_bassin_ou_un_groupement_de_sous_bassins_ou_dans_un_systeme_aquifere_correspondant_a_une_unite_hydrographique_l_211_7_12_du_code_de_l_environnement",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "schema_damenagement_et_de_gestion_des_eaux_sage",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "amenagement_et_gestion_d_un_parc_naturel_regional",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "autorite_concessionnaire_de_l_etat_pour_les_plages_dans_les_conditions_prevues_a_l_article_l_2124_4_du_code_general_de_la_propriete_des_personnes_publiques",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "elaboration_et_adoption_du_plan_climat_air_energie_territorial_en_application_de_l_article_l_229_26_du_code_de_l_environnement",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "exercice_de_la_competence_collecte_des_dechets_menagers_et_assimiles",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "exercice_de_la_competence_traitement_des_dechets_menagers_et_assimiles",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "lutte_contre_les_nuisances_sonores",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "lutte_contre_la_pollution_de_l_air",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "reglement_local_de_publicite",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "creation_gestion_extension_et_translation_des_cimetieres_et_sites_cineraires",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "creation_gestion_et_extension_des_crematoriums",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "service_exterieur_de_pompes_funebres_l_2223_19_du_cgct",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "activites_sanitaires",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "maisons_de_sante_pluridisciplinaires",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "accueil_du_jeune_enfant_creches",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "accueil_du_jeune_enfant_relais_petite_enfance",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "accueil_du_jeune_enfant_maisons_d_assistants_maternels",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "centre_intercommunal_d_action_sociale",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "aide_sociale",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "action_sociale_communale",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "action_sociale_departementale",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "adoption_adaptation_et_mise_en_oeuvre_du_programme_departemental_d_insertion",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "aide_departementale_aux_jeunes_en_difficulte",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "action_departementale_de_prevention_specialisee_aupres_des_jeunes_et_des_familles_en_difficulte_ou_en_rupture_avec_leur_milieu",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "action_departementale_personnes_agees",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "elaboration_du_diagnostic_du_territoire_et_definition_des_orientations_du_contrat_de_ville_animation_et_coordination_des_dispositifs_contractuels_de_developpement_urbain_de_developpement_local_et_d_insertion_economique_et_sociale_ainsi_que_des_dispositifs_locaux_de_prevention_de_la_delinquance_programmes_d_actions_definis_dans_le_contrat_de_ville",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "actions_de_developpement_economique_dans_les_conditions_prevues_a_l_article_l_4251_17_politique_locale_du_commerce_et_soutien_aux_activites_commerciales",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "creation_amenagement_entretien_et_gestion_de_zones_d_activite_industrielle_commerciale_tertiaire_artisanale_touristique_portuaire_ou_aeroportuaire",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "competences_de_la_region_en_matiere_de_developpement_economique_en_application_des_articles_l_4211_1_et_l_4253_1_a_l4253_3",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "promotion_du_tourisme_dont_la_creation_d_offices_de_tourisme_et_animation_touristique",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "competences_touristiques_du_departement",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "gestion_des_equipements_touristiques",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "organisation_d_un_service_de_remontees_mecaniques_au_sens_de_l_article_l_342_9_du_code_du_tourisme",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "thermalisme",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "construction_amenagement_entretien_et_fonctionnement_d_equipements_culturels_et_sportifs",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "competences_du_departement_en_matiere_de_culture_construction_exploitation_et_entretien_des_equipements_et_infrastructures_destines_a_la_pratique_du_sport",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "construction_entretien_et_fonctionnement_d_equipements_de_l_enseignement_preelementaire_et_elementaire",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "activites_periscolaires_activites_culturelles_sportives_artistiques_complementaires_aux_enseignements_scolaires",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "construction_reconstruction_amenagement_entretien_et_fonctionnement_des_lycees_accueil_restauration_hebergement_entretien_general_et_technique",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "construction_reconstruction_amenagement_entretien_et_fonctionnement_des_colleges_accueil_restauration_hebergement_entretien_general_et_technique",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "programme_de_soutien_et_d_aides_aux_etablissements_d_enseignement_superieur_et_de_recherche_et_aux_programmes_de_recherche",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "activites_culturelles_ou_socioculturelles",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "activites_sportives",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "restauration_scolaire",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "garderie_periscolaire",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "schema_de_coherence_territoriale_scot_art_l_143_16_code_de_l_urbanisme",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "schema_de_secteur_art_l_173_1_du_code_de_l_urbanisme",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "plan_local_d_urbanisme_et_document_d_urbanisme_en_tenant_lieu_art_l_153_1_du_code_de_l_urbanisme",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "definition_creation_et_realisation_d_operations_d_amenagement_d_interet_communautaire_au_sens_de_l_article_l_300_1_du_code_de_l_urbanisme_les_zac_entrent_dans_cette_categorie",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "constitution_de_reserves_foncieres_articles_l_210_1_et_l_221_1_du_code_de_l_urbanisme",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "droit_de_preemption_urbain_article_l_211_2_du_code_de_l_urbanisme",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "delivrance_des_autorisations_d_occupation_du_sol_permis_de_construire_article_l_422_3_du_code_de_l_urbanisme",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "actions_de_valorisation_du_patrimoine_naturel_et_paysager",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "instruction_des_autorisations_d_occupation_du_sol_article_l_423_1_et_articles_r_423_14_et_suivants_du_code_de_l_urbanisme",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "organisation_de_services_reguliers_a_la_demande_de_transports_publics_de_personnes_des_services_de_mobilite_solidaire_organisation_ou_contribution_au_developpement_des_services_relatifs_aux_mobilites_actives_definies_a_l_article_l_1271_1_du_code_des_transports_organisation_ou_contribution_au_developpement_des_services_relatifs_aux_usages_partages_des_vehicules_terrestres_a_moteur",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "organisation_de_transports_scolaires",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "transports_publics_non_urbains_l_3111_1_du_code_des_transports",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "gestion_de_ports_de_plaisance_ou_de_ports_maritimes_de_commerce_l_5314_4_du_code_des_transports",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "exploitation_d_aerodrome_dont_organisation_de_services_aeriens_de_transport_public_l_6321_2_du_code_des_transports",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "participation_a_la_gouvernance_et_a_l_amenagement_des_gares_situees_sur_le_territoire_metropolitain",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "voies_navigables_d_4314_3_du_code_des_transports",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "mise_en_place_d_itineraires_cyclables",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "creation_amenagement_entretien_de_la_voirie_communale",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "signalisation_abris_de_voyageurs_parcs_et_aires_de_stationnement",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "conseil_et_accompagnement_individualise_a_la_mobilite_destine_aux_personnes_se_trouvant_en_situation_de_vulnerabilite_economique_ou_sociale_ainsi_qu_a_celles_en_situation_de_handicap_ou_dont_la_mobilite_est_reduite",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "conseil_en_mobilite_destine_aux_employeurs_et_aux_gestionnaires_d_activites_generant_des_flux_de_deplacements_importants",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "organisation_ou_contribution_au_developpement_des_services_de_transport_de_marchandises_et_de_logistique_urbaine",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "syndicat_de_transport_de_type_sru",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "plans_de_mobilite",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "competences_departementales_en_matieres_de_voirie",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "programme_local_de_l_habitat",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "action_et_aide_financiere_en_faveur_du_logement_social",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "action_en_faveur_du_logement_des_personnes_defavorisees",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "operation_programmee_d_amelioration_de_l_habitat_opah",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "amelioration_du_parc_immobilier_bati",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "actions_de_rehabilitation_et_resorption_de_l_habitat_insalubre",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "delegation_des_aides_a_la_pierre_competences_insecables_iv_art_l_301_5_1_cch_etat",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "delegation_des_aides_a_la_pierre_competences_secables_v_art_l_301_5_1_cch_etat",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "amenagement_entretien_et_gestion_des_aires_d_accueil_des_gens_du_voyage_et_des_terrains_familiaux_locatifs",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "abattoirs_publics",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "marches_d_interet_national_halles_foires_et_marches",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "contributions_pour_le_financement_du_sdis",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "preparation_et_realisation_des_enquetes_de_recensement_de_la_population",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "centre_de_premiere_intervention_des_services_locaux_d_incendie_et_de_secours_l_1424_36_4",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "service_public_de_defense_exterieure_contre_l_incendie",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "defense_de_la_foret_contre_les_incendies_dfci",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "reseaux_et_services_locaux_de_communications_electroniques_d_initiative_publique_au_sens_de_l_article_l_1425_1_cgct",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "maison_france_services",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "archeologie_preventive",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "systeme_d_information_geographique",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "plan_de_mise_en_accessibilite",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "entretien_des_batiments_et_espaces_publics",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "gestion_des_sentiers_de_randonnee",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "gestion_forestiere",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "projet_alimentaire_territorial",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "lutte_contre_les_nuisibles",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "fourriere_automobile",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "fourriere_animale",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "autres",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "adhesion_siren",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "adhesion_nom",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "adhesion_population",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "date_parution",
+      "duckdb_type": "DATE",
+      "bigquery_type": "DATE"
+    },
+    {
+      "name": "xx_filename",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "xx_input_path",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "xx_archive_path",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "xx_onglet",
+      "duckdb_type": "VARCHAR",
+      "bigquery_type": "STRING"
+    },
+    {
+      "name": "xx_date_controlm",
+      "duckdb_type": "TIMESTAMP",
+      "bigquery_type": "TIMESTAMP"
+    },
+    {
+      "name": "xx_date_insertion",
+      "duckdb_type": "TIMESTAMP",
+      "bigquery_type": "TIMESTAMP"
+    }
+  ]
+}
