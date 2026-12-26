@@ -34,3 +34,34 @@ voir le [guide dbt](dbt_automatedv/README.md).
   repose exclusivement sur un référentiel factice. La classification métier des
   indicateurs sert au mapping, sans modifier le grain ni signifier
   qu’un champ classé « statique » est invariant dans le temps.
+
+## Exécution avec Docker
+
+Construire les deux images depuis la racine du dépôt :
+
+```sh
+docker build -f Dockerfile.ingestion -t automatedv-ingestion .
+docker build -f Dockerfile.dbt -t automatedv-dbt .
+```
+
+Monter les données hors des images et exécuter l'ingestion avant dbt :
+
+```sh
+mkdir -p data jeux_de_donnees
+docker run --rm \
+  -v "$PWD/data:/app/data" \
+  -v "$PWD/jeux_de_donnees:/app/jeux_de_donnees" \
+  automatedv-ingestion
+
+docker run --rm \
+  -v "$PWD/data:/app/data" \
+  automatedv-dbt
+```
+
+L'ingestion traite tous les flux et déplace les CSV vers `traité` ou `KO`.
+Le conteneur dbt exécute `dbt build`. Les deux utilisent la même base persistante
+`data/warehouse.duckdb` : ne pas les exécuter simultanément. Les dossiers montés
+doivent être accessibles en écriture. Par défaut, les conteneurs s'exécutent en
+tant que root et peuvent créer des fichiers appartenant à root sur l'hôte.
+Tester d'abord sur des copies des données. Pour choisir un flux ou une commande
+dbt spécifique, remplacer la commande par défaut de l'image avec `docker run`.
