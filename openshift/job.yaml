@@ -1,0 +1,45 @@
+apiVersion: batch/v1
+kind: Job
+
+metadata:
+  name: dbt-build
+  namespace: test-os
+
+spec:
+  completions: 1
+  parallelism: 1
+  backoffLimit: 0
+
+  template:
+    spec:
+      restartPolicy: Never
+
+      containers:
+        - name: dbt
+
+          image: IMAGE_A_REMPLACER
+
+          command:
+            - dbt
+            - build
+
+          env:
+            - name: DUCKDB_PATH
+              value: /data/warehouse.duckdb
+
+          volumeMounts:
+            - name: duckdb-storage
+              mountPath: /data
+
+          resources:
+            requests:
+              cpu: "250m"
+              memory: "512Mi"
+            limits:
+              cpu: "1"
+              memory: "2Gi"
+
+      volumes:
+        - name: duckdb-storage
+          persistentVolumeClaim:
+            claimName: duckdb-data
